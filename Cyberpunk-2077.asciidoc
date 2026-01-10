@@ -1,10 +1,10 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.9-pre7
+|0.9-pre8
 
 |**Filename**
-|`dxgi.dll`
+|`dxgi.dll`, `wininet.dll`
 
 |**OS**
 |Win 11 24H2
