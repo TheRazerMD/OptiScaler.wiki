@@ -25,6 +25,7 @@
 a|
 * For OptiScaler to work, requires **disabling Battleye** anticheat - check the screenshot below
 * Upscaler presets are hardcoded - overriding won't work
+* INI settings may not save correctly after recent updates - to fix this, use https://www.gta5-mods.com/scripts/directstoragefix[*DirectStorageFix*].
 
 |**Notes**
 |Both DLSS and FSR3.1 inputs seem to work fine, AL2 injection with Fakenvapi also seems to work well
