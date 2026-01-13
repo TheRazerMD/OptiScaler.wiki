@@ -1,16 +1,16 @@
 [cols="1,1"]
 |===
 |**Version**
-|OptiScaler_v0.7.7-pre12
+|0.9-pre8
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|Windows 10 IoT LTSC 2021
+|Windows 11
 
 |**GPU**
-|RX 9070 XT
+|AMD
 
 |**Inputs**
 |DLSS, FSR2
@@ -19,7 +19,8 @@
 |-
 
 |**FG-Settings**
-|-
+a|* Needs default brightness in-game
+* OptiFG with Hudfix 1 + Immediate capture
 
 |**Known Issues**
 |-
@@ -28,5 +29,5 @@
 |Enable Auto Exposure when using FSR2 inputs.
 
 |**Reported By**
-|sashascurtu
+|san9, By-U
 |=== 
