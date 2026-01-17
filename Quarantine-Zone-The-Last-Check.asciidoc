@@ -13,13 +13,13 @@
 |Arc A750, RX 6700 XT, RTX 4070S
 
 |**Inputs**
-| DLSS, FSR3.1, XeSS
-
+| *Upscaler*: DLSS, FSR3.1, XeSS +
+*FG*: OptiFG, DLSSG via Streamline (check notes)
 |**Settings**
-|`FsrNonLinearColorSpace=true`, `HUDFix=true`, `HUDFixImmediate=true`
+|`FsrNonLinearColorSpace=true`
 
 |**FG-Settings**
-|OptiFG, DLSSG via Streamline (check notes)
+|`HUDFix=true`, `HUDFixImmediate=true`
 
 |**Known Issues**
 a|
