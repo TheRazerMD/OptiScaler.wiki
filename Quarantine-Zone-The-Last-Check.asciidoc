@@ -25,6 +25,7 @@
 a|
 * *Non-linear Color Space* is required to fix sky effects like raining when using FSR4.
 * HUDFix doesn't work with *XeFG output*.
+* Intel cards need `dxgi=false` and `streamlinespoofing=false` to avoid *crashing*.
 
 |**Notes**
 a|
@@ -39,7 +40,7 @@ r.NGX.DLSS.DilateMotionVectors=0
 ```
 
 ---
-* To use *native XeFG (Intel cards only)*, paste the following into your `Engine.ini`:
+* To use *native XeFG (Intel cards only)*, then paste the following into your `Engine.ini`:
 ```
 [SystemSettings]
 r.XeSS.Enabled=1
