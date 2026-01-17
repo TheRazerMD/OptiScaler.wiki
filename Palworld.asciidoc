@@ -28,6 +28,7 @@ a|-
 |**Notes**
 a|
 * You may need to disable and re-enable DLSS in-game for OptiScaler to hook it properly. Additionally, you might need to disable DLSS, change anti-aliasing to TSR, and then re-enable DLSS.
+* Use https://github.com/optiscaler/OptiPatcher[*OptiPatcher*] to use DLSS and DLSSG inputs without spoofing and its associated performance penalty.
 
 |**Reported By**
 |FakeMichau, btanis20
