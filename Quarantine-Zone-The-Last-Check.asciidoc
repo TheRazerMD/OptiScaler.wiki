@@ -25,7 +25,7 @@
 a|
 * *Non-linear Color Space* is required to fix sky effects like raining when using FSR4.
 * HUDFix doesn't work with *XeFG output*.
-* Intel cards need `dxgi=false` and `streamlinespoofing=false` to avoid *crashing*.
+* Intel cards need `Dxgi=false` and `StreamlineSpoofing=false` to avoid *crashing*.
 
 |**Notes**
 a|
