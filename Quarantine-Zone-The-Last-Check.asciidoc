@@ -1,0 +1,51 @@
+[cols="1,1"]
+|===
+|**Version**
+|0.9-pre9
+
+|**Filename**
+|`dxgi.dll`
+
+|**OS**
+|W11 24H2
+
+|**GPU**
+|Arc A750, RX 6700 XT, RTX 4070S
+
+|**Inputs**
+| DLSS, FSR3.1, XeSS
+
+|**Settings**
+|`FsrNonLinearColorSpace=true`, `HUDFix=true`, `HUDFixImmediate=true`
+
+|**FG-Settings**
+|OptiFG, DLSSG via Streamline (check notes)
+
+|**Known Issues**
+a|
+* *Non-linear Color Space* is required to fix sky effects like raining when using FSR4.
+* HUDFix doesn't work with *XeFG output*.
+
+|**Notes**
+a|
+* Enable *HUDFix* and *Immediate Capture* with OptiFG to prevent HUD interpolation.
+* To enable *DLSSG input*, create an `Engine.ini` file at `%LOCALAPPDATA%\QZSim\Saved\Config\Windows` & paste the following into it:
+```
+[SystemSettings]
+r.Streamline.DilateMotionVectors=0
+r.Streamline.DLSSG.Enable=1
+t.Streamline.Reflex.Enable=1
+r.NGX.DLSS.DilateMotionVectors=0
+```
+
+---
+* To use *native XeFG (Intel cards only)*, paste the following into your `Engine.ini`:
+```
+[SystemSettings]
+r.XeSS.Enabled=1
+r.XeFG.Enabled=1
+r.XeLL.Enabled=1
+```
+|**Reported By**
+|Nitec, Bayu, onehoon, masiva
+|=== 
