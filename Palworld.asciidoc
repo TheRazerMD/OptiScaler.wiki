@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|OptiScaler v0.70-pre72 & v0.7.7-pre9_Daria
+|0.9-pre9
 
 |**Filename**
 |`dxgi.dll`
@@ -10,27 +10,25 @@
 |Windows 11 24H2
 
 |**GPU**
-|Radeon RX 7900 XTX
+|RX 7900 XTX, RX 9070 XT
 
 |**Inputs**
-|DLSS 3.1
+|*Upscaler*: DLSS +
+*FG*: DLSSG via Streamline
 
 |**Settings**
-|`Auto Exposure ON` for XeSS
+|-
 
 |**FG-Settings**
-a|
-* OptiFG needed
-* OptiFG -> XeFG requires disabling Dilated Motion Vectors (red text) - devs block this from Engine.ini, so requires using https://github.com/optiscaler/OptiPatcher[OptiPatcher]
+a|-
 
 |**Known Issues**
-|XeSS needs **Auto Exposure ON** in overlay - otherwise flickery (or `Autoexposure=true` in nvngx.ini) 
+a|-
 
 |**Notes**
 a|
-* OptiFG works, but there's ghosting around the HUD while panning the camera. If you toggle on `FG HUD Fix` and leave it in the default +1 value, then it will mitigate this issue
-* Multiple people also mentioned that you might have to toggle off and on DLSS in-game to get Opti to properly hook it. Game is weird. _Also disable DLSS, change anti-aliasing to TSR and enable DLSS again. For some reason it is required._  
+* You may need to disable and re-enable DLSS in-game for OptiScaler to hook it properly. Additionally, you might need to disable DLSS, change anti-aliasing to TSR, and then re-enable DLSS.
 
 |**Reported By**
-|FakeMichau & btanis20
+|FakeMichau, btanis20
 |=== 
