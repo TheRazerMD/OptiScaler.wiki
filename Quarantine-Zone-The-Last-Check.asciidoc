@@ -40,7 +40,7 @@ r.NGX.DLSS.DilateMotionVectors=0
 ```
 
 ---
-* To use *native XeFG (Intel cards only)*, paste the following into your `Engine.ini`:
+* To use *native XeFG*, paste the following into your `Engine.ini`:
 ```
 [SystemSettings]
 r.XeSS.Enabled=1
