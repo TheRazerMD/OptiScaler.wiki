@@ -480,7 +480,7 @@ TEMPLATE FOR NEW ENTRIES
 | Psycho Fear | ✔️ | | DLSS | Use [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker | [1](https://github.com/user-attachments/assets/a4c50666-d12c-4bd7-80f5-9f04f6bc3784) |
 | Pumpkin Jack |  ✔️  |  | DLSS |   | [1](https://github.com/user-attachments/assets/e5bd1376-feac-4bea-b9da-165794efeaad) |
 | Q.U.B.E. 10th Anniversary | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/4e467b99-7e4e-4f1d-8958-dc48196ceb80) |
-| [Quarantine Zone: The Last Check](Quarantine-Zone-The-Last-Check) | ✔️ | | DLSS, FSR3.1, XeSS | Use Non-Linear Color Space to fix sky effects like raining. | [1](https://github.com/user-attachments/assets/cb597e81-c955-444c-8d86-3f58046fb097) |
+| [Quarantine Zone: The Last Check](Quarantine-Zone-The-Last-Check) | ✔️ | | DLSS, FSR3.1, XeSS | Use Non-Linear Color Space to fix sky effects like raining. | [1](https://github.com/user-attachments/assets/cb597e81-c955-444c-8d86-3f58046fb097) [2](https://github.com/user-attachments/assets/04e844c6-ae0c-4d09-bcfe-08eeaf2eea69) [3](https://github.com/user-attachments/assets/0a765d9d-0756-4507-8844-25c06a2a4ae2) |
 | Raji: An Ancient Epic | ✔️ | | DLSS | Use DLSS, FSR input isn’t detected. | [1](https://github.com/user-attachments/assets/34f4278f-8a82-454d-9cfe-ee59d4bb72b6) |
 | [Ratchet & Clank: Rift Apart](Ratchet-&-Clank-Rift-Apart) | ✔️ | | FSR3.1, XeSS | Disable dxgi spoofing to prevent crash after loading screen | [1](https://github.com/user-attachments/assets/6bbf136a-9323-4b0e-8d49-399de2f0b0c6) [2](https://github.com/user-attachments/assets/d0f648d5-e022-4848-ac54-df2aecda177a)|
 | Ready or Not | ✔️ |  | FSR |    | [1](https://github.com/user-attachments/assets/78782d7b-859e-430e-b0bb-c76fbeb074c9)  |
