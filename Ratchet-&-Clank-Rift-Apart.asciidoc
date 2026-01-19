@@ -26,7 +26,8 @@ a|
 
 |**Known Issues**
 a|
-* Spoofing + RT combo crashes - avoid using RT when spoofing or disable spoofing (`Dxgi=false`)
+* For *AMD/Intel* cards, using *Ray Tracing* while Spoofing *crashes* the game at startup 
+** Either avoid using RT when spoofing or disable spoofing by setting `Dxgi=false` in `OptiScaler.ini` and *check FG-Settings above*.
 ** *_Since 0.9, Opti is now automatically disabling Dxgi spoofing_*
 
 |**Notes**
