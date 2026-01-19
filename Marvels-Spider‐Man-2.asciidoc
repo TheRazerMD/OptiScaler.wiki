@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.9-pre7
+|0.9-pre9
 
 |**Filename**
 |`dxgi.dll`
@@ -24,17 +24,18 @@ a|
 
 |**FG-Settings**
 a|
-* -
+* FSR 3.1 FG -> FSR-FG/XeFG
+* DLSSG via SL -> FSR-FG/XeFG
 
 |**Known Issues**
 a|
-* -
+* For *AMD/Intel* cards, using *Ray Tracing* while Spoofing *crashes* the game at startup 
+** Either avoid using RT when spoofing or disable spoofing by setting `Dxgi=false` in `OptiScaler.ini` and *check FG-Settings above*.
+** *_Since 0.9, Opti is now automatically disabling Dxgi spoofing_*
 
 |**Notes**
 a|
-* _Below commands might be useful for other Nixxes games too_
-* *Reflex* can be unlocked with the following launch commands
-** `-unlockReflexOptions` or `-unlockreflexoptions`
+
 
 |**Reported By**
 |TheRazerMD
