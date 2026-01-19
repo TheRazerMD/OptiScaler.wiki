@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.9-pre5
+|0.9-pre9
 
 |**Filename**
 |`dxgi.dll`
@@ -16,7 +16,10 @@
 |DLSS, FSR 3.1, XeSS
 
 |**Settings**
-|-
+a|
+* `Dxgi = false` for Intel/AMD as Spoofing is unnecessary. 
+** DLSS-FG is unlocked without Dxgi spoofing.
+** DLSS is locked without spoofing, but FSR/XeSS upscaling inputs work just fine, use them instead.
 
 |**FG-Settings**
 |-
@@ -31,6 +34,7 @@ a|
 ** `-unlockReflexOptions` or `-unlockreflexoptions`
 * *DLSS-FG* can be unlocked with the following launch commands
 ** `-disallowDLSSGOffInMenu` or `-disallowdlssgoffinmenu`
+** *_Not needed since SL Spoof already unlocks it_*
 
 |**Reported By**
 |TheRazerMD
