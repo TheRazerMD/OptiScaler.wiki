@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.9.0-pre5
+|0.9.0-pre9
 
 |**Filename**
 |`dxgi.dll`, `version.dll`, `winmm.dll`
@@ -18,12 +18,12 @@
 |**Settings**
 a|
 * `Dxgi = false` for Intel/AMD as Spoofing is unnecessary. 
-** DLSSG is unlocked without Dxgi spoofing.
+** DLSS-FG is unlocked without Dxgi spoofing.
 ** DLSS is locked without spoofing, but FSR/XeSS upscaling inputs work just fine, use them instead.
 
 |**FG-Settings**
 a|
-* DLSSG Streamline source -> XeFG output
+* DLSSG via SL source -> XeFG/FSR-FG output
 * Game has native FSR 3.1 FG too
 
 |**Known Issues**
@@ -36,5 +36,5 @@ a|
 ** `-unlockReflexOptions` or `-unlockreflexoptions`
 
 |**Reported By**
-|san9
+|san9, TheRazerMD
 |=== 
