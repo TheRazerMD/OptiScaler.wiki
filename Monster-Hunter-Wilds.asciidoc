@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.9-pre5
+|0.9-pre9
 
 |**Filename**
 |_Check below_
@@ -19,15 +19,14 @@
 |-
 
 |**FG-Settings**
-|-
+a|
+* DLSSG via SL -> FSR-FG/XeFG
+* FSR3.1 FG -> FSR-FG/XeFG
 
 |**Known Issues**
 a|
-* With OptiFG setting, game used to hang after closing  
-* If crashing before or during shader compilation, use `Dxgi=false` on **AMD/Intel** as the game does not seem to like spoofing (no DLSS inputs this way) - use FSR 3.1 or XeSS inputs
 * **Disable Motion Blur** as it messes with FG options - causes graphical artifacts for DLSSG SL inputs
 ** FSR3-FG also requires https://www.nexusmods.com/monsterhunterwilds/mods/245[Disable Lens Distortion] mod to remove ghosting on character
-* *DLSSG via SL -> XeFG crashes on boot* - currently no fix
 
 |**Notes**
 a|
@@ -36,7 +35,13 @@ a|
 
 ---
 
-* *Install method*
+* *INSTALL METHOD 1*
+** Keep *REFramework's* default `dinput8.dll`
+** Either install *OptiScaler* as `*dxgi.dll*` or manually rename `OptiScaler.dll` to `*dxgi.dll*`
+
+---
+
+* *METHOD 2*
 ** Download **REFramework** https://github.com/praydog/REFramework-nightly/releases[REF Nightly] (_find the appropriate game file under Assets_) 
 ** Download *SpecialK* from https://github.com/SpecialKO/SpecialK/releases[SK Github] 
 ** Extract *REFramework*, *SpecialK* and *OptiScaler files* to the game folder
@@ -45,12 +50,7 @@ a|
 ** Rename *REFramework* from default `dinput8.dll` to `*ReShade64.dll*`
 ** Create a `*plugins*` folder, transfer *SpecialK's* `SpecialK64.dll` to `*plugins*`, and rename `SpecialK64.dll` to `*dxgi.dll*` (_same name as OptiScaler_) 
 ** _https://github.com/user-attachments/assets/389104d2-038a-472e-beff-1d19992fc945[Folder structure] example_
-
----
-
-* *METHOD 2*
-** Keep *REFramework's* default `dinput8.dll`
-** Either install *OptiScaler* as `*dxgi.dll*` or manually rename `OptiScaler.dll` to `*dxgi.dll*`
+** *_This method seems to crash with XeFG_*
 
 ---
 
