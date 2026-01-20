@@ -122,12 +122,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **528**  
+> **Working** :muscle: – **529**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 30 December 2025_
+> _Last updated – 20 January 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -626,6 +626,7 @@ TEMPLATE FOR NEW ENTRIES
 | Turbo Sloths | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/d45faad1-f2a7-44db-a688-e4ebbc32cce4)|
 | Twin Stones: The Journey of Bukka | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/c044b1db-babc-4450-98b7-1d01b8a3e2bd)|
 | UBOAT | ✔️ | | DLSS | Unity **Dx11 game**, use FSR3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/93f8ca4b-dbb6-4f9b-96d5-5092f73fe4ab) |
+| Undertaker | ✔️ | | DLSS, FSR3.1 | | [1](https://github.com/user-attachments/assets/dd472aee-dacd-40a1-b8ad-b9b8c8dad0d5) |
 | [UNCHARTED: Legacy of Thieves Collection](UNCHARTED-Legacy-of-Thieves-Collection) |  ✔️  | |  DLSS, FSR2  |  | [1](https://github.com/user-attachments/assets/d13cd1ae-9e40-4557-8f89-e6d87b668e07) [2](https://github.com/user-attachments/assets/f62ba970-44e3-42d1-b6a3-24da14a18541) |
 | Unholy | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/db10b55f-c66d-4034-ab0d-de4a07d08a38)  [2](https://github.com/user-attachments/assets/ca5127ff-aa46-4c65-ae84-ac358d221af6)|
 | Unknown 9: Awakening | ✔️ | | FSR2 | | [1](https://github.com/user-attachments/assets/01bc0198-9c3f-410b-9f07-b8db0722a6c7)|
