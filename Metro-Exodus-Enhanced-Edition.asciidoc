@@ -31,6 +31,7 @@ a|
 * **WORKAROUND FOR INVISIBLE OVERLAY** - in combination with **SpecialK**, Opti Overlay becomes visible and useable (_albeit mouse input still doesn't work, so KBM is required - arrow keys, Tab and Space_)
 ** Install SpecialK using Opti's **"plugins"** folder method https://github.com/optiscaler/OptiScaler/wiki/Compatibility-with-other-mods-(Reshade,-SpecialK)[(link)] 
 *** Get `SpecialK64.dll`, rename it to whatever you renamed Opti (usually `dxgi.dll`) and put it in a *`plugins`* folder where Metro game exe is located - https://github.com/user-attachments/assets/dd7cfde7-a0ae-44fe-bfec-e8cd4b839de7[Tutorial]
+*** _SK might enable its VRR frame cap, so disable it from SK Overlay by unticking Framerate Limit if needed_
 
 * HUDfix incompatible, can't capture the HUD/UI fully
 
