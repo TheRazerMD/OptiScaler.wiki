@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.7.9, 0.9-pre4, 0.9-pre5
+|0.7.9, 0.9-pre9
 
 |**Filename**
 |`dxgi.dll`
@@ -16,7 +16,7 @@
 |DLSS, FSR2
 
 |**Settings**
-a| Set `Dxgi=false` under `[Spoofing]` (already applied in 0.9 builds)
+a| Set `Dxgi=false` under `[Spoofing]` (_already applied in 0.9 builds_)
 
 |**FG-Settings**
 a|
@@ -26,7 +26,9 @@ a|
 |**Known Issues**
 a|
 * Disable *Motion Blur* to fix ghosting around Isaac’s head.  
-* *Game suffers from wrong Mipmap LOD Bias when using upscalers, textures are blurry* - use the MipMap Bias override with the `Calculate Mipmap Bias` option in Opti overlay for setting values, along with `MB Fixed Override` (might also require `MB Override All Textures` if not applying properly) -  https://github.com/user-attachments/assets/45a3d63c-45f7-49e9-9654-45a5321db4ee[example for Quality preset]  
+* Game likes to force a *Vsync-like frame cap in Borderless* - disable it by ticking *Vsync OFF* in V-Sync Settings in Opti Overlay
+* *Game suffers from wrong Mipmap LOD Bias when using upscalers, textures are blurry* 
+** Use the MipMap Bias override with the `Calculate Mipmap Bias` option in Opti overlay, along with `MB Fixed Override` (might also require `MB Override All Textures` if not applying properly), **either change the preset back and forth or restart the game after Save INI to properly apply**  -  https://github.com/user-attachments/assets/45a3d63c-45f7-49e9-9654-45a5321db4ee[example for Quality preset]  
 
 |**Notes**
 a|
