@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|v0.7.9, 0.9-pre5, 0.9-pre7
+|v0.7.9, 0.9-pre9
 
 |**Filename**
 |`winmm.dll`, `version.dll`, `OptiScaler.asi`
@@ -19,17 +19,24 @@
 |-
 
 |**FG-Settings**
-|OptiFG -> XeFG (preferred when HUDFix is off), OptiFG -> FSR FG
+a|
+* OptiFG -> XeFG/FSR4-FG (preferred when HUDFix is off)
+* OptiFG -> FSR3-FG (with HUDfix limit 1)
+** Needs *in-game VSync* set to *On* to reduce *flicker*
+** HUDfix might not work properly, depending on the version
 
 |**Known Issues**
 a|
-* Turn on *OptiFG HUDFix* to avoid interpolating the HUD, needs *in-game VSync* set to *On* to reduce *flicker*
-** HUDfix might not work properly, depending on the version
-* *Spoofing* for *DLSS inputs* on *AMD/Intel* causes *weird rendering artifacts/crashes* in certain places (like Valentine discoball artifact or broken lights in cities) - **fixed when using https://github.com/optiscaler/OptiPatcher[OptiPatcher]** - check https://github.com/optiscaler/OptiScaler/issues/388#issuecomment-3121911286[comment]
+* ***Since Opti 0.9, spoofing is autodisabled (_due to issues mentioned below_) as FSR2 inputs are now working properly again***
+** Recommended to use for *AMD/Intel* as it avoids the OptiPatcher route
+
+---
+
+* *Spoofing* for *DLSS inputs* on *AMD/Intel* causes *weird rendering artifacts/crashes* in certain places (e.g. Valentine discoball artifact or broken lights in cities) - **fixed when using https://github.com/optiscaler/OptiPatcher[OptiPatcher]** 
 ** Install **OptiScaler** as `OptiScaler.asi` + use https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases[**Ultimate ASI Loader x64**] as `dinput8.dll` (also works as `version.dll`/`winmm.dll`) + put **OptiPatcher's** `+.asi+` file in a new folder named `plugins` inside the game's folder and set `LoadAsiPlugins=true` in `OptiScaler.ini`
 ** https://github.com/user-attachments/assets/4da7ca81-c7cc-4d5d-89d7-544844625dba[Folder screenshot]
 ** https://www.nexusmods.com/reddeadredemption2/mods/1472[ScriptHookRDR2 V2]'s mod loader can be used instead of Ultimate ASI Loader
-** ScripthookRDR2 V2's overlay **might cause crashes** with XeFG. To fix that, set this in `ScriptHookConfig.ini` (located in the game's folder):
+*** ScripthookRDR2 V2's overlay **might cause crashes** with XeFG. To fix that, set this in `ScriptHookConfig.ini` (located in the game's folder):
 ```
 [Interface]
 Enable = false
@@ -38,12 +45,12 @@ Enable = false
 Enable = false
 ```
 * *Nvidia* users may need to remove `fakenvapi.dll` if *Reflex* is disabled to avoid unstable framerates
-* Enable `Use Microsoft Detours API hooking` in RTSS to avoid crashing on startup, also recommended to disable `Inject NVIDIA Reflex latency markers`
+* Enable `Use Microsoft Detours API hooking` in RTSS to avoid crashing on startup, also recommended to disable `Inject NVIDIA Reflex latency markers` - https://github.com/optiscaler/OptiScaler/wiki/Known-Issues[more info]
+
 |**Notes**
 a|
 * **DirectX 12 is recommended (required for FSR4 and OptiFG)**, Vulkan is problematic
-* *Nvidia users* may install *OptiScaler* as `winmm.dll` or use the method mentioned in the *Known Issues* section (OptiPatcher won't be necessary), **AMD/Intel** users also need https://github.com/optiscaler/fakenvapi/releases[Fakenvapi] (already included in 0.9)
-* FSR2 inputs crash on Steam version (automatically disabled in 0.7.7-pre12 and above, enable by setting `EnableFsr2Inputs = true` in `OptiScaler.ini`) - recommended to use DLSS inputs
+* *Nvidia users* may install *OptiScaler* as `winmm.dll` or use the method mentioned in the *Known Issues* section (_ignore OptiPatcher_), **AMD/Intel** users also need https://github.com/optiscaler/fakenvapi/releases[Fakenvapi] _(already included in 0.9)_
 * Compatible with Lenny's Mod Loader, ScriptHookRDR2 V2
 * Turning on *Reflex* with Fakenvapi can cause stutters
 * Changing to Fullscreen in the menu or through Alt + Enter causes the overlay to *disappear* until restarting with *Vulkan* API
