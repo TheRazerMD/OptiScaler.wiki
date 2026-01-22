@@ -29,6 +29,7 @@ a|
 |**Notes**
 a|
 * Game itself doesn’t have DLSS - **Nvidia users** need to also provide the usual `nvngx_dlss.dll` to use DLSS  
+** **_Use Opti as `d3d12.dll` in this case, as newer DLSS versions crash otherwise_**
 * Might be beneficial to disable the reactive mask
 
 |**Reported By**
