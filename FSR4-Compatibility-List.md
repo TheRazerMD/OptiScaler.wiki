@@ -602,7 +602,7 @@ TEMPLATE FOR NEW ENTRIES
 | The Orville – Interactive Fan Experience | ✔️ | |  DLSS | Launch with Dx12 | [1](https://github.com/user-attachments/assets/42236d63-3a26-4346-ad31-dd4fe5036998) |
 | [The Outer Worlds Spacers Choice Edition](The-Outer-Worlds-Spacers-Choice-Edition) | ✔️ | ✅ | FSR2 |  | [1](https://github.com/user-attachments/assets/ba29053a-0b96-4fad-afa6-db661baf02de) <br>🐧[1](https://github.com/user-attachments/assets/a98f92a9-0a31-4d42-a4bb-be01a9eb4ed0) |
 | The Outer Worlds 2 | ✔️ |  | DLSS, XeSS, FSR3.1 |   | [1](https://github.com/user-attachments/assets/81a66e84-f590-4fc8-8c55-0234631a2869) [2](https://github.com/user-attachments/assets/b4db3010-3d49-40c3-8649-052a5192e79e) [3](https://github.com/user-attachments/assets/c9f801b3-b4ee-466b-b54c-531a4a4475ff) |
-| TThe Path into the Abyss | ✔️ | | FSR3.1 | | [1](https://github.com/user-attachments/assets/e7f3002a-7691-46b9-986f-3f098bcd5c81) |
+| The Path into the Abyss | ✔️ | | FSR3.1 | Pre-alpha demo, Crashes without FSR3.1 [Unreal Engine Tweaks](Unreal-Engine-Tweaks) | [1](https://github.com/user-attachments/assets/e7f3002a-7691-46b9-986f-3f098bcd5c81) |
 | The Rift | | ✅ | DLSS | (Demo) | 🐧[1](https://github.com/user-attachments/assets/a2987382-7678-4567-9e75-af50f8a899cc) |
 | The Riftbreaker | ✔️ | | XeSS | | [1](https://github.com/user-attachments/assets/71eb832a-7d0b-4741-a198-52bcd009485b)|
 | The RPG | ✔️ | | FSR | Unity **DX11**, DLSS/XESS/FSR is shown in one menu option but cannot choose between them so enabled input depends on gpu manufacturer | [1](https://github.com/user-attachments/assets/09b687db-e2de-452a-8b95-c4006c246f06)|
