@@ -174,7 +174,7 @@
 [Rune Factory Guardians of Azuma](Rune-Factory-Guardians-of-Azuma)  
 
 ## S
-[Sackboy: A Big Adventure](Sackboy-‐-A-Big-Adventure) 
+[Sackboy: A Big Adventure](Sackboy-‐-A-Big-Adventure)  
 [Scorn](Scorn)   
 [Sekiro: Shadows Die Twice mod](SekiroTSR)  
 [Senua's Saga Hellblade II](Senua's-Saga-Hellblade-II)  
