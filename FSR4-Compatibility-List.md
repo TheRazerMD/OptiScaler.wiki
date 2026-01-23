@@ -122,7 +122,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **531**  
+> **Working** :muscle: – **532**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -216,6 +216,7 @@ TEMPLATE FOR NEW ENTRIES
 | City of Springs | ✔️ | | DLSS, XeSS | | [1](https://github.com/user-attachments/assets/ea81801f-7824-425c-acc4-5a4b7e2d0ca7)|
 | [Clair Obscur: Expedition 33](Clair-Obscur-Expedition-33) |  ✔️  | ✅ | DLSS, XeSS | Avoid using Ultra Quality preset, broken rendering. Running in full-screen instead of borderless windowed mode may also help prevent crashes. If cutscenes flicker with FSR4, try using `Non-Linear or sRGB option`. | [1](https://github.com/user-attachments/assets/28f9f8cf-562c-4e84-8031-df6b0eccfdcc) [2](https://github.com/user-attachments/assets/73f9bde0-45b2-47ac-9617-10142f2bafbe) [3](https://github.com/user-attachments/assets/22f36bc4-e77a-4cf4-97c6-79fac3a7e1c9) <br>🐧[1](https://github.com/user-attachments/assets/0ab7d0a4-b389-4196-a9a1-269ff0290f37)|
 | Clash: Artifacts of Chaos | ✔️  |  | FSR | Create shortcut with `-dx12` launch parameter |  [1](https://github.com/user-attachments/assets/0d4f87ad-e28f-46e5-9977-3e6e089b2fe4) |
+| Code Vein 2 | | ✅ | DLSS, FSR | | <br>🐧[1](https://github.com/user-attachments/assets/815540a4-2e5f-42cc-89ff-804e580135cd) [2](https://github.com/user-attachments/assets/52c6bee9-deca-46fe-9a78-b60af7bb0985) |
 | Commandos: Origins | ✔️ | | FSR, DLSS | | [1](https://github.com/user-attachments/assets/1a1de561-5b97-4de8-9a27-958e96484661) [2](https://github.com/user-attachments/assets/ac2e13f9-ec7d-4ae0-9787-0576aa59e8dd)|
 | Company of Heroes 3 | ✔️ | | FSR2 | | [1](https://github.com/user-attachments/assets/a98b1dd0-1792-47d1-949a-f53c593771cf)|
 | [Control](Control-Ultimate-Edition)  |  ✔️  | ✅ | DLSS | | [1](https://github.com/user-attachments/assets/949e99eb-974b-4ee2-b2d8-f38381667bdb) [2](https://github.com/user-attachments/assets/6b5f0c32-e6a8-47f6-b47f-3c945cfed73e) <br>🐧[1](https://github.com/user-attachments/assets/88703be5-6f25-4527-9fb1-7804cd88d846)  |
