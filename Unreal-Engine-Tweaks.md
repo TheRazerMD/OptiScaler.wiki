@@ -7,7 +7,7 @@
 
 ---
 
-#### Enable `OutputScaling` and `XeFG`
+### Enable `OutputScaling` and `XeFG`
 Edit `Engine.ini` and add
 ```ini
 [SystemSettings]
@@ -16,7 +16,7 @@ r.Streamline.DilateMotionVectors=0
 ```
 ---
 
-#### When using FSR2 inputs and the game is crashing
+### When using FSR2 inputs and the game is crashing
 Edit `Engine.ini` and add
 ```ini
 [SystemSettings]
@@ -24,7 +24,7 @@ r.FidelityFX.FSR2.UseNativeDX12=1
 ```
 ---
 
-#### When using FSR3 inputs and the game is crashing
+### When using FSR3 inputs and the game is crashing
 Edit `Engine.ini` and add
 ```ini
 [SystemSettings]
@@ -32,7 +32,7 @@ r.FidelityFX.FSR3.UseNativeDX12=1
 ```
 ---
 
-#### When using FSR3.1 inputs and the game is crashing
+### When using FSR3.1 inputs and the game is crashing
 Edit `Engine.ini` and add
 ```ini
 [SystemSettings]
@@ -41,7 +41,7 @@ r.FidelityFX.FSR3.UseRHI=0
 ```
 ---
 
-#### Force FSR-FG Swapchain instead of RHI one
+### Force FSR-FG Swapchain instead of RHI one
 Edit `Engine.ini` and add
 ```ini
 [SystemSettings]
@@ -49,7 +49,7 @@ r.FidelityFX.FI.OverrideSwapChainDX12=1
 ```
 ---
 
-#### Enable DLSS & Streamline & DLSS-G
+### Enable DLSS & Streamline & DLSS-G
 Edit `Engine.ini` and add
 ```ini
 [SystemSettings]
@@ -60,7 +60,7 @@ t.Streamline.Reflex.Enable=1 ; Enable Reflex
 ```
 ---
 
-#### Enable upscaler plugin
+### Enable upscaler plugin
 Edit `Engine.ini` and add
 ```ini
 [SystemSettings]
