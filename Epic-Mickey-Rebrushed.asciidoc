@@ -20,12 +20,10 @@
 
 |**FG-Settings**
 a|
-* OptiFG -> FSR-FG/XeFG, HUDfix limit 1
 
 |**Known Issues**
 a|
 * Since XeSS UE plugin doesn't provide depth, only game XeSS -> Opti XeSS/FSR4 will work, other upscalers won't
-* If OptiFG flickering, this may fix - Go to Advanced OptiFG settings -> Tracking Settings, and enable Always Track Heaps.
 
 |**Notes**
 |-
