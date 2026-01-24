@@ -2,6 +2,7 @@
 
 * [**In-Game Menu**](#in-game-menu)  
 * [**Steam Input and Overlays Disabled**](#steam-input-and-overlays-disabled)  
+* [**Output Scaling greyed out**](#output-scaling-greyed-out) 
 * [**Resource Barriers**](#resource-barriers)  
 * [**Exposure Texture**](#exposure-texture)  
 * [**XeSS issues**](#xess-issues)  
@@ -30,6 +31,14 @@
 > **IMPORTANT NOTES**
 > * Due to compatibility issues, Optiscaler automatically disables overlays when OptiFG is enabled (Steam, RTSS, Ubisoft, EA App, Overwolf).  
 > * _This seems to include **Steam Input**, which gets blocked too which can mess with controller layouts. If you're having **issues with your controller**, try setting `DisableOverlays=false` in `Optiscaler.ini`._  
+
+## Output Scaling greyed out
+
+* This generally happens on Unreal Engine games as the game sends Dilated Motion Vectors which aren't supported by Output Scaling.
+
+> [!NOTE]
+> **Solution**
+> * To unlock OS, disable Dilated MVs through Engine.ini - check [link](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks)
 
 ## Resource Barriers
 * The Unreal Engine DLSS plugin is known to send DLSS resources in the wrong state.  
