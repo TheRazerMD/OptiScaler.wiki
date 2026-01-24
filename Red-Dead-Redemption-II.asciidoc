@@ -29,6 +29,7 @@ a|
 a|
 * ***Since Opti 0.9, spoofing is autodisabled (_due to issues mentioned below_) as FSR2 inputs are now working properly again***
 ** Recommended to use for *AMD/Intel* as it avoids the OptiPatcher route
+** _You can use it on current builds with `Dxgi=false` and `EnableFsr2Inputs=true` since 0.9 stable has been delayed_
 
 ---
 
