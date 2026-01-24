@@ -38,7 +38,7 @@
 
 > [!NOTE]
 > **Solution**
-> * To unlock OS, disable Dilated MVs through Engine.ini - check [link](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks)
+> * To unlock OS, disable Dilated MVs through Engine.ini - check [Wiki link](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks)
 
 ## Resource Barriers
 * The Unreal Engine DLSS plugin is known to send DLSS resources in the wrong state.  
