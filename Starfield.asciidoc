@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.9-pre7, pre8
+|0.9-pre9
 
 |**Filename**
 |`dxgi.dll`
@@ -23,13 +23,13 @@ a|
 * DLSSG via SL -> XeFG/FSR4-FG
 * Nukems
 
-* DLSSG via SL -> FSR3.1-FG requires enabled `Set Depth as ValidNow` and `Set Velocity as ValidNow` to avoid visual artifacts
-** XeFG and FSR4-FG seem to work fine without it
+* DLSSG via SL -> FSR3.1-FG requires enabled `Set Depth as ValidNow` and `Set Velocity as ValidNow` (under Advanced FG Settings) to avoid visual artifacts
+** _**All FG options seem to require these options to work properly if weird flickering/white spots are happening**_
 
 |**Known Issues**
 a|
 * FSR3 inputs don't work and end up crashing - use either DLSS or XeSS instead
-* FSR3.1-FG Output requires above mentioned commands
+* All FG outputs require `Set Depth as ValidNow` and `Set Velocity as ValidNow` (under Advanced FG Settings) to avoid visual artifacts
 
 |**Notes**
 a|
