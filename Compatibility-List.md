@@ -29,6 +29,7 @@
 [Assassin’s Creed Mirage](Assassins-Creed-Mirage)    
 [Assassin’s Creed Shadows](Assassins-Creed-Shadows)  
 [Assetto Corsa Rally](Assetto-Corsa-Rally)  
+[Asterigos: Curse of the Stars](Asterigos-Curse-of-the-Stars)  
 [Atelier Yumia: The Alchemist of Memories & the Envisioned Land](Atelier-Yumia-The-Alchemist-of-Memories-&-the-Envisioned-Land)  
 [Avatar Frontiers of Pandora](Avatar-Frontiers-of-Pandora)  
 [Avowed](Avowed)  
