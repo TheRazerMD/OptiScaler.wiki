@@ -26,6 +26,7 @@
 [AI Limit](AI-Limit)   
 [Alan Wake II](Alan-Wake-II)    
 [Alien: Rogue Incursion Evolved Edition](Alien-Rogue-Incursion-Evolved-Edition)   
+[Arknights: Endfield](Arknights-Endfield)  
 [Assassin’s Creed Mirage](Assassins-Creed-Mirage)    
 [Assassin’s Creed Shadows](Assassins-Creed-Shadows)  
 [Assetto Corsa Rally](Assetto-Corsa-Rally)  
