@@ -1,0 +1,34 @@
+[cols="1,1"]
+|===
+|**Version**
+| 0.9-pre9
+
+|**Filename**
+| `d3d12.dll`, `winmm.dll`
+
+|**OS**
+| Win 11 24H2
+
+|**GPU**
+| RX 9070 XT, RTX 4070S
+
+|**Inputs**
+| DLSS
+
+|**Settings**
+| -
+
+|**FG-Settings**
+| -
+
+|**Known Issues**
+a|
+* Trying to use Reflex on *AMD/Intel* will crash the game
+
+|**Notes**
+a|
+* Working filename for OptiScaler is `d3d12.dll`, albeit `winmm.dll` also seems to work
+
+|**Reported By**
+|
+|=== 
