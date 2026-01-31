@@ -1,3 +1,20 @@
+## Initial checks
+
+> [!IMPORTANT]
+> **If you can't open the in-game menu overlay:**
+> 
+> * Please check that you have installed OptiScaler in the **correct folder** (where the proper game exe is located)
+>   * for _**Unreal Engine**_ games, look for the _**win_shipping.exe**_ in one of the subfolders, generally **`<path-to-game>\Game-or-Project-name\Binaries\Win64 or WinGDK\`**, _**ignore** the `Engine` folder_  
+>   * **Example paths** - _`Expedition 33\Sandfall\Binaries\Win64`, `Jedi Survivor\SwGame\Binaries\Win64`, `Cyberpunk 2077\bin\x64`, `HITMAN 3\Retail`, `Warhammer 40,000 DARKTIDE\binaries`, `The Witcher 3\bin\x64_dx12`_
+> 
+> * Check that you have enabled DLSS2+, XeSS or FSR2+ from game options and are opening the overlay **while in-game, not inside game settings**
+>   * Some games tend to disable upscalers in Settings menus or inventories _(e.g. Remedy games, RDR2)_, so it's crucial to check while walking around in the game world
+> 
+> * If you are using **RTSS** (MSI Afterburner, CapFrameX), please try **shutting it down** first. When using **OptiFG**, please disable RTSS for best compatibility.
+>   * If closing RTSS helps, then please check below - [**In-Game Menu**](#in-game-menu)
+
+---
+
 ## Table of Contents
 
 * [**In-Game Menu**](#in-game-menu)  
@@ -18,6 +35,7 @@
 
 ## In-Game Menu
 * If you are using RTSS (MSI Afterburner, CapFrameX), please **enable Use MS Detours API hooking** in RTSS Setup/Settings (and try updating RTSS also if possible).
+* **XeFG** usually requires **disabling Inject Reflex Markers** to work properly.
 
 ![image](https://github.com/optiscaler/OptiScaler/assets/35529761/8afb24ac-662a-40ae-a97c-837369e03fc7)
 
