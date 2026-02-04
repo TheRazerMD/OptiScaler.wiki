@@ -1,0 +1,35 @@
+[cols="1,1"]
+|===
+|**Version**
+|0.9-pre9
+
+|**Filename**
+|-
+
+|**OS**
+|-
+
+|**GPU**
+|-
+
+|**Inputs**
+|FSR2-only
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+a|
+* **OptiScaler can't hook FSR2 inputs in DX12 nor Vulkan!**
+** No fix so far, Opti isn't useable
+
+|**Notes**
+a|
+* -
+
+|**Reported By**
+|TheRazerMD
+|=== 
