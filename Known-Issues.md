@@ -12,6 +12,11 @@
 > 
 > * If you are using **RTSS** (MSI Afterburner, CapFrameX), please try **shutting it down** first. When using **OptiFG**, please disable RTSS for best compatibility.
 >   * If closing RTSS helps, then please check below - [**In-Game Menu**](#in-game-menu)
+> 
+> * If you see the Opti splash message in the bottom left, but can't open the Overlay with Insert (or Alt + Insert), then **try changing the shortcut key**
+>   * `ShortcutKey=` in **OptiScaler.ini**, default (auto) is **0x2D** (which corresponds to VK_INSERT/Insert key)
+>   * If you want to use e.g. Home button, that would be **0x24** (VK_HOME/Home key) - set `ShortcutKey=0x24`
+>   * For all keycode values, you can check this link - [**Virtual-Key Codes**](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes)
 
 ---
 
