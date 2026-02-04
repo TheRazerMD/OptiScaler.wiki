@@ -65,43 +65,81 @@ With the release of OptiScaler 0.9, the FG section has received a major rewrite/
   * **RDNA4** automatically uses **FSR4-FG**, while **other GPUs** are limited to **FSR3-FG**
 
 ### XeFG
-* Works on all GPUs with DP4a support
+* Works on GPUs with DP4a support
   * **Intel Arc** uses the **XMX** model, while **other GPUs** use the general **DP4a** model
 * **XeMFG** support is currently limited to **Intel Arc only!**
-* XeFG has some special requirements, so please read the 
+* XeFG has some special requirements, so please read the [**special XeFG section**](#xefg-requirements) below
 
 ---
 
 ## Example use cases
 
+* **Cyberpunk 2077** - DLSSG via SL -> XeFG/FSR-FG (or Nukems)
+* **The Last of Us Part II** - DLSSG via SL -> XeFG
+* **Lies of P** - FSR 3.1 FG -> FSR-FG/XeFG
+  * Latest version of the game has FSR 3.1 FG which works well as an FG Source  
 
+* **STAR WARS Jedi: Survivor** - DLSSG via SL -> FSR-FG/XeFG (Nukems works too)
+* **Warhammer 40,000: Darktide** - DLSSG via SL -> XeFG
+* **The Witcher 3: Wild Hunt** - Nukems 
+  * SL1 game, if you want FSR4-FG or XeFG, might try OptiFG -> XeFG/FSR-FG, but more info here - [Witcher 3 Compatibility Entry](https://github.com/optiscaler/OptiScaler/wiki/The-Witcher-3-Wild-Hunt)  
+
+* **Kingdom Come: Deliverance II** - OptiFG -> XeFG with HUDfix limit 1
 
 ---
 
 ## XeFG requirements
 
-* **XeFG doesn't work in exclusive fullscreen!** Make sure you are using **borderless window**.  **No Vulkan** support either!
+* **XeFG doesn't work in Exclusive Fullscreen!** 
+  * Make sure you are using **Borderless Windowed/Borderless Fullscreen/Fullscreen Windowed!**  
+
+* XeFG **doesn't support Vulkan**!  
+
 * **Do not use RTSS with Reflex injection when using XeFG!**
-* Easiest way to verify XeFG is working:
+  * For optimal compatibility, also **enable Use MS Detours API hooking** in RTSS Setup/Settings
+
+![ReflexMarkers](https://github.com/user-attachments/assets/cd349b14-fa9f-45a9-9b94-abd57abcfd50)
+
+---
+
+* **Easiest way to verify XeFG is working:**
   *  **Debug view** shows **pink vertical lines**
   * FPS jump + the **frametimes** will be **doubled/thicker** (but should be flat) - _Intel's own Flip Metering equivalent_
+
+![NoFG](https://github.com/user-attachments/assets/d02fd0be-e8f9-41cd-b66e-a12b773e88f1)
+![XeFG](https://github.com/user-attachments/assets/f567e803-600d-4842-ad3d-b03c7ba0c806)
+
+<details>
+<summary><b>Click here for XeFG Debug View example</b></summary>
+
+![XeFGDebug](https://github.com/user-attachments/assets/9ab22eca-203e-40ae-a889-5495f91350b0)
+
+</details>
+
+---
+
 * Due to how XeFG works, you might need to activate XeFG once and then restart the game for all settings to apply.
-* For Unreal Engine games, **in-game XeSS is not a valid upscaler input!** (no depth provided)
-* For Unreal Engine games, when trying to use **OptiFG(Upscaler) FG inputs with DLSS inputs selected in-game**, please **disable dilated motion vectors **
-  * Edit game's `Engine.ini` and add the command below, requires a free line space from last text *(check PCGW for config file location)*
-  * if the Engine.ini doesn't exist, you'll have to create it and possibly make it Read-Only if the game deletes it on boot or doesn't work in general
+  * _**Yellow XeFG restart text must be followed, otherwise e.g. character ghosting will be noticeable!**_
+
+---
+
+* For Unreal Engine games, **in-game XeSS is not a valid upscaler input!** (no depth provided by the XeSS UE plugin)  
+
+* For Unreal Engine games, when trying to use **OptiFG(Upscaler) FG Source with DLSS inputs selected in-game**, please **disable dilated motion vectors**
+  * To locate the game's `Engine.ini`, the easiest way is to go to **PCGW** and look at the **`Configuration file(s) location`** section.
+  * **Example** - for Clair Obscur Expedition 33, it's located in `%LOCALAPPDATA%\Sandfall\Saved\Config\Windows`, create if missing
+  * **Example** - for Witchfire, `%LOCALAPPDATA%\Witchfire\Saved\Config\WindowsNoEditor`
+  * _**If the `Engine.ini` doesn't exist, you'll have to create it, and possibly make it `Read-Only` if the game deletes it on boot or doesn't work in general.**_
+* Add the command below, _requires a free line space from last entry_
+
 ```ini
 [SystemSettings]
 r.NGX.DLSS.DilateMotionVectors=0
 ```
 
-Yellow XeFG restart text must be followed, otherwise ghosting will be noticeable
+---
 
-XeFG doesn't work in exclusive fullscreen. Requires using Borderless Windowed/Borderless Fullscreen/Fullscreen Windowed!
-Due to how XeFG works, you might need to activate XeFG once and then restart the game for all settings to apply - hence the yellow warning text.
-
-
-* If you have an issue where enabling XeFG (or maybe any FG) results in lower framerate than pre-FG, and you have HAGS ON, try disabling HAGS in System Settings - Display - Graphics - Advanced Graphics (requires restart). 
+* If you have an issue where enabling XeFG (or maybe any FG) results in lower framerate than pre-FG, and you have HAGS ON, **try disabling HAGS** in System Settings - Display - Graphics - Advanced Graphics (requires restart). 
   * HAGS = Hardware-accelerated GPU scheduling
   * This fixed an issue with XeFG in Hitman 3.
 
