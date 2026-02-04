@@ -1,3 +1,11 @@
+## Table of Contents
+* [**FG Source**](#fg-source---the-native-fg-which-the-game-supports)  
+* [**FG Output**](#fg-output---what-you-select-in-optiscaler-and-want-to-use)  
+* [**Example use cases**](#example-use-cases) 
+* [**XeFG requirements**](#xefg-requirements)  
+
+---
+
 # FG Source and FG Output
 
 With the release of OptiScaler 0.9, the FG section has received a major rewrite/revamp in order to expand support for different tech. This section will try explaining each setting and recommended use cases.  
@@ -120,6 +128,8 @@ With the release of OptiScaler 0.9, the FG section has received a major rewrite/
 
 * Due to how XeFG works, you might need to activate XeFG once and then restart the game for all settings to apply.
   * _**Yellow XeFG restart text must be followed, otherwise e.g. character ghosting will be noticeable!**_
+
+![YellowText](https://github.com/user-attachments/assets/06984eec-840d-4e34-8f29-d871f99406a8)
 
 ---
 
