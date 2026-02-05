@@ -1,8 +1,8 @@
 ## OptiFG (powered by FSR3 FG) + HUDfix (experimental HUD ghosting fix) 
 * **OptiFG** was added with **v0.7**  
 * **Only supported in DX12**  
-* **Experimental way of adding FSR3-FG to games without native Frame Generation**, can also be used as a last case scenario if native FG is not working properly  
-* _If the game has **native DLSS-FG**, it's recommended to rather use_ [_**Nukem's dlssg-to-fsr3 mod**_](https://github.com/optiscaler/OptiScaler/wiki/Nukem's-dlssg%E2%80%90to%E2%80%90fsr3)
+* **Experimental way of adding FG to games without native Frame Generation**, can also be used as a last case scenario if native FG is not working properly  
+* _If the game has **native DLSS-FG**, it's recommended to rather use DLSSG via SL or Nukems - [**Frame Generation Options**](Frame-Generation-Options)
 
 ---
 
