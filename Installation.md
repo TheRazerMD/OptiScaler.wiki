@@ -10,6 +10,21 @@
 
 * [**Updating Optiscaler**](Updating-Optiscaler)  
 
+## Compatibility with other mods (Reshade, SpecialK)
+* [Sideloading](Compatibility-with-other-mods-(Reshade,-SpecialK))  
+
+## Uninstallation
+* [Uninstallation](Uninstallation)
+
+---
+---
+---
+
+# ARCHIVE
+
+> [!NOTE]
+> * _**Fakenvapi and Nukems** are now **bundled with OptiScaler**, starting from **0.9 builds!**_
+
 ## Nukem's dlssg-to-fsr3 Installation
 * [Installation](Nukem's-dlssg‐to‐fsr3)
 
@@ -19,9 +34,5 @@
 ## Update OptiScaler when using DLSS Enabler  
 * [Update DLSS Enabler](Update-OptiScaler-when-using-DLSS-Enabler)
 
-## Compatibility with other mods (Reshade, SpecialK)
-* [Sideloading](Compatibility-with-other-mods-(Reshade,-SpecialK))  
 
-## Uninstallation
-* [Uninstallation](Uninstallation)
 
