@@ -2,18 +2,22 @@
 * **OptiFG** was added with **v0.7**  
 * **Only supported in DX12**  
 * **Experimental way of adding FG to games without native Frame Generation**, can also be used as a last case scenario if native FG is not working properly  
-* _If the game has **native DLSS-FG**, it's recommended to rather use DLSSG via SL or Nukems - [**Frame Generation Options**](Frame-Generation-Options)
+* Previously only supported FSR3-FG, now also supports **XeFG**, in addition to **FSR4-FG**
+* Unlike FSR3 FG, **XeFG/FSR4-FG deal with the HUD variably well** (might not even require HUDfix), while **FSR3-FG always requires HUDfix** 
+
+> [!NOTE]
+> * _If the game has **native DLSS-FG**, it's recommended to use DLSSG via SL or Nukems - [**Frame Generation Options**](https://github.com/optiscaler/OptiScaler/wiki/Frame-Generation-Options)_  
 
 ---
 
 > [!TIP]
 > **How it works?**
-> * Since FSR3-FG doesn't support HUD interpolation, it requires a HUDless resource to avoid HUD ghosting/garbling.  
+> * Since OptiFG doesn't receive the HUDless resource, this causes HUD ghosting/garbling.  
 > * In games without native FG, Optiscaler tries finding the HUDless resource when the user **enables HUDfix**.  
 > * Depending on how the game draws its UI/HUD, Optiscaler may or may not be successful in finding the HUDless resource.  
 
 > [!WARNING]
-> * _Since OptiFG is **not a "native" solution** and is _hacking-in/forcing_ FSR FG, you can expect issues such as games hanging when exiting, game crashing on boot, game crashing after toggling FG Active, crashing after a while of using OptiFG, not all things getting interpolated properly..._  
+> * _Since OptiFG is **not a "native" solution** and is _hacking-in/forcing_ FG, you can expect issues such as games hanging when exiting, game crashing on boot, game crashing after toggling FG Active, crashing after a while of using OptiFG, not all things getting interpolated properly..._  
 > * **OptiFG will not work with XeSS inputs in Unreal Engine games (no depth provided)!**  
 > * _OptiFG has gone through many modifications, but due to its **experimental nature**, it will always be possibly crash-prone. But when it works, it just works™._  
 
@@ -26,6 +30,14 @@
 > ![image](https://github.com/optiscaler/OptiScaler/assets/35529761/8afb24ac-662a-40ae-a97c-837369e03fc7)
 
 ---
+
+## LATEST GUIDE
+
+* **Show Detected UI** option can be used to verify if HUDfix limit is correctly marking only the UI or also marks extra stuff too
+
+---
+
+## OLD 0.7 GUIDE WITH JUST FSR3-FG
 
 > [!TIP]
 > **0.** Before starting with OptiFG, please check the [OptiFG HUDfix incompatible games list](https://github.com/optiscaler/OptiScaler/wiki/Hudfix-incompatible) where OptiFG won't work properly, meaning there will be HUD ghosting or just duplicated frames.
