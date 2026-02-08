@@ -11,6 +11,8 @@
 > * For **Luma Unreal Engine**, check [Luma UE](#luma-unreal-engine)  
 > * If the game doesn’t expose DLSS inputs, most likely it requires [Fakenvapi](Fakenvapi)  
 > * **Linux** devs managed to get FSR4 FP8 working on RDNA3 – performance overhead explains why no official support (yet?) 
+> * **Linux** devs managed to get FSR ML FG (Redstone) working on RDNA 4 and RDNA3 (slight performance overhead compared to FSR 3.1 FG for RDNA3)
+> * **Linux**: FSR ML FG needs per game WineCFG change for Windows compatibility flag changed from Windows 10 to Windows 11
 
 ### TEST EXPERIMENTAL BUILDS
 > [!TIP]
