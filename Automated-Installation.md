@@ -3,7 +3,7 @@
 > 
 > _We also have the Rolling/Nightly releases which might have some newer bleeding edge things_ - [_**Nightly builds**_](https://github.com/optiscaler/OptiScaler/releases/tag/nightly)
 > 
-> _**OptiScaler now comes bundled with latest Fakenvapi and Nukems dlssg-to-fsr3!**_  
+> _**OptiScaler 0.9+ now comes bundled with latest Fakenvapi and Nukems dlssg-to-fsr3!**_  
 >  
 > _Example image_
 >    
