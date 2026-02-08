@@ -3,7 +3,10 @@
 > 
 > _We also have the Rolling/Nightly releases which might have some newer bleeding edge things_ - [_**Nightly builds**_](https://github.com/optiscaler/OptiScaler/releases/tag/nightly)
 > 
-> Example image  
+> _**OptiScaler 0.9+ now comes bundled with latest Fakenvapi and Nukems dlssg-to-fsr3!**_  
+>  
+> _Example image_
+>    
 > ![image](https://github.com/user-attachments/assets/bdd6bc63-1729-4d53-872a-1ca482859a81)
 
 > [!NOTE]
@@ -15,6 +18,8 @@
 > * If Opti overlay is instantly disappearing after trying Insert a few times, maybe try **`Alt + Insert`** ([reported workaround](https://github.com/optiscaler/OptiScaler/issues/484) for alternate keyboard layouts).
 > * For some games (e.g. Dying Light 2), mouse doesn't work in the overlay, so keyboard navigation is required - Arrow keys, Tab and Space  
 >  
+> * Added enable/disable **FG shortcut key** - default is **`End`** _(customisable, Keybinds in Overlay, `FGShortcutKey` in INI)_
+
 For more info, please check [Readme - How it works?](https://github.com/optiscaler/OptiScaler?tab=readme-ov-file#how-it-works)
 
 
@@ -30,7 +35,10 @@ For more info, please check [Readme - How it works?](https://github.com/optiscal
 > [!IMPORTANT]
 > _(for _**Unreal Engine**_ games, look for the _**win_shipping.exe**_ in one of the subfolders, generally **`<path-to-game>\Game-or-Project-name\Binaries\Win64 or WinGDK\`**, **ignore** the `Engine` folder)_  
 > 
-> **Example paths** - _`Expedition 33\Sandfall\Binaries\Win64`_, `Jedi Survivor\SwGame\Binaries\Win64`, `Cyberpunk 2077\bin\x64`, `HITMAN 3\Retail`, `Warhammer 40,000 DARKTIDE\binaries`, `The Witcher 3\bin\x64_dx12`
+> **Example paths** 
+> * _`Expedition 33\Sandfall\Binaries\Win64`_, `Jedi Survivor\SwGame\Binaries\Win64`
+> * `Cyberpunk 2077\bin\x64`, `HITMAN 3\Retail` 
+> * `Warhammer 40,000 DARKTIDE\binaries`, `The Witcher 3\bin\x64_dx12`
 
 **2.** Rename OptiScaler's `OptiScaler.dll` (for old versions, it's `nvngx.dll`) to one of the [supported filenames](#optiscaler-supports-these-filenames) (preferred `dxgi.dll`, but depends on the game)$`^1`$  
 
@@ -46,29 +54,18 @@ For more info, please check [Readme - How it works?](https://github.com/optiscal
 > [!IMPORTANT]
 > _(for _**Unreal Engine**_ games, look for the _**win_shipping.exe**_ in one of the subfolders, generally **`<path-to-game>\Game-or-Project-name\Binaries\Win64 or WinGDK\`**, **ignore** the `Engine` folder)_  
 > 
-> **Example paths** - _`Expedition 33\Sandfall\Binaries\Win64`_, `Jedi Survivor\SwGame\Binaries\Win64`, `Cyberpunk 2077\bin\x64`, `HITMAN 3\Retail`, `Warhammer 40,000 DARKTIDE\binaries`, `The Witcher 3\bin\x64_dx12`  
+> **Example paths** 
+> * _`Expedition 33\Sandfall\Binaries\Win64`_, `Jedi Survivor\SwGame\Binaries\Win64`
+> * `Cyberpunk 2077\bin\x64`, `HITMAN 3\Retail` 
+> * `Warhammer 40,000 DARKTIDE\binaries`, `The Witcher 3\bin\x64_dx12`  
 
 **2.** Rename OptiScaler's `OptiScaler.dll` (for old versions, it's `nvngx.dll`) to one of the [supported filenames](#optiscaler-supports-these-filenames) (preferred `dxgi.dll`, but depends on the game)$`^1`$  
 
-* **Spoofing** is always **enabled** by default. If you want to disable it, then set `Dxgi=false` in _**OptiScaler.ini**_.
-* **Step 3** is no longer needed since **0.7.7-pre12/0.7.8** - only required in some rare edge case where Optiscaler can't automatically locate `nvngx_dlss.dll` when spoofing - in such cases, just notify us and we'll improve the locator
-* With the changes mentioned above, spoofing working properly means `nvngx replacement: Exists` will be mentioned in the Opti Overlay, and that's the important part, `nvngx.dll: Doesn't Exist` is irrelevant if nvngx replacement exists.
-
-~**3a.** **Either** locate the `nvngx_dlss.dll` file (for UE games, generally in one of the subfolders under `Engine/Plugins`), create a copy, rename the copy to `nvngx.dll` and put it beside Optiscaler~    
-
-~**3b.** **OR** download `nvngx_dlss.dll` from e.g. [TechPowerUp](https://www.techpowerup.com/download/nvidia-dlss-dll/) or [Streamline SDK repo](https://github.com/NVIDIAGameWorks/Streamline/tree/main/bin/x64) if you don't want to search, rename it to `nvngx.dll` and put it beside Optiscaler~   
-
-> [!TIP]
-> If **AMD/Intel** and **DLSS inputs** aren't visible even after selecting **Yes** during Install, game requires adding [**Fakenvapi**](https://github.com/optiscaler/OptiScaler/wiki/Fakenvapi)
+> [!NOTE]
+> * **Spoofing** is always **enabled** by default. If you want to disable it, then set `Dxgi=false` in _**OptiScaler.ini**_.
 
 ---
 
-> [!CAUTION]
-> ### If you need **Nukem** or **Fakenvapi**, now check their respective pages:
-> * [**NukemFG mod**](https://github.com/optiscaler/OptiScaler/wiki/Nukem's-dlssg%E2%80%90to%E2%80%90fsr3)
-> * [**Fakenvapi**](https://github.com/optiscaler/OptiScaler/wiki/Fakenvapi)
-
----
 > [!TIP]
 > *[1] Linux users should add renamed dll to overrides:*
 > ```
@@ -91,6 +88,35 @@ For more info, please check [Readme - How it works?](https://github.com/optiscal
 
 
 ---
+
 > [!NOTE]
 > ### _Example of correct AMD/Intel installation (with additional Fakenvapi and Nukem mod)_
+> _And now deprecated nvngx.dll renaming step_  
+>  
 > ![Installation](https://github.com/user-attachments/assets/977a2a68-d117-42ea-a928-78ec43eedd28)
+
+---
+---
+---
+---
+---
+
+### ARCHIVE
+
+* **Step 3** is no longer needed since **0.7.7-pre12/0.7.8** - only required in some rare edge case where Optiscaler can't automatically locate `nvngx_dlss.dll` when spoofing - in such cases, just notify us and we'll improve the locator
+* With the changes mentioned above, spoofing working properly means `nvngx replacement: Exists` will be mentioned in the Opti Overlay, and that's the important part, `nvngx.dll: Doesn't Exist` is irrelevant if nvngx replacement exists.
+
+~**3a.** **Either** locate the `nvngx_dlss.dll` file (for UE games, generally in one of the subfolders under `Engine/Plugins`), create a copy, rename the copy to `nvngx.dll` and put it beside Optiscaler~    
+
+~**3b.** **OR** download `nvngx_dlss.dll` from e.g. [TechPowerUp](https://www.techpowerup.com/download/nvidia-dlss-dll/) or [Streamline SDK repo](https://github.com/NVIDIAGameWorks/Streamline/tree/main/bin/x64) if you don't want to search, rename it to `nvngx.dll` and put it beside Optiscaler~   
+
+> [!TIP]
+> If **AMD/Intel** and **DLSS inputs** aren't visible even after selecting **Yes** during Install, game requires adding [**Fakenvapi**](https://github.com/optiscaler/OptiScaler/wiki/Fakenvapi)
+
+---
+
+> [!CAUTION]
+> ### If you need **Nukem** or **Fakenvapi**, now check their respective pages:
+> * [**NukemFG mod**](https://github.com/optiscaler/OptiScaler/wiki/Nukem's-dlssg%E2%80%90to%E2%80%90fsr3)
+> * [**Fakenvapi**](https://github.com/optiscaler/OptiScaler/wiki/Fakenvapi)
+
