@@ -5,7 +5,8 @@
 > 
 > _**OptiScaler now comes bundled with latest Fakenvapi and Nukems dlssg-to-fsr3!**_  
 >  
-> _Example image_  
+> _Example image_
+>    
 > ![image](https://github.com/user-attachments/assets/bdd6bc63-1729-4d53-872a-1ca482859a81)
 
 > [!NOTE]
@@ -29,6 +30,7 @@
 > [!TIP]
 > **2a.** For **AMD/Intel**, about using **DLSS Inputs** - it is necessary to select **Yes** if you intend to use Nukem mod, if you want Reflex->AL2 conversion, and especially if the game has only DLSS
 > * Selecting **No** to DLSS Inputs should **modify Optiscaler.ini** and change `Dxgi=auto` to **`Dxgi=false`**.
+>   * _This disables Dxgi spoofing_
 >  
 > * If **AMD/Intel** selected, BAT will look for **OptiPatcher compatibility** and will ask if you want to download it if support confirmed.
 >   * **OptiPatcher** - an Opti plugin used for unlocking DLSS/DLSS-FG inputs, avoids spoofing and performance overhead in supported games. More info available on [OptiPatcher Github](https://github.com/optiscaler/OptiPatcher)
