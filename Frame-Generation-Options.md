@@ -173,3 +173,6 @@ r.NGX.DLSS.DilateMotionVectors=0
 * Destroy All Humans! 2 - Reprobed
 * F.I.S.T.: Forged In Shadow Torch
 * Bright Memory Infinite
+
+> [!CAUTION]
+> _**It's not possible to update SL1 games to SL2!!!**_
