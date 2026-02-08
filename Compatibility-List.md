@@ -142,6 +142,7 @@
 [NINJA GAIDEN 2 Black](NINJA-GAIDEN-2-Black)  
 [NINJA GAIDEN 4](NINJA-GAIDEN-4)  
 [Nioh 2 – The Complete Edition](Nioh-2-The-Complete-Edition)  
+[Nioh 3](Nioh-3)  
 [No Man's Sky](No-Man's-Sky)  
 
 ## O
