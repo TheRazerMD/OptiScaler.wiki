@@ -34,7 +34,9 @@
 >  
 > * If **AMD/Intel** selected, BAT will look for **OptiPatcher compatibility** and will ask if you want to download it if support confirmed.
 >   * **OptiPatcher** - an Opti plugin used for unlocking DLSS/DLSS-FG inputs, avoids spoofing and performance overhead in supported games. More info available on [OptiPatcher Github](https://github.com/optiscaler/OptiPatcher)
->   * _All patches are made for the latest game version at the time of committing!_
+>     * _All patches are made for the latest game version at the time of committing!_
+>     * _BAT automatically downloads the latest OptiPatcher.asi from Github, moves it to the `plugins` folder, and sets `LoadAsiPlugins=true` in OptiScaler.ini_
+>     * _(OP) in Opti Overlay title means patching is successful and game version is supported_
 
 > [!IMPORTANT]
 > * If you get **`Access denied`** error during the install, it's most likely a permissions issue regarding your game folder.
