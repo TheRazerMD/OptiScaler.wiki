@@ -3,6 +3,7 @@
 * [**FG Output**](#fg-output---what-you-select-in-optiscaler-and-want-to-use)  
 * [**Example use cases**](#example-use-cases) 
 * [**XeFG requirements**](#xefg-requirements)  
+* [**List of SL1 games**](#list-of-sl1-games)
 
 ---
 
@@ -33,7 +34,8 @@ With the release of OptiScaler 0.9, the FG section has received a major rewrite/
 
 ### DLSSG via Streamline inputs 
 * Only supports **DX12** and **Streamline 2+ games**, _otherwise tooltip warns about unsupported version_
-  * _Doesn't support a small number of old SL1 games - e.g. The Witcher 3, Dying Light 2, A Plague Tale Requiem, Returnal, Marvel's Midnight Suns_
+  * _Doesn't support a small number of old SL1 games - e.g. The Witcher 3, Dying Light 2, A Plague Tale Requiem, Returnal_ 
+    * [List of SL1 games](#list-of-sl1-games)
 * Required to _**enable DLSS-FG in the game**_ and then _**tick (FG) Active in Opti's overlay**_
 * _A solution similar to our own version of Nukem’s mod, designed to be more versatile and forward-looking, with some trade-offs in legacy compatibility_ 
   * _Uses native swapchains for frame pacing, instead of SL one like Nukems_
@@ -155,3 +157,19 @@ r.NGX.DLSS.DilateMotionVectors=0
 
 * ***DO NOT USE Anti-Lag 1*** from Adrenaline with XeFG!
 * ***DO NOT USE Enhanced Sync*** from Adrenaline with XeFG!
+
+---
+
+### List of SL1 games:
+
+* The Witcher 3
+* Dying Light 2
+* Returnal
+* A Plague Tale Requiem
+* Marvel's Midnight Suns
+* Loopmancer
+* The Lord of the Rings Gollum
+* WRC Generations
+* Destroy All Humans! 2 - Reprobed
+* F.I.S.T.: Forged In Shadow Torch
+* Bright Memory Infinite
