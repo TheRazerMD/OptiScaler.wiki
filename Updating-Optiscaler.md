@@ -2,7 +2,7 @@
 
 _**Probably the easiest and "safest" method**_
 
-**1.** Run `Remove OptiScaler.bat`, press `Y` and this will remove Optiscaler files including the config file _(doesn't include Fakenvapi and Nukem)_  
+**1.** Run `Remove OptiScaler.bat`, press `Y` and this will remove all Optiscaler files _(including Fakenvapi, Nukems, OptiPatcher)_, but excluding the upscaler/FG binaries   
 **2.** Download **newer version** of Optiscaler  
 **3.** Just follow the **regular install**  
 
