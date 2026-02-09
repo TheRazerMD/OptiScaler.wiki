@@ -24,6 +24,7 @@
 |**Known Issues**
 a|
 * Trying to use Reflex on *AMD/Intel* will crash the game
+* Nukems is useable on Vulkan, but requires deleting Fakenvapi.dll, otherwise crash when Reflex gets enabled
 
 |**Notes**
 a|
