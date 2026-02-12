@@ -256,7 +256,7 @@ TEMPLATE FOR NEW ENTRIES
 | Demon Tides | ✔️ | | DLSS | Unity **DX11** (demo) | [1](https://github.com/user-attachments/assets/75dae2ce-608b-4081-88da-c0e5e69fc264) |
 | Desordre | ✔️ | | DLSS | FSR is not detected | [1](https://github.com/user-attachments/assets/454fbfec-17f5-4b16-88c4-4e025bd7e789)|
 | Destroy All Humans! 2 – Reprobed | ✔️ | | DLSS, FSR2 | Use Dx12 | [1](https://github.com/user-attachments/assets/39dfb564-d239-4397-b0b8-cb892906227f) [2](https://github.com/user-attachments/assets/b80a5c33-7e62-40a3-a38e-79f7f9ee20cb) |
-| Diablo II: Resurrected |  ✔️  | | DLSS |   | [1](https://github.com/user-attachments/assets/5c9f43a9-4bf3-4022-ac01-52af8854fd2e) |
+| [Diablo II: Resurrected](Diablo-II-Resurrected) | ✔️ | | DLSS | Signed Opti builds seem to work fine as `winmm.dll`  | [1](https://github.com/user-attachments/assets/01efa428-8f2f-45cc-8062-bf4211a8b94a) [2](https://github.com/user-attachments/assets/5c9f43a9-4bf3-4022-ac01-52af8854fd2e) |
 | [Diablo IV](Diablo-4) | ✔️ | |  DLSS | Use Dx12 |
 | [Directorate Novitiate (Demo)](Directorate-Novitiate) | ✔️ | |  DLSS, FSR3.1, XeSS |  | [1](https://github.com/user-attachments/assets/246d68e8-cef7-42f7-aeef-27d10b69a403)
 | Dolmen | ✔️ | |  DLSS | | [1](https://github.com/user-attachments/assets/4df9f4af-fbac-4d2f-b366-26314ac25945)|
@@ -300,13 +300,13 @@ TEMPLATE FOR NEW ENTRIES
 | F1 25 | ✔️ | | FSR3.1, XeSS | **Officially supported game**. Use OptiScaler in **offline mode ONLY!** Spoofing for DLSS inputs doesn't work, set `Dxgi=false`. | [1](https://github.com/user-attachments/assets/b27c6cb6-0e8b-481f-a1d1-f7bed3ab0c14) |
 | [F1 Manager 2024](F1-Manager-2024) | ✔️ | |  DLSS |   |  |
 | Fairy Tail 2 | ✔️ | | XeSS | | [1](https://github.com/user-attachments/assets/8de919dd-b582-4fb0-ba9e-c3bab581f16c) [1](https://github.com/user-attachments/assets/a5602d24-2308-40ec-9bee-e654cb138019)|
-| Faraday Protocol | ✔️ || DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/9dc404a9-ca4f-4018-9ada-58eeb07164c4)|
-| Farming Simulator 22  | ✔️ | ✅ |  DLSS, FSR3 | | [1](https://github.com/user-attachments/assets/27d3be1b-b8ad-4b6f-a5f0-6addb904629c) <br>🐧[1](https://github.com/user-attachments/assets/c3cd6d07-3919-4443-bd30-1ab90c02338a) |
-| Farming Simulator 25 | ✔️  | | DLSS, FSR3, XeSS | Ensure Detours API Hooking is enabled in RTSS overlay | [1](https://github.com/user-attachments/assets/4921cc63-d5ec-4bea-9e7f-69b8dbdbba20)|
+| Faraday Protocol | ✔️ | DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/9dc404a9-ca4f-4018-9ada-58eeb07164c4)|
+| Farming Simulator 22  | ✔️ | ✅ | DLSS, FSR3 | | [1](https://github.com/user-attachments/assets/27d3be1b-b8ad-4b6f-a5f0-6addb904629c) <br>🐧[1](https://github.com/user-attachments/assets/c3cd6d07-3919-4443-bd30-1ab90c02338a) |
+| Farming Simulator 25 | ✔️ | | DLSS, FSR3, XeSS | Ensure Detours API Hooking is enabled in RTSS overlay | [1](https://github.com/user-attachments/assets/4921cc63-d5ec-4bea-9e7f-69b8dbdbba20)|
 | Ferocious | ✔️ | | DLSS | Unity DX11 game | [1](https://github.com/user-attachments/assets/5e59c941-bf61-4dfa-840f-849ad12f02d0) [2](https://github.com/user-attachments/assets/d43b681b-5512-453b-ad09-ff4c3b23b519) |
-| [Final Fantasy VII Rebirth](FINAL-FANTASY-VII-REBIRTH) |  ✔️  | ✅ |  DLSS  | Spoofing within the mod will cause some stutter. It’s needed to be able to use DLSS inputs though. Turning off SAM will help reduce that. | [1](https://github.com/user-attachments/assets/6ee5e3f7-a3f5-47ab-b71f-d9b2e7a71756)  |
-| [Final Fantasy XIV](Final-Fantasy-XIV-Dawntrail) | ✔️ |  |  DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. Requires [Fakenvapi](Fakenvapi). | [1](https://github.com/user-attachments/assets/86f03747-3a4c-4660-a464-1b9d408034f8) [2](https://github.com/user-attachments/assets/cfb4f0cd-03aa-4bf1-b09c-4b4fd857b188) |
-| [Final Fantasy XVI](FINAL-FANTASY-XVI) |  ✔️  | ✅ |  DLSS, FSR3  | Enable [Non-Linear PQ Input](#Image-Quality) for better image quality  | [1](https://github.com/user-attachments/assets/9295a4b7-3391-4773-8909-2d0abe625a17) [2](https://github.com/user-attachments/assets/4530911f-7c29-4f10-9e0a-e4b79fe69325) |
+| [Final Fantasy VII Rebirth](FINAL-FANTASY-VII-REBIRTH) | ✔️ | ✅ | DLSS | Use OptiPatcher for AMD/Intel to avoid any extra spoofing performance overhead or stutters | [1](https://github.com/user-attachments/assets/d4e0a57a-4f7d-48ba-ab07-5183006d8fea) [2](https://github.com/user-attachments/assets/6ee5e3f7-a3f5-47ab-b71f-d9b2e7a71756)  |
+| [Final Fantasy XIV](Final-Fantasy-XIV-Dawntrail) | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. Requires [Fakenvapi](Fakenvapi). | [1](https://github.com/user-attachments/assets/86f03747-3a4c-4660-a464-1b9d408034f8) [2](https://github.com/user-attachments/assets/cfb4f0cd-03aa-4bf1-b09c-4b4fd857b188) |
+| [Final Fantasy XVI](FINAL-FANTASY-XVI) | ✔️ | ✅ | DLSS, FSR3 | Enable [Non-Linear PQ Input](#Image-Quality) for better image quality  | [1](https://github.com/user-attachments/assets/9295a4b7-3391-4773-8909-2d0abe625a17) [2](https://github.com/user-attachments/assets/4530911f-7c29-4f10-9e0a-e4b79fe69325) |
 | Finnish Cottage Simulator | ✔️ | | DLSS, FSR3.1, XeSS | FSR3.1 crashes without [Unreal Engine Tweaks](Unreal-Engine-Tweaks). Engine.ini must be created and also made read-only. use Non-Linear sRGB to fix flashing gfx with DLSS input | [1](https://github.com/user-attachments/assets/536337a6-847e-45c3-ae7c-b742b6b5d120)|
 | Firefighting Simulator: Ignite | ✔️ | | DLSS, FSR3 | | [1](https://github.com/user-attachments/assets/05bc7b8e-36eb-4cfc-9779-070898eae9f8) |
 | Firmament | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/65cd4842-84bb-4393-809f-28dadf40f182)|
