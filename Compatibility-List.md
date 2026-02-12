@@ -55,6 +55,7 @@
 [Dead Island 2](Dead-Island-2)  
 [Dead Space (2023)](Dead-Space-Remake)  
 [Death Stranding Director's Cut](Death-Stranding-Director's-Cut)  
+[Diablo II: Resurrected](Diablo-II-Resurrected)  
 [Diablo 4](Diablo-4)  
 [Directorate Novitiate](Directorate-Novitiate)   
 [DOOM Eternal](DOOM-Eternal)  
