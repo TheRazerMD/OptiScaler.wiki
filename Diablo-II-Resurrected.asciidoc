@@ -1,0 +1,35 @@
+[cols="1,1"]
+|===
+|**Version**
+|0.9-pre9
+
+|**Filename**
+|`winmm.dll`
+
+|**OS**
+|Win 11 24H2
+
+|**GPU**
+|9070XT
+
+|**Inputs**
+|DLSS
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+a|
+* **Game detects unsupported software and shuts down!**
+** Unsigned Opti builds get detected
+
+|**Notes**
+a|
+* **Signed Opti builds** seem to work fine as `winmm.dll`
+
+|**Reported By**
+|TheRazerMD
+|=== 
