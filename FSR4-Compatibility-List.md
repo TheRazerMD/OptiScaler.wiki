@@ -39,6 +39,7 @@
 >  <summary><b>Click here for more info</b></summary>
 >  
 > * _**FSR 4.0.3 requires [Proton GE 10-27](https://github.com/GloriousEggroll/proton-ge-custom/releases) or any other newer which contains latest VKD3D which added FSR 4.0.3/FFX SDK 2.1 support in order to work**_  
+> * _Also requires `Mesa 25.2+` for FSR4-FG to work and setting `Proton prefix` to **Windows 11** with Winecfg (might require per-game)_
 > * FFX 2.0 SDK (which Opti 0.7.9+ uses) now comes with the `Upscaler dll` which also contains built-in FSR 4.0.2. To downgrade back to FSR 4.0.0, you'll also have to replace the AMD files with the old ones from FFX SDK 1.1.4/Opti 0.7.8, along with providing the `amdxcffx64.dll`. 
 >  
 > Setup guide is for Linux Proton with FSR4 
@@ -663,8 +664,8 @@ TEMPLATE FOR NEW ENTRIES
 | World War Z |  ❌  |  | FSR2 | Vulkan |   |
 | WRC Generations | ✔️ |  | DLSS | [Fakenvapi](Fakenvapi) is required | [1](https://github.com/user-attachments/assets/3629b43e-f056-4292-975e-732e67110523) |
 | Wreckfest 2 | ✔️ |  | DLSS, FSR3 | **Officially supported game**. Update brought FSR/DLSS upscaling. | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
-| Wrench | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/4acd382f-bd2f-4269-bcbf-3981c030ed04)|
-| [WUCHANG: Fallen Feathers](WUCHANG-Fallen-Feathers) | ✔️ |  | FSR3.1 | **Officially supported game**. | [1](https://github.com/user-attachments/assets/3c41e795-5959-424d-abf3-dae58882f501) |
+| Wrench | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/4acd382f-bd2f-4269-bcbf-3981c030ed04) |
+| [WUCHANG: Fallen Feathers](WUCHANG-Fallen-Feathers) | ✔️ |  | FSR3.1, DLSS | **Officially supported game**. | [1](https://github.com/user-attachments/assets/a483808e-253b-4dad-beea-a21d3ed8ec0f) [2](https://github.com/user-attachments/assets/3c41e795-5959-424d-abf3-dae58882f501) |
 | [Wuthering Waves](Wuthering-Waves) | ✔️ |  | DLSS, FSR3.1 |  **Online game, use at your own risk!** Works with `dxgi.dll ` or `winmm.dll ` in latest game update, launch game from `Client-Win64-Shipping.exe`. | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
 | Xuan-Yuan Sword VII | ✔️ | | DLSS | Use DX12 mode |[1](https://github.com/user-attachments/assets/98b47db6-47fc-4b96-92c9-c7f3cea29f98) |
 | [Zenless Zone Zero](Zenless-Zone-Zero) | ✔️ | | DLSS | **Online game, use at your own risk!** Use DX12 mode and enable non-linear sRGB to fix the black screen output. |[1](https://github.com/user-attachments/assets/57ab4580-4a31-47d8-bef8-ccb929d64608)
