@@ -24,11 +24,12 @@
 |**Known Issues**
 a|
 * **Game detects unsupported software and shuts down!**
-** Unsigned Opti builds get detected
+** Unsigned Opti builds may get detected
 
 |**Notes**
 a|
 * **Signed Opti builds** seem to work fine as `winmm.dll`
+** if `dxgi.dll` doesn’t work, then try `winmm.dll`
 
 |**Reported By**
 |TheRazerMD
