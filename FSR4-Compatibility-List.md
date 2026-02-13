@@ -125,12 +125,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **532**  
+> **Working** :muscle: – **533**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 08 February 2026_
+> _Last updated – 14 February 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -357,6 +357,7 @@ TEMPLATE FOR NEW ENTRIES
 | Hello Neighbor 2 | ✔️ | | DLSS | No DLSS option visible in game settings but DLSS input is working in Opti menu | [1](https://github.com/user-attachments/assets/2e433c3c-49ae-4bd4-bdde-2205986dffc5) |
 | Hi-Fi RUSH | ✔️ |  | DLSS, XeSS |   | [1](https://github.com/user-attachments/assets/155af122-b972-4cc0-8636-e8e3fe13784b) [2](https://github.com/user-attachments/assets/2b431be0-2079-4fad-b84a-3f9aeebc7ab2) |
 | High On Life | ✔️ | | DLSS, XeSS |   | [1](https://github.com/user-attachments/assets/fc856856-6db4-47b9-b71c-203a11c231fa) [2](https://github.com/user-attachments/assets/96716ae5-561f-4e65-883e-e62db96b173b) [3](https://github.com/user-attachments/assets/a834011b-5a54-46c5-818e-1d54e355528b) |
+| High On Life 2 | ✔️ | | DLSS, FSR3.1 |   | [1](https://github.com/user-attachments/assets/21838b2a-b2c1-4028-9e56-649c2b5e689d) [2](https://github.com/user-attachments/assets/cc34188b-0425-4fc5-bb4b-ba914b1acb9e) |
 | Highrise City | ✔️ | | DLSS | Run in Dx12 mode | [1](https://github.com/user-attachments/assets/12c6c442-8381-44bc-b1e8-ffe0b8e82e1e) |
 | [Hitman: World of Assassination](HITMAN-3-World-of-Assassination) | ✔️ | ✅ | DLSS, XeSS | Spoofing disables RT options, better use XeSS inputs on Intel/AMD. | [1](https://github.com/user-attachments/assets/2bfb6f4a-0eae-4603-b0e5-2cdfc6e3677f) [2](https://github.com/user-attachments/assets/f6ab9be9-1249-45f0-bd6c-2e2025f10bfa) <br>🐧[1](https://github.com/user-attachments/assets/c105461f-ddd5-47d6-9f21-8e6ba97e73a6) [2](https://github.com/user-attachments/assets/b323f5d8-f574-41f6-a4fe-996ca854ece1) |
 | [Hogwarts Legacy](Hogwarts-Legacy) |  ✔️  |  | DLSS, XeSS, FSR3.1 | DLSS inputs have some dark checkboard artifacts, try FSR or XeSS inputs to fix. Spoofing Nvidia/DLSS inputs causes significant performance overhead in both raster and ray tracing on Windows. Set `Dxgi=false` in the OptiScaler.ini if DLSS FG/Reflex aren’t needed. | [1](https://github.com/user-attachments/assets/93efac59-5a15-4d24-991c-2d45ec02923c) [2](https://github.com/user-attachments/assets/9b12fa96-a8fa-484b-84e3-2e18d4c37a40) |
