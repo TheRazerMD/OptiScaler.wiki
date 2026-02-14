@@ -125,7 +125,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **533**  
+> **Working** :muscle: – **534**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -168,7 +168,7 @@ TEMPLATE FOR NEW ENTRIES
 | Assetto Corsa Competizione | ✔️ | ✅ | DLSS | Use `-dx12` to force Dx12 mode, default DX11 mode also works |  [1](https://github.com/user-attachments/assets/6e6c391d-4971-4c6d-b692-c3d91a58aa1b) [2](https://github.com/user-attachments/assets/25eff92c-505f-4068-96c7-a15e30bcd5ab) <br>🐧[1](https://github.com/user-attachments/assets/bf621b61-704a-437f-8773-e316aea8d81f) |
 | Assetto Corsa EVO | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/6f440340-b829-4502-b982-06467f37b35b) |
 | [Assetto Corsa Rally](Assetto-Corsa-Rally) | ✔️ |  | DLSS, XeSS, FSR3.1 | FSR3.1 inputs require Engine.ini command to stop crashing, check [Compatibility entry](Assetto-Corsa-Rally) | [1](https://github.com/user-attachments/assets/a224f024-2556-4827-8785-46f861ac43f7) [2](https://github.com/user-attachments/assets/d857c027-0bb5-4e5d-bee8-28caee60344b) [3](https://github.com/user-attachments/assets/46311d02-62d5-4689-8ef5-288037b60cb0) |
-| Asterigos: Curse of the Stars | ✔️ | ✅ | FSR2 | FSR quality setting needs to be changed in-game for Optiscaler to detect FSR2 input | [1](https://github.com/user-attachments/assets/ff7e5621-c3cf-47e0-8c53-8df344c4a7d6) [2](https://github.com/user-attachments/assets/130cdc96-56d7-4fe3-9267-db32121ed72b) <br>🐧[1](https://github.com/user-attachments/assets/ceebbada-ce42-4cff-865c-672a4f13c7eb) |
+| Asterigos: Curse of the Stars | ✔️ | ✅ | FSR2 | FSR quality setting needs to be changed in-game for Optiscaler to detect FSR2 input | [1](https://github.com/user-attachments/assets/beb98e3a-b9f7-47e2-a06a-0e6c5cebb7f5) [2](https://github.com/user-attachments/assets/ff7e5621-c3cf-47e0-8c53-8df344c4a7d6) [3](https://github.com/user-attachments/assets/130cdc96-56d7-4fe3-9267-db32121ed72b) <br>🐧[1](https://github.com/user-attachments/assets/ceebbada-ce42-4cff-865c-672a4f13c7eb) |
 | Astrobotanica | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/957b5bc8-60fc-4e80-8664-55aefb3fc823) [2](https://github.com/user-attachments/assets/293daee0-11c4-45c9-b4ae-2d959580ec68)|
 | Atelier Yumia | ✔️ | | XeSS | | [1](https://github.com/user-attachments/assets/888d2b59-b950-4450-9a5c-377edce8be0a) [2](https://github.com/user-attachments/assets/95294b65-a9ff-4d6d-a31a-fbae1d69f840) [3](https://github.com/user-attachments/assets/58e92ae9-6f15-4e5b-b020-1e3201052cce)|
 | Atomic Heart | ✔️ | ✅ | DLSS, FSR2 | Use `Fsr2Pattern=true` in the .ini for FSR2 inputs, if you cant turn FSR2 inputs on make sure ray tracing is off. | [1](https://github.com/user-attachments/assets/124b31af-8079-4397-abb0-b966772f729e) <br>🐧[1](https://github.com/user-attachments/assets/e59e1bf9-6c01-4160-89cb-f68142ae89d3) [2](https://github.com/user-attachments/assets/47974f31-b2fb-4aba-b171-1aece02c08f5) |
@@ -282,7 +282,7 @@ TEMPLATE FOR NEW ENTRIES
 | Empyreal | ✔️ | | FSR3, XeSS | | [1](https://github.com/user-attachments/assets/2ded9213-b865-484b-b7f2-7df797f2991f)|
 | Enshrouded  |  ❌  | |  DLSS  | Vulkan, shimmering grass and fog. |
 | Enotria: The Last Song | ✔️ | |  DLSS, FSR3, XeSS | **Officially supported game**. Run game with `-dx12` launch parameter. | [1](https://github.com/user-attachments/assets/ad70015d-da59-4873-b77b-e366b88f54cb)|
-| Epic Mickey Rebrushed | ✔️ | | XeSS | | [1](https://github.com/user-attachments/assets/2af55237-bfb4-4f62-a07a-7dfa9fc7d41b) [2](https://github.com/user-attachments/assets/b042bbbf-9b8b-45ae-8a55-9c08659a816d)|
+| Epic Mickey Rebrushed | ✔️ | | XeSS | | [1](https://github.com/user-attachments/assets/7520e435-0dcc-416b-90f6-a4ea99e7c8d6) [2](https://github.com/user-attachments/assets/2af55237-bfb4-4f62-a07a-7dfa9fc7d41b) [3](https://github.com/user-attachments/assets/b042bbbf-9b8b-45ae-8a55-9c08659a816d)|
 | Ereban: Shadow Legacy | ✔️ | | DLSS | Unity game, Dx11 only. | [1](https://github.com/user-attachments/assets/4e055654-6362-4c2a-ae07-35e044dd04e1) |
 | Ertugrul of Ulukayin | ✔️ | | DLSS, XeSS, FSR3.1 | FSR3.1 crashes without [Unreal Engine Tweaks](Unreal-Engine-Tweaks). Engine.ini must be created and also made read-only | [1](https://github.com/user-attachments/assets/ac444025-6ca2-4364-92b3-38294457004d) |
 | Escape from Naraka | ✔️ | |  DLSS | |[1](https://github.com/user-attachments/assets/26340fdd-105b-45b8-b49c-f93a5ed8595f)|
@@ -509,10 +509,11 @@ TEMPLATE FOR NEW ENTRIES
 | [Rise of the Tomb Raider](Rise-of-the-Tomb-Raider) | ✔️ | ✅ | DLSS | | [1](https://github.com/user-attachments/assets/81038153-0b77-4515-9401-a7501c6faaac) <br>🐧[1](https://github.com/user-attachments/assets/4d7b2b0d-6205-451a-b511-d0621f13d7a3) |
 | Riven | ✔️ |  | DLSS | Might require [Non-Linear sRGB Input](#Image-Quality), but FSR 4.0.2 does seem fine without it. Only DLSS inputs work.  | [1](https://github.com/user-attachments/assets/a074623c-9634-403b-95e4-954cc1689426) [2](https://github.com/user-attachments/assets/609e4c40-297b-4455-a11f-19ceba08ec3a) |
 | Roadcraft | ✔️ | ✅ | DLSS, FSR3 | **Officially supported game** | [1](https://github.com/user-attachments/assets/a012c78c-faed-4ff0-8fab-d01f7c40a4c2) <br>🐧[1](https://github.com/user-attachments/assets/ed099602-3c75-46d0-8ab9-7b5fb52a5072) |  
-| [RoboCop: Rogue City](Robocop-Rogue-City) |  ✔️  | ✅ | FSR3  |   | [1](https://github.com/user-attachments/assets/0f4f5399-7162-48ee-a86f-eb3582fd76dc) |  
+| [RoboCop: Rogue City](Robocop-Rogue-City) | ✔️ | ✅ | FSR3 |   | [1](https://github.com/user-attachments/assets/0f4f5399-7162-48ee-a86f-eb3582fd76dc) |  
 | [RoboCop: Rogue City – Unfinished Business](Robocop-Rogue-City-%E2%80%90-Unfinished-Business) |  ✔️  |  | DLSS, FSR3.1, XeSS | DLSS inputs may flicker on balanced preset, use different inputs if so. Can also enable [Non-Linear sRGB Input](#Image-Quality) instead, but it may introduce ghosting in dark areas. | [1](https://github.com/user-attachments/assets/2bdaaa12-cd13-4478-be46-f220e958adcc) |
 | Robots at Midnight | ✔️ | | DLSS | DLSS is enabled by default | [1](https://github.com/user-attachments/assets/5e37bbde-20e5-4354-a56f-93739fea5f05)|
 | Romancelvania | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter, Dx11 mode has low performance. | [1](https://github.com/user-attachments/assets/edebc6e5-208f-493a-ad40-d50b8e6f602d) |
+| ROMEO IS A DEAD MAN | ✔️ |  | DLSS, FSR3.1, XeSS |  | [1](https://github.com/user-attachments/assets/93436f17-b456-456e-9ac5-023a3946d067) [2](https://github.com/user-attachments/assets/7b663e80-c9ed-495d-a3fd-aa7568d80cf9) [3](https://github.com/user-attachments/assets/d28eb884-637a-4b35-b3dd-fcb620b42f93) |
 | Roundtrip | ✔️ | | DLSS | Unity game (DX12) | [1](https://github.com/user-attachments/assets/e3b504c7-6df3-4e62-af7d-57e5fc0f53db) |
 | Rune Factory: Guardians of Azuma | ✔️ | | DLSS | `EnableFsr3Inputs=false` must be set in OptiScaler.ini to prevent a crash during startup. | [1](https://github.com/user-attachments/assets/ac38a779-bfd0-4505-b874-329010af8c54)
 | Runescape: Dragonwilds | ✔️ | | DLSS, FSR3.1 | Early Access game - online co-op or offline singleplayer  | [1](https://github.com/user-attachments/assets/ddd88bf9-298c-4217-94e2-0c5b9b463f16) [2](https://github.com/user-attachments/assets/23fa56d6-bd9e-498d-8864-e5b0f5b2127c)|
