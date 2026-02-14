@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.7.8
+|0.7.8, 0.9-pre9
 
 |**Filename**
 |`dxgi.dll`
@@ -19,7 +19,9 @@
 |For FSR4 output, try `Non-Linear PQ Input` - may improve image quality.
 
 |**FG-Settings**
-|Opti FG on / HUDFix 2 / Immediate Capture On / Async On
+a|
+* OptiFG on / HUDFix 2 / Immediate Capture ON / Async On
+** Maybe OptiFG -> XeFG/FSR-FG, HUDfix 1, Extended ON with/without Immediate ON
 
 |**Known Issues**
 a|
