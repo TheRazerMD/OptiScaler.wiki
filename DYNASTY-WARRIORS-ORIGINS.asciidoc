@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.9-pre4
+|0.9-pre9
 
 |**Filename**
 |`dxgi.dll`
@@ -24,6 +24,7 @@
 |**Known Issues**
 a|
 * Streamline/DLSS-FG doesn't provide a HUDless resource - Nukems and DLSSG SL -> FSR-FG will have ghosting issues, but DLSSG SL -> XeFG should deal with it more or less well
+* *Intel* users might need to set Dxgi=true to unlock DLSS/DLSS-FG
 
 |**Notes**
 |-
