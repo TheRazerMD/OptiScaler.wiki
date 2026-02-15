@@ -21,6 +21,8 @@
 |**FG-Settings**
 a|
 * DLSSG via SL -> XeFG/FSR4-FG
+* FSR3.1-FG -> XeFG
+** _Seems to have a useable HUDless unlike DLSSG_
 
 |**Known Issues**
 a|
