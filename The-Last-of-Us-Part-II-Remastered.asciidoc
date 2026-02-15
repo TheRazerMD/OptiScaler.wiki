@@ -22,7 +22,9 @@ a|
 ** DLSS is locked without spoofing, but FSR/XeSS upscaling inputs work just fine, use them instead.
 
 |**FG-Settings**
-|-
+a|
+* FG Input: DLSSG via Streamline or FSR3.1 FG
+* Brightness set 0 in game settings, otherwise UI may not be detected properly
 
 |**Known Issues**
 |-
@@ -37,5 +39,5 @@ a|
 ** *_Not needed since SL Spoof already unlocks it_*
 
 |**Reported By**
-|TheRazerMD
+|TheRazerMD, reimner
 |=== 
