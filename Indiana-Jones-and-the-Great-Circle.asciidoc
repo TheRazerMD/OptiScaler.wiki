@@ -4,13 +4,13 @@
 |0.9-pre9
 
 |**Filename**
-|`winmm.dll`
+|`winmm.dll`, `dxgi.dll`, `OptiScaler.asi`
 
 |**OS**
 |Win 11 24H2
 
 |**GPU**
-|RX 6950XT, 9070XT
+|RX 6950XT, 9070XT, RTX 5070 Ti
 
 |**Inputs**
 |FSR3.1, XeSS, DLSS
@@ -21,6 +21,7 @@
 |**FG-Settings**
 a|
 * Nukems
+* Native FSR3.1 FG - replace upscaler with DLSS/XeSS if needed
 
 |**Known Issues**
 a|
@@ -32,14 +33,13 @@ a|
 
 * RTSS overlay might conflict with Optiscaler - when RTSS active, Opti overlay is invisible, when you hide RTSS, Opti overlay works fine
 * While FSR FG is turned ON, RTSS overlay causes crashes - https://forums.guru3d.com/threads/doom-the-dark-ages-and-overlay-compatibility.456384/[workaround]
+* While FSR FG is turned ON, OptiScaler overlay causes crashes - set `OverlayMenu=false` or use Nukems instead.
 
 |**Notes**
-a|
-* Using Optiscaler as `winmm.dll` works
-* FSR 3.1 FG sadly isn't decoupled, but you can replace FSR with XeSS and still use FSR-FG (should work with DLSS also)
+|-
 
 |**Reported By**
-|TheRazerMD
+|TheRazerMD, san9
 |=== 
 
 ---
