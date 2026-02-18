@@ -24,17 +24,19 @@
 
 * [**In-Game Menu**](#in-game-menu)  
 * [**Steam Input and Overlays Disabled**](#steam-input-and-overlays-disabled)  
-* [**Output Scaling greyed out**](#output-scaling-greyed-out) 
+* [**Output Scaling greyed out**](#output-scaling-greyed-out)  
+* [**Upscale Ratio Override issues**](#upscale-ratio-override-issues)  
 * [**Resource Barriers**](#resource-barriers)  
 * [**Exposure Texture**](#exposure-texture)  
 * [**XeSS issues**](#xess-issues)  
+* [**XeFG issues**](#xefg-issues)  
 * [**Intel Arc spoofing issues**](#intel-arc-spoofing-issues)  
 * [**Performance Issues**](#performance-issues)  
-* [**Display Resolution Motion Vectors**](#display-resolution-motion-vectors)
-* [**Graphical Corruption and Crashes**](#graphical-corruption-and-crashes)
-* [**Shader Compilation error on Linux**](#shader-compilation-error-on-linux)
-* [**DirectX 11 with DirectX 12 Upscalers**](#directx-11-with-directx-12-upscalers)
-* [**Legacy In-game Menu**](#legacy-in-game-menu)
+* [**Display Resolution Motion Vectors**](#display-resolution-motion-vectors)  
+* [**Graphical Corruption and Crashes**](#graphical-corruption-and-crashes)  
+* [**Shader Compilation error on Linux**](#shader-compilation-error-on-linux)  
+* [**DirectX 11 with DirectX 12 Upscalers**](#directx-11-with-directx-12-upscalers)  
+* [**Legacy In-game Menu**](#legacy-in-game-menu)  
 
 ---
 
@@ -62,6 +64,17 @@
 > [!NOTE]
 > **Solution**
 > * To unlock OS, disable Dilated MVs through Engine.ini - check [Wiki link](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks)
+
+## Upscale Ratio Override issues
+
+* Some games don't support DLAA/Native AA since they were never configured for it. That's when overriding the Upscale Ratio to 1.0 causes a problem.
+* **Problem** - overriding to Upscale Ratio 1.0 disables the upscaler and OptiScaler says _"Please activate XeSS/DLSS/FSR"_
+
+> [!NOTE]
+> **Solution**
+> * These games require **atleast 1.01 ratio override!**
+> * _For games that check the ratio each frame, if you're overriding from the Opti Overlay, it is recommended to first write 1.1, then add the 0 in-between to get 1.01, in order to avoid the upscaler disabling itself._
+> * If you want to override through OptiScaler.ini, check here for [overriding all presets](https://github.com/user-attachments/assets/82a5f950-fb25-44a9-898f-60ef289296b8) or [overriding per-preset](https://github.com/user-attachments/assets/ee685898-a85b-45eb-b935-9b375b293bd4)
 
 ## Resource Barriers
 * The Unreal Engine DLSS plugin is known to send DLSS resources in the wrong state.  
@@ -114,6 +127,10 @@ BuildPipelines=false
 CreateHeaps=false
 ```
 * OUTDATED WITH NEWER XESS - In some cases downloading the latest version of [DirectX Shader Compiler](https://github.com/microsoft/DirectXShaderCompiler/releases) and extracting `dxcompiler.dll`, `dxil.dll` from `bin\x64\` next to the game exe file resolved this issue.
+
+## XeFG issues
+* XeFG requirements and issues are already explained in their own section in the **FG Options** Wiki entry.
+  * [Frame Generation Options](https://github.com/optiscaler/OptiScaler/wiki/Frame-Generation-Options#xefg-requirements)
 
 ## Intel Arc spoofing issues
 * Intel Arc GPUs seem to present weird colour "rainbow" artifacts in some games when spoofing to Nvidia (e.g. Robocop Rogue City, STALKER 2). 
