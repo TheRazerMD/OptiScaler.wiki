@@ -27,9 +27,12 @@ a|
 a|
 * **Disable Motion Blur** as it messes with FG options - causes graphical artifacts for DLSSG SL inputs
 ** FSR3-FG also requires https://www.nexusmods.com/monsterhunterwilds/mods/245[Disable Lens Distortion] mod to remove ghosting on character
+** Might also have to disable *Vignette* through REF _(under Camera options)_
 * *DLSSG via SL -> XeFG may crash on boot* - seems to depend on the vendor???
 ** _Works on 9070XT since the first optimization update (or the one before it), used to crash before_
 * *XeFG* seems to disable the *REF overlay*
+* Recommended to disable FG in game settings before adjusting FG Options in OptiScaler to avoid crashes
+** Also for DLSSG via SL inputs, set in-game option to *DLSS-FG 2x*, as setting to `Auto` is crash-prone
 
 |**Notes**
 a|
