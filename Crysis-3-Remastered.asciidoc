@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.7.7-pre7
+|0.9-pre9
 
 |**Filename**
 |`dxgi.dll`
@@ -10,7 +10,7 @@
 |Win 11 24H2
 
 |**GPU**
-|RX 6950XT
+|RX 6950XT, 9070XT
 
 |**Inputs**
 |DLSS
@@ -22,10 +22,11 @@
 |-
 
 |**Known Issues**
-|`Fakenvapi` causes crashes on loading
+a|
+* Requires using *atleast 1.01 ratio scaling* - trying to use DLAA/Native AA 1.0 scaling disables upscaling
 
 |**Notes**
-|DLSS inputs work fine without `Fakenvapi` (which causes crashes on loading)
+|-
 
 
 |**Reported By**
