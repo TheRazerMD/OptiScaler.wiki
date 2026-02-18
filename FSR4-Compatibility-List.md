@@ -125,12 +125,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **534**  
+> **Working** :muscle: – **535**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 14 February 2026_
+> _Last updated – 18 February 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -590,6 +590,7 @@ TEMPLATE FOR NEW ENTRIES
 | The Alters| ✔️ |  | DLSS | **Officially supported game**. Enabling FSR3 in-game not detected by OptiScaler. DLSS working. | [1](https://github.com/user-attachments/assets/59b05b0a-d791-40b3-b56c-901f9dd17ead) |
 | The Ascent | ✔️ |  | DLSS | Launch game with `-dx12` | [1](https://github.com/user-attachments/assets/24a8a3df-ee60-4fb0-a1f9-7b845796da31) [2](https://github.com/user-attachments/assets/060f0657-5c45-4cc3-a379-386b39b464a9) |
 | The Axis Unseen | ✔️ | | DLSS, FSR3, XeSS | **Officially supported game** | [1](https://github.com/user-attachments/assets/d2d848fc-9af0-4b5a-ae22-a268b02308a8) |
+| The Black Ice | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/77a42606-206d-461b-aad1-1ede1f9de859) [2](https://github.com/user-attachments/assets/74650555-ff39-4910-9665-1770ef346f42)|
 | [The Callisto Protocol](The-Callisto-Protocol) | ✔️  |  | FSR2 | Check [wiki page](The-Callisto-Protocol) for setup | [1](https://github.com/user-attachments/assets/479f7c3c-36fd-432f-a307-b4824f51c8de) [2](https://github.com/user-attachments/assets/6b08618e-ff60-4b1f-998a-13e311a7b33a) |  
 | The Casting of Frank Stone | ✔️ | ✅ | DLSS, FSR3, XeSS |  For Linux use OptiScaler as `winmm.dll` | [1](https://github.com/user-attachments/assets/e20481b6-0268-4714-8a85-5e2efe90cf52) [2](https://github.com/user-attachments/assets/f8790eac-5f0d-4b97-830d-0fbd020fd52f) [3](https://github.com/user-attachments/assets/598700eb-3fc2-4e6f-83a4-97821f4e6afb) [4](https://github.com/user-attachments/assets/8bcc5589-0785-4861-bfe4-87e039701b8e) <br>🐧[1](https://github.com/user-attachments/assets/ee8be311-c946-4277-a238-88bad866d1d4) |
 | The Chant | ✔️ |  | DLSS | Use DLSS input, FSR2 has some shimmer. | [1](https://github.com/user-attachments/assets/b3b9a19b-47c6-4fe5-b8ee-4b6dc7e6bd99) |
