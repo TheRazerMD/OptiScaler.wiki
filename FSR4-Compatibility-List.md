@@ -125,7 +125,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **537**  
+> **Working** :muscle: – **538**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -609,6 +609,7 @@ TEMPLATE FOR NEW ENTRIES
 | The Lord of the Rings: Gollum | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/170bf3e5-8f14-49c1-bda7-292ba95204d0) |
 | [The Medium](The-Medium) | ✔️ |  | DLSS | Run in Dx12 mode | [1](https://github.com/user-attachments/assets/c4b16935-68d9-4c5c-bdd7-1f5af3bc13d2) |
 | [The Midnight Walk](The-Midnight-Walk) |  ✔️  |  | DLSS, FSR3.1 | Requires checking the [Wiki entry](The-Midnight-Walk)! | [1](https://github.com/user-attachments/assets/bf11500c-025d-4fb9-aac6-901f6af7ff51) [2](https://github.com/user-attachments/assets/65b3f21a-8daf-4e91-8d58-06967764bada) [3](https://github.com/user-attachments/assets/dfae966d-20fd-435c-b955-932d4d944635) |
+| The Occultist | ✔️ | | DLSS, FSR, XeSS | enable Linear sRGB input to fix flicker | [1](https://github.com/user-attachments/assets/48c2fd50-62bb-4a34-8111-86ad76e77727) [2](https://github.com/user-attachments/assets/14280ba1-4d92-494d-bba9-4e329024a241)|
 | The Orville – Interactive Fan Experience | ✔️ | |  DLSS | Launch with Dx12 | [1](https://github.com/user-attachments/assets/42236d63-3a26-4346-ad31-dd4fe5036998) |
 | [The Outer Worlds Spacers Choice Edition](The-Outer-Worlds-Spacers-Choice-Edition) | ✔️ | ✅ | FSR2 |  | [1](https://github.com/user-attachments/assets/ba29053a-0b96-4fad-afa6-db661baf02de) <br>🐧[1](https://github.com/user-attachments/assets/a98f92a9-0a31-4d42-a4bb-be01a9eb4ed0) |
 | The Outer Worlds 2 | ✔️ |  | DLSS, XeSS, FSR3.1 |   | [1](https://github.com/user-attachments/assets/81a66e84-f590-4fc8-8c55-0234631a2869) [2](https://github.com/user-attachments/assets/b4db3010-3d49-40c3-8649-052a5192e79e) [3](https://github.com/user-attachments/assets/c9f801b3-b4ee-466b-b54c-531a4a4475ff) |
