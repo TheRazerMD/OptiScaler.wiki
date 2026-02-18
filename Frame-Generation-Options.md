@@ -103,12 +103,19 @@ With the release of OptiScaler 0.9, the FG section has received a major rewrite/
 * **XeFG doesn't work in Exclusive Fullscreen!** 
   * Make sure you are using **Borderless Windowed/Borderless Fullscreen/Fullscreen Windowed!**  
 
-* XeFG **doesn't support Vulkan**!  
+* XeFG **doesn't support Vulkan!**  
 
 * **Do not use RTSS with Reflex injection when using XeFG!**
   * For optimal compatibility, also **enable Use MS Detours API hooking** in RTSS Setup/Settings
 
 ![ReflexMarkers](https://github.com/user-attachments/assets/cd349b14-fa9f-45a9-9b94-abd57abcfd50)
+
+* If you have an issue where enabling XeFG (or maybe any FG) results in lower framerate than pre-FG, and you have HAGS ON, **try disabling HAGS** in System Settings - Display - Graphics - Advanced Graphics (requires restart). 
+  * HAGS = Hardware-accelerated GPU scheduling
+  * This fixed an issue with XeFG in Hitman 3.
+
+* ***DO NOT USE Anti-Lag 1*** from Adrenaline with XeFG!
+* ***DO NOT USE Enhanced Sync*** from Adrenaline with XeFG!
 
 ---
 
@@ -151,19 +158,11 @@ r.NGX.DLSS.DilateMotionVectors=0
 
 ---
 
-* If you have an issue where enabling XeFG (or maybe any FG) results in lower framerate than pre-FG, and you have HAGS ON, **try disabling HAGS** in System Settings - Display - Graphics - Advanced Graphics (requires restart). 
-  * HAGS = Hardware-accelerated GPU scheduling
-  * This fixed an issue with XeFG in Hitman 3.
-
-* ***DO NOT USE Anti-Lag 1*** from Adrenaline with XeFG!
-* ***DO NOT USE Enhanced Sync*** from Adrenaline with XeFG!
-
----
-
-### List of SL1 games:
+### List of Streamline 1 (SL1) games:
 
 * The Witcher 3
-* Dying Light 2
+* ~Dying Light 2~
+  * _Updated to SL2 with February 2026 update_
 * Returnal
 * A Plague Tale Requiem
 * Marvel's Midnight Suns
