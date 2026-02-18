@@ -125,7 +125,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **535**  
+> **Working** :muscle: – **536**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -427,6 +427,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Marvel's Midnight Suns](Marvel's-Midnight-Suns) | ✔️ | | DLSS | Use Opti as `d3d12.dll`, check Wiki compat entry | [1](https://github.com/user-attachments/assets/982d72f8-a3dc-462c-a253-b8d79fd58d04)  [2](https://github.com/user-attachments/assets/29dfa1ab-ccc2-48e0-b23c-7e99dec6d9c0)|
 | [Marvel's Spider-Man: Miles Morales](Marvel's-Spider‐Man-Miles-Morales) | ✔️ | | DLSS, FSR3.1, XeSS | set `Dxgi=false` in `OptiScaler.ini` or disable RT to stop crashes | [1](https://github.com/user-attachments/assets/f097154e-8d97-43b3-8f0c-0f1aa3b49da2) [2](https://github.com/user-attachments/assets/7c9694ca-cc20-4340-8868-04a1f08a7ab4)|
 | [Marvel’s Spider-Man Remastered](Marvel's-Spider‐Man-Remastered) | ✔️ | | DLSS, FSR3.1, XeSS | set `Dxgi=false` in `OptiScaler.ini` or disable RT to stop crashes | [1](https://github.com/user-attachments/assets/bf56aac6-8969-4cf4-a72c-d428dd153e3d) [2](https://github.com/user-attachments/assets/cd8a7a5e-7806-4f7c-8c07-4eb941ad6535)|
+| Matcho | ✔️ | | DLSS, FSR3.1, XESS | demo | [1](https://github.com/user-attachments/assets/2e4f9fc1-49a7-4a40-86ca-9bc4455b9e78) [2](https://github.com/user-attachments/assets/58fc5b29-4fdc-41a7-a5b4-b682a0849234)|
 | MechWarrior 5: Mercenaries |  ✔️  |  | DLSS |  Run game with `-dx12` commandline, requires [Fakenvapi](Fakenvapi) for DLSS inputs. | [1](https://github.com/user-attachments/assets/5a3a5497-f216-4257-97d6-69421cfd59fc) [2](https://github.com/user-attachments/assets/2eb3313f-e1f7-4aec-87a7-42c8169317d6) |
 | Medieval Dynasty | ✔️ |  | XeSS |  | [1](https://github.com/user-attachments/assets/f072086b-bd14-4a06-bf84-f557304a6589) |
 | Memory’s Reach (Demo) | ✔️ | ✅ | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. In-game FSR is just FSR1 | [1](https://github.com/user-attachments/assets/f624ef20-403e-4111-8e37-0eda6f0e2526) <br>🐧[1](https://github.com/user-attachments/assets/19c25c1c-2ab3-45ac-91d0-7143e15d820b) |
