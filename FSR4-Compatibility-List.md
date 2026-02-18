@@ -125,7 +125,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **536**  
+> **Working** :muscle: – **537**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -574,6 +574,7 @@ TEMPLATE FOR NEW ENTRIES
 | Stranded: Alien Dawn | ✔️ | | DLSS | FSR2 inputs doesn’t seem to work | [1](https://github.com/user-attachments/assets/0967d562-333b-4d41-9ea1-175f1cfbb11f)|
 | Strayed Lights | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/0f35df46-6824-49fc-9ac6-e659d30b286b) |
 | Stygion : Outer Gods | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/6b9a6461-d95b-48ce-9afc-f32a8ffaa96e) |
+| Styx: Blades of Greed | ✔️ | | FSR, DLSS | DLSS inputs require `Non-Linear` option, otherwise flickering | [1](https://github.com/user-attachments/assets/5beb60ba-b3a2-434e-adee-19fc20d3f6b9) [2](https://github.com/user-attachments/assets/978ed070-25d5-4ad5-86b6-7546926df27f) |
 | [Suicide Squad: Kill the Justice League](Suicide-Squad-Kill-The-Justice-League) | ✔️ |  | DLSS, FSR | **EAC** active in both single player OFFLINE and multiplayer – works **ONLY** with EAC bypass | |
 | Sumerian Six | ✔️ |  | DLSS | Enable [Non-Linear sRGB Input](#Image-Quality) otherwise screen will flash constantly | [1](https://github.com/user-attachments/assets/08628021-7ebd-43f1-838d-03232e112171)|
 | Supraland |  ✔️  |  | DLSS  | Create shortcut with `-dx12` launch parameter (or use as a launch command on Steam), default DX11 version requires checking [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11) | [1](https://github.com/user-attachments/assets/2d92e61c-68b5-4c25-bab8-14936e9d8abb) [2](https://github.com/user-attachments/assets/1dd444aa-5914-456f-9699-061a5423ef62) |
