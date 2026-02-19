@@ -175,6 +175,7 @@
 [Rise of the Tomb Raider](Rise-of-the-Tomb-Raider)  
 [Robocop Rogue City](Robocop-Rogue-City)  
 [Robocop Rogue City - Unfinished Business](Robocop-Rogue-City-‐-Unfinished-Business)  
+[ROMEO IS A DEAD MAN](ROMEO-IS-A-DEAD-MAN)  
 [RTX Remix Games](RTX-Remix-Games)  
 [Rune Factory Guardians of Azuma](Rune-Factory-Guardians-of-Azuma)  
 
