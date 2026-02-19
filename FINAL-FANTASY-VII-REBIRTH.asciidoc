@@ -27,6 +27,8 @@ a|
 a|
 * Using `Output Scaling` (with DLSS) might cause graphical corruption after cutscenes
 * Spoofing to Nvidia may cause increased stutters or even crashes - use https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS without spoofing
+* Game seems to *feed low health screen effects into the FG HUDless* and effectively stop interpolation
+** Using this mod should help - https://www.nexusmods.com/finalfantasy7rebirth/mods/224[Remove Low Health Screen Effect]
 
 |**Notes**
 a|
