@@ -1,0 +1,39 @@
+[cols="1,1"]
+|===
+|**Version**
+|0.9-pre9
+
+|**Filename**
+|`version.dll`
+
+|**OS**
+|W11 25H2
+
+|**GPU**
+|Radeon 890M
+
+|**Inputs**
+|DLSS, FSR3.1, XeSS
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|DLSSG via Streamline -> FSR FG / XeFG
+
+|**Known Issues**
+a|
+* Must select *TSR* or *TAA* as anti-aliasing in the game settings for DLSS or FSR to be hooked.
+* Enable *Non-linear sRGB Input* to fix white screen flickering at the cost of increased ghosting.
+* Upscaler preset cannot be overriden through OptiScaler.
+
+|**Notes**
+a|
+* Upscaler preset can be changed by increasing or decreasing your *Graphics Quality* preset in the game settings.
+* The *Upsampling Quality* setting seems to have no effect on the upscaler.
+* Reflex is forced by default. Use *https://github.com/optiscaler/fakenvapi[fakenvapi]* (included with OptiScaler since 0.9) to convert it to *Anti-Lag 2* (for AMD gpus) or *XeLL*.
+* Use *https://github.com/optiscaler/OptiPatcher[OptiPatcher]* to expose *DLSS* and *DLSSG via Streamline* inputs without the performance penalty of spoofing.
+
+|**Reported By**
+|Nero Young
+|=== 
