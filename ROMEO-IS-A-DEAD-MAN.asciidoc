@@ -4,7 +4,7 @@
 |0.9-pre9
 
 |**Filename**
-|`version.dll`
+|`dxgi.dll`, `version.dll`
 
 |**OS**
 |W11 25H2
