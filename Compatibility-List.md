@@ -5,9 +5,6 @@
 > The list below includes tested games, configuration options and reported issues with possible workarounds shared by our community members.  
 > _**Click the game entry to open it!**_
 
-> [!TIP]
-> If **AMD/Intel** and **DLSS inputs** aren't visible even after selecting **Yes** during Install, game requires adding [Fakenvapi](https://github.com/optiscaler/OptiScaler/wiki/Fakenvapi)
-
 > [!NOTE]
 > For compatibility of **Nukem's dlssg-to-fsr3**, check [this wiki](https://github.com/Nukem9/dlssg-to-fsr3/wiki)  
 > For **Luma UE**, check [Luma Unreal Engine - Luma UE](Luma-Unreal-Engine-Luma-UE)
