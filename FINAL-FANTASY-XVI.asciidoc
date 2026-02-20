@@ -1,16 +1,16 @@
 [cols="1,1"]
 |===
 |**Version**
-|OptiScaler 0.7.7-pre7
+|OptiScaler 0.9-pre10
 
 |**Filename**
-|-
+|`dxgi.dll`
 
 |**OS**
 |Win 11 24H2
 
 |**GPU**
-|-
+|9070XT
 
 |**Inputs**
 |DLSS, FSR 3.1, XeSS
@@ -19,14 +19,19 @@
 |-
 
 |**FG-Settings**
-|-
+a|
+* Nukems
+* DLSSG via SL -> FSR-FG/XeFG
 
 |**Known Issues**
-|AMD/Intel users require `Fakenvapi` to avoid crashes
+a|
+* DLSS inputs force insane sharpening, FSR and XeSS inputs don't apply sharpening by default
+** Override Sharpness in Opti Overlay for something more sane
+* Disable Vsync in game settings before enabling DLSS-FG - otherwise FG will be limited to refresh rate cap
 
 |**Notes**
-|FSR 3.1 FG is coupled, FSR upscaler forced, but can be replaced with Optiscaler; use latest `Nukems` mod 0.122 to ensure proper HUDless.
+|Nukems might be the best functioning FG atm
 
 |**Reported By**
-|Voodoo
+|Voodoo, TheRazerMD
 |=== 
