@@ -23,6 +23,7 @@
 ## Table of Contents
 
 * [**In-Game Menu**](#in-game-menu)  
+* [**All Games crashing**](#all-games-crashing)  
 * [**Steam Input and Overlays Disabled**](#steam-input-and-overlays-disabled)  
 * [**Output Scaling greyed out**](#output-scaling-greyed-out)  
 * [**Upscale Ratio Override issues**](#upscale-ratio-override-issues)  
@@ -50,6 +51,20 @@
 > * If Opti overlay is instantly disappearing after trying Insert a few times, maybe try **`Alt + Insert`** ([reported workaround](https://github.com/optiscaler/OptiScaler/issues/484) for alternate keyboard layouts).
 > * For some games (e.g. Dying Light 2), **mouse doesn't work in the overlay**, so **keyboard navigation** is required - Arrow keys, Tab and Space
 > * Sometimes pressing **Esc** to pause the game unlocks the mouse input in the overlay  
+
+## All Games crashing
+
+We've identified some apps which seem to inject in all processes, conflicting with OptiScaler and thus causing the games to crash, generally on boot.
+
+> [!WARNING]
+> **Problematic apps:**
+> * Windhawk
+> * MacType
+
+> [!NOTE]
+> **FIX**
+> * Either **disable the afformentioned problematic apps**, or add crashing games to the **app's Exclusion List**
+> * _Probably easier just to turn off the apps_
   
 ## Steam Input and Overlays Disabled
 > [!NOTE]
