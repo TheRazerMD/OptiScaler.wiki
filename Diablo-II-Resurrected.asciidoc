@@ -25,6 +25,7 @@
 a|
 * **Game detects unsupported software and shuts down!**
 ** Unsigned Opti builds may get detected
+** FSR4 INT8 dll will probably get detected and won't work as it's unsigned
 
 |**Notes**
 a|
