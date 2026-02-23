@@ -126,7 +126,7 @@
 
 > [!TIP]  
 > **Working** :muscle: – **543**  
-> **Not working** :skull: – **7**  
+> **Not working** :skull: – **5**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
@@ -260,10 +260,10 @@ TEMPLATE FOR NEW ENTRIES
 | [Diablo IV](Diablo-4) | ✔️ | |  DLSS | Use Dx12 |
 | [Directorate Novitiate (Demo)](Directorate-Novitiate) | ✔️ | |  DLSS, FSR3.1, XeSS |  | [1](https://github.com/user-attachments/assets/246d68e8-cef7-42f7-aeef-27d10b69a403)
 | Dolmen | ✔️ | |  DLSS | | [1](https://github.com/user-attachments/assets/4df9f4af-fbac-4d2f-b366-26314ac25945)|
-| [Doom Eternal](DOOM-Eternal) |  ✔️  | |  DLSS  | **Vulkan game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/294e57e8-e0ee-4ee9-b624-400d539bff8f) |
-| [Doom: The Dark Ages](Doom-The-Dark-Ages) |  ✔️  | |  XeSS, FSR3.1 | **Vulkan game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/8bceb495-1187-465b-aad3-f81e8a390354) |
+| [Doom Eternal](DOOM-Eternal) | ✔️ | |  DLSS  | **Vulkan game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/294e57e8-e0ee-4ee9-b624-400d539bff8f) [2](https://github.com/user-attachments/assets/13ab7236-8bb4-4569-a38f-ee79fd908ad0) |
+| [Doom: The Dark Ages](Doom-The-Dark-Ages) | ✔️ | |  XeSS, FSR3.1 | **Vulkan game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/8bceb495-1187-465b-aad3-f81e8a390354) |
 | Dragon Age: The Veilguard | ✔️ | ✅ |  DLSS, XeSS  | FSR2 has broken graphics, For Linux use OptiScaler as `winmm.dll` | 🐧[1](https://github.com/user-attachments/assets/eec6cc7b-6c72-404e-8123-51203bb1370e) |
-| [Dragon’s Dogma II](Dragons-Dogma-2) |  ✔️  |  |  FSR3, DLSS  | Check Wiki entry for more info, DLSS input also „works“, but breaks GUI, to fix GUI try enabling options under Root Signatures tab (specifically `Restore Compute Root Signature`, reported by a user)  | [1](https://github.com/user-attachments/assets/f9df3dca-10d1-4471-a89e-65e3354a9c08) [2](https://github.com/user-attachments/assets/7b4145e6-2f97-4dc2-9631-546bde9bc50b) [3](https://github.com/user-attachments/assets/7e73ae9e-f2aa-4738-9e47-0e993259920f)  |
+| [Dragon’s Dogma II](Dragons-Dogma-2) | ✔️ |  |  FSR3, DLSS  | Check Wiki entry for more info, DLSS input also „works“, but breaks GUI, to fix GUI try enabling options under Root Signatures tab (specifically `Restore Compute Root Signature`, reported by a user)  | [1](https://github.com/user-attachments/assets/f9df3dca-10d1-4471-a89e-65e3354a9c08) [2](https://github.com/user-attachments/assets/7b4145e6-2f97-4dc2-9631-546bde9bc50b) [3](https://github.com/user-attachments/assets/7e73ae9e-f2aa-4738-9e47-0e993259920f)  |
 | Dragonkin: The Banished | ✔️ | | DLSS, FSR3.1 | FSR crashes without [Unreal Engine Tweaks](Unreal-Engine-Tweaks). Engine.ini must be created and made read-only | [1](https://github.com/user-attachments/assets/9dbd7a26-0ba1-4f80-ac8d-c0898b1a8fec) [2](https://github.com/user-attachments/assets/876fc0d0-200c-49f0-8479-53e385b52881) |
 | Dream Cycle | ✔️ | | DLSS | Create a shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/d921de6d-7fff-4388-a7df-596d5064cfd1)|
 | [Dying Light 2](Dying-Light-2)  |  ✔️  | ✅ |  DLSS, XeSS | | [1](https://github.com/user-attachments/assets/f6fbbba6-7917-4799-a141-c98fe0ee2112) <br>🐧[1](https://github.com/user-attachments/assets/91ac73ea-0e37-41c5-8192-1e4152e72c24) |
@@ -372,7 +372,7 @@ TEMPLATE FOR NEW ENTRIES
 | ICARUS | ✔️ | | DLSS |  | [1](https://github.com/user-attachments/assets/0a70aaa0-1752-4ff4-9a7e-681d3bef7427) [2](https://github.com/user-attachments/assets/3ff4c803-ddb0-4f53-a034-f3894f3bd6a4) | 
 | Ikonei Island: An Earthlock Adventure | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/f1f76bda-b07f-4094-8d0f-f8ba862b21cb) | 
 | [Immortals of Aveum](Immortals-of-Aveum) |  ✔️  | |  DLSS, FSR3 | Might have to use Opti as `d3d12.dll` to bypass verification checks. Use [Fakenvapi](Fakenvapi), [Nukem’s](Nukem's-dlssg‐to‐fsr3) needs DLSS inputs for correct rendering on FSR3.1/4/XeSS, with FSR inputs, everything except native looks bad. Loaded upscaler is often reset when loading a new level and must be reselected. Used Nukem for FSR3.1 FG  for the entire game. Nukem causes crashes in chapter 12 during a specific, unskippable cutscene, regardless of the settings. Remove Opti to progress. | [1](https://github.com/user-attachments/assets/09450374-df78-4f00-a0d2-2675a58f3463) [2](https://github.com/user-attachments/assets/45c2aec7-ef4c-4e2c-b3ca-2c3502a56fe9) [3](https://github.com/user-attachments/assets/1952909a-987a-428c-b7b0-aedb42b08721) |  
-| [Indiana Jones and the Great Circle](Indiana-Jones-and-the-Great-Circle) | ✔️ | | DLSS, FSR3.1, XeSS  | **Vulkan game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/95cba7c4-a474-43df-bdbf-c154ec6bb555) |
+| [Indiana Jones and the Great Circle](Indiana-Jones-and-the-Great-Circle) | ✔️ | | DLSS, FSR3.1, XeSS  | **Vulkan game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/95cba7c4-a474-43df-bdbf-c154ec6bb555) [2](https://github.com/user-attachments/assets/c7679ace-3521-4aef-ae51-ee40a3cc5fd8) [3](https://github.com/user-attachments/assets/9ed90e20-4753-46f4-a58b-c430ecc1b70a) |
 | Indika | ✔️ | | DLSS | |[1](https://github.com/user-attachments/assets/5158b129-3696-49b2-b0d1-e669d9d6e1e3) |
 | Industria | ✔️ | ✅ | DLSS | | [1](https://github.com/user-attachments/assets/995bffa5-c62b-4f98-a987-4ab9028cffe8) |
 | Industria 2 Demo | ✔️ |  | DLSS, FSR3.1 | | [1](https://github.com/user-attachments/assets/b8aea828-723a-49ae-ab5d-1c99186c5c25) |
