@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.9-pre9
+|0.9-pre10
 
 |**Filename**
 |`winmm.dll`, `dxgi.dll`, `OptiScaler.asi`
@@ -16,7 +16,7 @@
 |FSR3.1, XeSS, DLSS
 
 |**Settings**
-|`VulkanExtensionSpoofing=true` for AMD/Intel to unlock DLSS and DLSS-FG
+|-
 
 |**FG-Settings**
 a|
@@ -25,7 +25,6 @@ a|
 
 |**Known Issues**
 a|
-* *AMD/Intel* users require setting `VulkanExtensionSpoofing=true` in `Optiscaler.ini` to *unlock DLSS and DLSS-FG*
 * If *stuttering* with *Nukems FG enabled*, then set *Reflex - Force Disabled* in Opti Overlay
 ** On AMD, AL2 tries injecting into FG unsuccessfully, hence causing the stutters
 
