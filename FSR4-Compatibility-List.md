@@ -125,8 +125,8 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **542**  
-> **Not working** :skull: – **6**  
+> **Working** :muscle: – **543**  
+> **Not working** :skull: – **7**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
@@ -278,9 +278,9 @@ TEMPLATE FOR NEW ENTRIES
 | Edge of Eternity | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/c0059e05-f134-46af-8b85-aa00234ca702)|
 | [Elden Ring](Elden-Ring-(ERSS‐FG)) | ✔️ | | FSR3.1, XeSS | Use ERSS-FG mod as basis for Upscaling and FG. | [1](https://github.com/user-attachments/assets/deaab6a1-376f-4655-af10-9a111e3afd4e) |
 | Emissary Zero | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/81fce4e9-9248-4833-9bb0-4e4a7cd86d9b)|
-| Empire of the Ants|  ✔️  | |   DLSS |  Copy files into<br>`.\Empire of the Ants\Empire\Binaries\Win64\` |[1](https://github.com/user-attachments/assets/9204d23d-c9a1-4b1a-a9f7-53d4350f08e9)|
+| Empire of the Ants|  ✔️  | |   DLSS |  Copy files into<br>`.\Empire of the Ants\Empire\Binaries\Win64\` | [1](https://github.com/user-attachments/assets/9204d23d-c9a1-4b1a-a9f7-53d4350f08e9) |
 | Empyreal | ✔️ | | FSR3, XeSS | | [1](https://github.com/user-attachments/assets/2ded9213-b865-484b-b7f2-7df797f2991f)|
-| Enshrouded  |  ❌  | |  DLSS  | Vulkan, shimmering grass and fog. |
+| Enshrouded  |  ✔️  | |  DLSS  | **Vulkan game**, use FSR3.X/4 w/Dx12. Shimmering grass and fog with FSR2/3. | [1](https://github.com/user-attachments/assets/bf955c34-7afd-4157-aea9-ff63bd279b73) |
 | Enotria: The Last Song | ✔️ | |  DLSS, FSR3, XeSS | **Officially supported game**. Run game with `-dx12` launch parameter. | [1](https://github.com/user-attachments/assets/ad70015d-da59-4873-b77b-e366b88f54cb)|
 | Epic Mickey Rebrushed | ✔️ | | XeSS | | [1](https://github.com/user-attachments/assets/7520e435-0dcc-416b-90f6-a4ea99e7c8d6) [2](https://github.com/user-attachments/assets/2af55237-bfb4-4f62-a07a-7dfa9fc7d41b) [3](https://github.com/user-attachments/assets/b042bbbf-9b8b-45ae-8a55-9c08659a816d)|
 | Ereban: Shadow Legacy | ✔️ | | DLSS | Unity game, Dx11 only. | [1](https://github.com/user-attachments/assets/4e055654-6362-4c2a-ae07-35e044dd04e1) |
