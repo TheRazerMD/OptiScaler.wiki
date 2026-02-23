@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|v0.7.7-pre13
+|0.9-pre10
 
 |**Filename**
 |`winmm.dll`, `winhttp.dll`
@@ -29,11 +29,9 @@ a|
 
 |**Notes**
 a|
-* Use Optiscaler as `winmm.dll`
 * For AMD/Intel, requires using OptiPatcher to expose DLSS setting and keep Raytracing possible - https://github.com/optiscaler/OptiPatcher/releases[link]
-* Put **OptiPatcher.asi** in a `plugins` folder, and set `LoadAsiPlugins=true` in Optiscaler.ini (requires Opti Pre12 or newer)
 * OptiPatcher also works for Sandbox mode
 
 |**Reported By**
-|Apricorum & bluestang, TheRazerMD
+|Apricorum & bluestang, TheRazerMD, san9
 |=== 
