@@ -1,9 +1,9 @@
 > [!IMPORTANT]
 > FSR4 officially supported on **RDNA4 GPUs only** (9060, 9060 XT, 9070 GRE, 9070 and 9070 XT)
 >
-> * FSR4 **doesn’t support Vulkan** yet!
-> * Since driver **25.9.1** added the **Global FSR4 Override** toggle and got rid of the whitelist, _**technically every FSR 3.1 game (with a signed DLL) should be supported**_
-> * FSR4 should work on **DX11** when using **FSR3.X/4 w/Dx12** - [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11)
+> * FSR4 **doesn’t _officially_ support Vulkan** yet!
+> * Since driver **25.9.1** added the **Global FSR4 Override** toggle and got rid of the whitelist, _**technically every FSR 3.1 DX12 game (with a signed DLL) should be supported**_
+> * FSR4 should work on **DX11** and **Vulkan** when using **FSR3.X/4 w/Dx12** - [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11)
 > * FSR4 doesn't seem to like DLSS/XeSS **Ultra Quality** preset in general, best to avoid it if flickering/artifacting
 > * **Windows 10** might need Agility SDK, check [here](#directx-12-agility-sdk-for-windows-10) 
 > ---
@@ -125,12 +125,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **538**  
-> **Not working** :skull: – **10**  
+> **Working** :muscle: – **541**  
+> **Not working** :skull: – **7**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 18 February 2026_
+> _Last updated – 23 February 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -260,8 +260,8 @@ TEMPLATE FOR NEW ENTRIES
 | [Diablo IV](Diablo-4) | ✔️ | |  DLSS | Use Dx12 |
 | [Directorate Novitiate (Demo)](Directorate-Novitiate) | ✔️ | |  DLSS, FSR3.1, XeSS |  | [1](https://github.com/user-attachments/assets/246d68e8-cef7-42f7-aeef-27d10b69a403)
 | Dolmen | ✔️ | |  DLSS | | [1](https://github.com/user-attachments/assets/4df9f4af-fbac-4d2f-b366-26314ac25945)|
-| [Doom Eternal](DOOM-Eternal) |  ❌  | |  DLSS  | Vulkan  | |
-| [Doom: The Dark Ages](Doom-The-Dark-Ages) |  ❌  | |  DLSS, FSR, XeSS  | Vulkan  | |
+| [Doom Eternal](DOOM-Eternal) |  ✔️  | |  DLSS  | **Vulkan game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/0023e972-06c1-4908-a9e9-7d6a9fdc55f6) |
+| [Doom: The Dark Ages](Doom-The-Dark-Ages) |  ✔️  | |  XeSS, FSR3.1 | **Vulkan game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/8bceb495-1187-465b-aad3-f81e8a390354) |
 | Dragon Age: The Veilguard | ✔️ | ✅ |  DLSS, XeSS  | FSR2 has broken graphics, For Linux use OptiScaler as `winmm.dll` | 🐧[1](https://github.com/user-attachments/assets/eec6cc7b-6c72-404e-8123-51203bb1370e) |
 | [Dragon’s Dogma II](Dragons-Dogma-2) |  ✔️  |  |  FSR3, DLSS  | Check Wiki entry for more info, DLSS input also „works“, but breaks GUI, to fix GUI try enabling options under Root Signatures tab (specifically `Restore Compute Root Signature`, reported by a user)  | [1](https://github.com/user-attachments/assets/f9df3dca-10d1-4471-a89e-65e3354a9c08) [2](https://github.com/user-attachments/assets/7b4145e6-2f97-4dc2-9631-546bde9bc50b) [3](https://github.com/user-attachments/assets/7e73ae9e-f2aa-4738-9e47-0e993259920f)  |
 | Dragonkin: The Banished | ✔️ | | DLSS, FSR3.1 | FSR crashes without [Unreal Engine Tweaks](Unreal-Engine-Tweaks). Engine.ini must be created and made read-only | [1](https://github.com/user-attachments/assets/9dbd7a26-0ba1-4f80-ac8d-c0898b1a8fec) [2](https://github.com/user-attachments/assets/876fc0d0-200c-49f0-8479-53e385b52881) |
@@ -372,7 +372,8 @@ TEMPLATE FOR NEW ENTRIES
 | ICARUS | ✔️ | | DLSS |  | [1](https://github.com/user-attachments/assets/0a70aaa0-1752-4ff4-9a7e-681d3bef7427) [2](https://github.com/user-attachments/assets/3ff4c803-ddb0-4f53-a034-f3894f3bd6a4) | 
 | Ikonei Island: An Earthlock Adventure | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/f1f76bda-b07f-4094-8d0f-f8ba862b21cb) | 
 | [Immortals of Aveum](Immortals-of-Aveum) |  ✔️  | |  DLSS, FSR3 | Might have to use Opti as `d3d12.dll` to bypass verification checks. Use [Fakenvapi](Fakenvapi), [Nukem’s](Nukem's-dlssg‐to‐fsr3) needs DLSS inputs for correct rendering on FSR3.1/4/XeSS, with FSR inputs, everything except native looks bad. Loaded upscaler is often reset when loading a new level and must be reselected. Used Nukem for FSR3.1 FG  for the entire game. Nukem causes crashes in chapter 12 during a specific, unskippable cutscene, regardless of the settings. Remove Opti to progress. | [1](https://github.com/user-attachments/assets/09450374-df78-4f00-a0d2-2675a58f3463) [2](https://github.com/user-attachments/assets/45c2aec7-ef4c-4e2c-b3ca-2c3502a56fe9) [3](https://github.com/user-attachments/assets/1952909a-987a-428c-b7b0-aedb42b08721) |  
-| [Indiana Jones and the Great Circle](Indiana-Jones-and-the-Great-Circle) |  ❌  |  |  | Vulkan |
+| [Indiana Jones and the Great Circle](Indiana-Jones-and-the-Great-Circle) |  ✔️  | DLSS, FSR3.1, XeSS  | **Vulkan game**, use FSR3.X/4 w/Dx12. |
+[1](https://github.com/user-attachments/assets/95cba7c4-a474-43df-bdbf-c154ec6bb555) |
 | Indika | ✔️ | | DLSS | |[1](https://github.com/user-attachments/assets/5158b129-3696-49b2-b0d1-e669d9d6e1e3) |
 | Industria | ✔️ | ✅ | DLSS | | [1](https://github.com/user-attachments/assets/995bffa5-c62b-4f98-a987-4ab9028cffe8) |
 | Industria 2 Demo | ✔️ |  | DLSS, FSR3.1 | | [1](https://github.com/user-attachments/assets/b8aea828-723a-49ae-ab5d-1c99186c5c25) |
