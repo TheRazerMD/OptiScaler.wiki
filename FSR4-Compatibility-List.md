@@ -260,7 +260,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Diablo IV](Diablo-4) | ✔️ | |  DLSS | Use Dx12 |
 | [Directorate Novitiate (Demo)](Directorate-Novitiate) | ✔️ | |  DLSS, FSR3.1, XeSS |  | [1](https://github.com/user-attachments/assets/246d68e8-cef7-42f7-aeef-27d10b69a403)
 | Dolmen | ✔️ | |  DLSS | | [1](https://github.com/user-attachments/assets/4df9f4af-fbac-4d2f-b366-26314ac25945)|
-| [Doom Eternal](DOOM-Eternal) |  ✔️  | |  DLSS  | **Vulkan game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/0023e972-06c1-4908-a9e9-7d6a9fdc55f6) |
+| [Doom Eternal](DOOM-Eternal) |  ✔️  | |  DLSS  | **Vulkan game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/294e57e8-e0ee-4ee9-b624-400d539bff8f) |
 | [Doom: The Dark Ages](Doom-The-Dark-Ages) |  ✔️  | |  XeSS, FSR3.1 | **Vulkan game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/8bceb495-1187-465b-aad3-f81e8a390354) |
 | Dragon Age: The Veilguard | ✔️ | ✅ |  DLSS, XeSS  | FSR2 has broken graphics, For Linux use OptiScaler as `winmm.dll` | 🐧[1](https://github.com/user-attachments/assets/eec6cc7b-6c72-404e-8123-51203bb1370e) |
 | [Dragon’s Dogma II](Dragons-Dogma-2) |  ✔️  |  |  FSR3, DLSS  | Check Wiki entry for more info, DLSS input also „works“, but breaks GUI, to fix GUI try enabling options under Root Signatures tab (specifically `Restore Compute Root Signature`, reported by a user)  | [1](https://github.com/user-attachments/assets/f9df3dca-10d1-4471-a89e-65e3354a9c08) [2](https://github.com/user-attachments/assets/7b4145e6-2f97-4dc2-9631-546bde9bc50b) [3](https://github.com/user-attachments/assets/7e73ae9e-f2aa-4738-9e47-0e993259920f)  |
