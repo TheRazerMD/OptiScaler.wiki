@@ -1,32 +1,35 @@
 [cols="1,1"]
 |===
-|**Version**
-|OptiScaler v0.7.7-pre5
+|**Last Tested Version**
+|0.9-pre8
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|Win 11 24H2
+|W11 24H2
 
 |**GPU**
-|RX 6950XT
+|RX 6950 XT
 
-|**Inputs**
-|DLSS, XeSS, FSR2 (not working)
+|**Upscaler Inputs**
+|DLSS, XeSS
+
+|**FG Sources**
+|DLSSG via Streamline
 
 |**Settings**
 |-
 
-|**FG-Settings**
-|Recommend `FGType=nukems` since Nukem mod works
-
 |**Known Issues**
-|FSR2 inputs not working and instacrash, Raytracing disabled with spoofing - works with `Dxgi=false`
+a|
+* *https://github.com/optiscaler/fakenvapi[Fakenvapi]*'s Anti-Lag 2 injection is hit or miss. Forcing LatencyFlex might be better.
 
 |**Notes**
-|DLSS, XeSS, FG (with Nukem's `dlssg-to-fsr3`) all work, preset overriding works, `Fakenvapi` AL2 injection hit and miss - LFX might be better
+a|
+* FSR2 inputs are disabled due to instant crashes. Use DLSS or XeSS.
+* Spoofing is off by default as it disables raytracing, but all inputs can still be used without it.
 
 |**Reported By**
-|TheRazerMD
+|TheRazerMD, Bayu
 |=== 
