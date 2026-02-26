@@ -1,32 +1,34 @@
 [cols="1,1"]
 |===
-|**Version**
-|0.9.0-pre4
+|**Last Tested Version**
+|0.9-pre4
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|Windows 11 24H2
+|W11 24H2
 
 |**GPU**
-|AMD
+|RX 9070 XT
 
-|**Inputs**
-|FSR3 (unsupported), DLSS (DLAA)
+|**Upscaler Inputs**
+|DLSS (DLAA)
+
+|**FG Sources**
+|None
 
 |**Settings**
 |-
 
-|**FG-Settings**
-|Unavailable, DX11 game
-
 |**Known Issues**
-a|* FSR3 inputs can't be hooked.
+a|
+* FSR3 inputs can't be hooked.
 * Forcing DX12 (`-force-d3d12`) doesn't work.
 
 |**Notes**
-a|* Select DLAA in game settings and use "upscale ratio override" within OptiScaler to adjust input resolution.
+a|
+* Select DLAA in game settings and use "Upscale Ratio Override" within OptiScaler to adjust input resolution.
 
 |**Reported By**
 |san9
