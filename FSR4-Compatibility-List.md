@@ -125,12 +125,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **543**  
+> **Working** :muscle: – **544**  
 > **Not working** :skull: – **5**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 23 February 2026_
+> _Last updated – 26 February 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -580,6 +580,7 @@ TEMPLATE FOR NEW ENTRIES
 | Supraland |  ✔️  |  | DLSS  | Create shortcut with `-dx12` launch parameter (or use as a launch command on Steam), default DX11 version requires checking [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11) | [1](https://github.com/user-attachments/assets/2d92e61c-68b5-4c25-bab8-14936e9d8abb) [2](https://github.com/user-attachments/assets/1dd444aa-5914-456f-9699-061a5423ef62) |
 | Supraland Six Inches Under | ✔️ | | DLSS | Requires using `Testing` beta branch on Steam due to a slider game bug where DLSS isn't selectable | [1](https://github.com/user-attachments/assets/b865f172-e46b-423d-9df4-cf07cdbbb273) [2](https://github.com/user-attachments/assets/7b60df45-a2ea-4f0f-a20e-2d6e97b47253) |
 | Supraworld | ✔️ | | DLSS, FSR3.1 | To allow Optiscaler to detect FSR3.1 input, create an Engine.ini file in \AppData\Local\Supraworld\Saved\Config\Windows\ and add the FSR3.1 commands from the [UE Tweaks](Unreal-Engine-Tweaks) page. NOTE: Set Engine.ini to read-only to prevent the game from deleting it on startup. | [1](https://github.com/user-attachments/assets/9b133201-0ba4-447e-8937-e958d8802ad4)|
+| SYNTHETIK 2 | ✔️ | | DLSS |  | [1](https://github.com/user-attachments/assets/228d119e-2386-434d-b728-b0572d0ef7a7) |
 | System Shock (2023) |  ✔️  |  | DLSS | Default DX11 mode seems to work fine with FSR4. It's possible to force DX12 with `-dx12` launch command, but game seems to randomly crash at specific areas. | [1](https://github.com/user-attachments/assets/21fed5ec-1116-4c75-806a-bd3e3fa59996) [2](https://github.com/user-attachments/assets/17869a32-3289-4fb6-a394-9f278e67a699) |
 | Tainted Grail: The Fall of Avalon | ✔️  | ✅ | DLSS | Recommended to use `-force-d3d12` as launch command to force Dx12, much better performance .DLSS to FSR3 and FSR4 tested successfully on Linux with minor instability issues. Steam launch options `FSR4_UPGRADE=1 %command% -force-d3d12` with GE-Proton-10-4. For rare skybox issues use [Non-Linear PQ Input](#Image-Quality) | [1](https://github.com/user-attachments/assets/ed1be669-f974-40f2-b0ab-6ef3237e6c99) [2](https://github.com/user-attachments/assets/89d5dc78-ec5d-44ff-998d-9aafbc29a403) <br>🐧[1](https://github.com/user-attachments/assets/7d3fb185-abc3-4746-b8e4-ef7d9a9651a9) |
 | Tales of Kenzera: ZAU | ✔️ | | DLSS, FSR2, XeSS | | [1](https://github.com/user-attachments/assets/bdde0aaf-9873-479b-842b-e89fd72d38d1) [2](https://github.com/user-attachments/assets/572589a7-2741-4b44-af8a-84558b649f2b) |
