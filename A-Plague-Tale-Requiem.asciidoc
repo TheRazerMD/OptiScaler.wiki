@@ -22,7 +22,8 @@
 |-
 
 |**Known Issues**
-|Nukem's DLSSG has HUD ghosting as game doesn't provide the necessary resources. Recommended to use OptiFG and enable HUDFix instead.
+a|
+* Nukem's DLSSG has HUD ghosting as game doesn't provide the necessary resources. Recommended to use OptiFG and enable HUDFix instead.
 
 |**Notes**
 |-
