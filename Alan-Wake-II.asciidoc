@@ -1,25 +1,25 @@
 [cols="1,1"]
 |===
-|**Version**
+|**Last Tested Version**
 |0.9-pre7
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|Win 11 24H2
+|W11 24H2
 
 |**GPU**
 |RX 9070 XT
 
-|**Inputs**
+|**Upscaler Inputs**
 |DLSS
+
+|**FG Sources**
+|DLSSG via Streamline
 
 |**Settings**
 |-
-
-|**FG-Settings**
-| DLSSG via Streamline -> XeFG, DLSSG via Streamline -> FSR FG
 
 |**Known Issues**
 a|
@@ -34,7 +34,7 @@ or
 
 |**Notes**
 a|
-* FSR2 inputs aren't supported, DLSS inputs are required.
+* FSR2 cannot be hooked, DLSS inputs are required.
 
 |**Reported By**
 |TheRazerMD
