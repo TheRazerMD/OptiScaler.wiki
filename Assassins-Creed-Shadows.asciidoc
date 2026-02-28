@@ -1,32 +1,37 @@
 [cols="1,1"]
 |===
-|**Version**
-|0.7.7-pre7
+|**Last Tested Version**
+|0.9-pre7
 
 |**Filename**
-|-
+|`dxgi.dll`
 
 |**OS**
-|-
+|W11 24H2
 
 |**GPU**
-|-
+|RX 6700 XT
 
-|**Inputs**
+|**Upscaler Inputs**
 |DLSS, FSR3.1, XeSS
+
+|**FG Sources**
+|DLSSG via Streamline
 
 |**Settings**
 |-
 
-|**FG-Settings**
-|-
-
 |**Known Issues**
-|**Requires disabling Ubisoft Overlay.** Click on your profile in the Ubisoft App, than settings, interface and uncheck Enable overlay in the compatible games. Also some weird behaviour where you need to enable FSR Frame Gen to be able to open OptiScaler menu sometimes. 
+a|
+* To avoid crashes:
+** Disable the Ubisoft overlay by clicking on your profile in the Ubisoft Connect app -> Settings -> Interface -> uncheck "Enable in-game overlay for supported games".
+** Enable `Use Microsoft Detours API hooking` in RTSS to avoid crashes, also recommended to disable `Inject NVIDIA Reflex latency markers`. For more details, read https://github.com/optiscaler/OptiScaler/wiki/Known-Issues[here].
+* You may need to enable FSR FG in-game to open the OptiScaler menu. 
 
 |**Notes**
-|Using DLSS inputs and Nukem's FG works without issue.
+a|
+* Spoofing is disabled by default as DLSS and DLSS-FG inputs are unlocked without it.
 
 |**Reported By**
-|Cryssness
+|Cryssness, Bayu
 |=== 
