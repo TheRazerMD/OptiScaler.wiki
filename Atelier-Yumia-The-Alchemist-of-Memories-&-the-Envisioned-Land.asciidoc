@@ -1,32 +1,34 @@
 [cols="1,1"]
 |===
-|**Version**
-|OptiScaler v0.7.7-pre7 (20250316_041652)
+|**Last Tested Version**
+|0.9-pre9
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|Windows 11 24H2
+|W11 24H2
 
 |**GPU**
-|NVIDIA RTX 3070
+|RTX 3070
 
-|**Inputs**
+|**Upscaler Inputs**
 |XeSS
 
-|**Settings**
-|Set `AutoExposure=true` in OptiScaler.ini to fix rendering issues with DLSS
+|**FG Sources**
+|OptiFG
 
-|**FG-Settings**
+|**Settings**
 |-
 
 |**Known Issues**
-|-
+a|
+* The OptiScaler menu may exhibit visual glitches.
 
 |**Notes**
-|Game only has XeSS inputs, DLSS works if you copy `nvngx_dlss.dll` to the game's folder. 
+a|
+* Nvidia users need to paste the `nvngx_dlss.dll` (DLSS DLL) file in the game's folder to use DLSS. 
 
 |**Reported By**
-|Maple
+|Maple, SkyWalk
 |=== 
