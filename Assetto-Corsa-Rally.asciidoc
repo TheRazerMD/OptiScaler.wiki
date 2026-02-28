@@ -23,8 +23,8 @@
 
 |**Known Issues**
 a|
-* To fix crashing with FSR3.1 inputs, create a file called *Engine.ini* in `%LOCALAPPDATA%\acr\Saved\Config\Windows`, add https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-and-the-game-is-crashing[these commands] and make it read-only.
-**  You may alse disable them and use DLSS/XeSS inputs instead by setting `EnableFfxInputs=false` in Optiscaler.ini.
+* To fix FSR3.1 inputs crashes, create a file called Engine.ini in `%LOCALAPPDATA%\acr\Saved\Config\Windows`, add https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-and-the-game-is-crashing[these commands], and make it read-only.
+**  You can also disable them and use DLSS/XeSS inputs instead by setting `EnableFfxInputs=false` in OptiScaler.ini.
 
 |**Notes**
 |-
