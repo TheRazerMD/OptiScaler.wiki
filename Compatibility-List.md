@@ -166,6 +166,7 @@
 [Resident Evil 4 Remake](Resident-Evil-4-Remake)  
 [Resident Evil 7 Biohazard](Resident-Evil-7-Biohazard)  
 [Resident Evil 8 Village](Resident-Evil-8-Village)   
+[Resident Evil 9 Requiem](Resident-Evil-9-Requiem)  
 [Returnal](Returnal)  
 [Revenge of the Savage Planet](Revenge-of-the-Savage-Planet)   
 [Rise of the Ronin](Rise-of-the-Ronin)  
