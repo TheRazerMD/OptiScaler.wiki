@@ -78,9 +78,9 @@ or
 * FSR FG has HUD ghosting, recommended to use XeFG.
 
 |**Notes**  a| 
-* Download https://www.nexusmods.com/assassinscreedmirage/mods/48?tab=files[LukeFZ's DLSS-FG mod]  
-** Extract the mod's files to the game folder.
-** Press `END` key to enable FG or edit `enableFrameGeneration: true` in `FSR2Streamline_config.json` (generates after 1st launch).
+* Download https://www.nexusmods.com/assassinscreedmirage/mods/48?tab=files[LukeFZ's DLSS-FG mod]
+1. Extract the mod's files to the game folder.
+2. Press `END` key to enable FG or edit `enableFrameGeneration: true` in `FSR2Streamline_config.json` (generates after 1st launch).
 
 
 |**Reported By**
