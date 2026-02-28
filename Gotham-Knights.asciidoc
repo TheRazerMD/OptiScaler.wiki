@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
-|**Version**
-|Optiscaler 0.7.7-pre7
+|**Last Tested Version**
+|0.9-pre10
 
 |**Filename**
 |`dxgi.dll`
@@ -10,23 +10,25 @@
 |Win 11 24H2
 
 |**GPU**
-|RX 9600XT
+|9060XT, 9070XT
 
-|**Inputs**
-|DLSS, XeSS, FSR2
+|**Upscaler Inputs**
+|DLSS, XeSS, FSR2 (not working)
+
+|**FG Sources**
+|-
 
 |**Settings**
 |-
 
-|**FG-Settings**
-|-
-
 |**Known Issues**
-|I couldn't get FSR2 to work. It produce a visual bug where the screen was entirely static except for an outline of the player character
+a|
+* FSR2 inputs don't work - use XeSS or DLSS instead
 
 |**Notes**
-|-
+a|
+* -
 
 |**Reported By**
-|CriticalComposer
+|CriticalComposer, TheRazerMD
 |=== 
