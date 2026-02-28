@@ -24,7 +24,7 @@
 |**Known Issues**
 a|
 * Enabling Reflex on AMD/Intel will crash the game.
-* Nukem's DLSSG requires setting `OverrideNvapiDll=false` to not crash in Vulkan (automatic since 0.9-pre10).
+** Nukem's DLSSG requires setting `OverrideNvapiDll=false` to not crash in Vulkan _(automatic since 0.9-pre10)_.
 * Linux users may need to set `UseNtdllHooks=false` for upscaler inputs to be hooked.
 * Upscalers disengage when opening menus and re-engage when closing them, resulting in noticeable stutter.
 
