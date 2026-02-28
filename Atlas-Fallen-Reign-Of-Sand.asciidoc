@@ -4,31 +4,29 @@
 |0.9-pre9
 
 |**Filename**
-|-
+|`dxgi.dll`
 
 |**OS**
-|-
+|W11 24H2
 
 |**GPU**
-|-
+|RX 9070 XT
 
-|**Inputs**
-|FSR2-only
+|**Upscaler Inputs**
+|None
+
+|**FG Sources**
+|None
 
 |**Settings**
 |-
 
-|**FG-Settings**
-|-
-
 |**Known Issues**
 a|
-* **OptiScaler can't hook FSR2 inputs in DX12 nor Vulkan!**
-** No fix so far, Opti isn't useable
+* OptiScaler is unusable as it cannot hook this game's FSR2 inputs in both DX12 and Vulkan.
 
 |**Notes**
-a|
-* -
+|-
 
 |**Reported By**
 |TheRazerMD
