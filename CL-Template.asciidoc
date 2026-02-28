@@ -15,13 +15,13 @@
 |**GPU**
 |-
 
-|**Inputs**
+|**Upscaler Inputs**
+|-
+
+|**FG Sources**
 |-
 
 |**Settings**
-|-
-
-|**FG-Settings**
 |-
 
 |**Known Issues**
