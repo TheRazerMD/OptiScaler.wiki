@@ -1,39 +1,36 @@
 [cols="1,1"]
 |===
-|**Version**
+|**Last Tested Version**
 |0.7.9
 
 |**Filename**
 |`version.dll`, `dxgi.dll`
 
 |**OS**
-|Win10, Win 11
+|W10 22H2, W11 24H2
 
 |**GPU**
-|Radeon RX 9070XT
+|RX 9070 XT
 
-|**Inputs**
-|DLSS, FSR3 (not supported)
+|**Upscaler Inputs**
+|DLSS
+
+|**FG Sources**
+|None
 
 |**Settings**
 a|
 * For Vulkan:
 ** `Vulkan = true` and `VulkanExtensionSpoofing = true` in OptiScaler.ini
 
-|**FG-Settings**
-|-n/a
-
 |**Known Issues**
 a|
-* EAC Game - requires disabling EAC for OptiScaler to work
-* Does not work with FSR3 inputs
+* Requires disabling Easy Anti-Cheat for OptiScaler to work.
+* FSR3 inputs aren't supported.
 
 |**Notes**
-a|
-* By default a DX11 game, but you can enable Vulkan for better perf.
-* Requires DX11on12 options for XeSS & FSR4 on DX11
-* FSR4 not yet available for Vulkan.
+|-
 
 |**Reported By**
-|- TotallySkr3wd
+|TotallySkr3wd
 |=== 
