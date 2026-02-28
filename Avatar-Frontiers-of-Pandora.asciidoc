@@ -1,44 +1,34 @@
 [cols="1,1"]
 |===
-|**Version**
-|v0.7.7-pre9, 0.9-pre6
+|**Last Tested Version**
+|0.9-pre10
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|Win 11 24H2
+|W11 24H2
 
 |**GPU**
-|RX 6950XT, 9070XT
+|RX 6950 XT, RX 9070 XT
 
-|**Inputs**
-|DLSS + FG, XeSS + FG, FSR3.1 + FG
+|**Upscaler Inputs**
+|DLSS, FSR3.1, XeSS
+
+|**FG Sources**
+|DLSSG via Streamline
 
 |**Settings**
-|`Dxgi=false`
-
-|**FG-Settings**
-a|
-* *Since Title Update 2.0*
-** Can use DLSSG via SL -> XeFG since native XeFG is currently broken
-** FSR3.1 FG -> XeFG also seems to work
+|-
 
 |**Known Issues**
-a|
-* *Title Update 2.0 updated to FSR3.1 + FG, also added DLSS-FG and XeFG*
-** FSR3.1/FFX inputs now work fine (unlike old FSR3.0 ones)
-
----
-
-* +++<del>Game uses a custom FSR 3.0 interface which results in a crash when Optiscaler tries hooking the inputs. To fix crashes, set `Fsr3=false` in Optiscaler.ini and use XeSS inputs on AMD/Intel</del>+++ - *Outdated since Title Update 2.0*
-* Spoofing has a big performance overhead (cca 20%) and seems to break rendering (atleast in dark places) - recommended `Dxgi=false` in Optiscaler.ini - 
-https://github.com/user-attachments/assets/f0df805e-4dd7-42f0-a534-8ca63310b085[Pre-spoof], https://github.com/user-attachments/assets/18a2d4b8-2cf4-48c5-90f7-07258c547c2d[Post-spoof]
+|-
 
 |**Notes**
 a|
-* On AMD, recommended to disable spoofing and use XeSS inputs due to previously mentioned issues
-* Preset ratios are locked, can't override through Optiscaler; Ultra Quality is 1.2 ratio, Scaling mode Biased seems to dynamically alter the ratio, and Scaling mode Off forces Native AA (1.0 scaling) for the upscaler
+* XeSS inputs are locked to Intel cards using latest XeSS DLLS. Use FSR3.1 inputs on AMD.
+* The game's native XeFG implementation is broken.
+* Preset ratios are hard-coded, cannot be overridden through OptiScaler; Ultra Quality is 1.2 ratio, scaling mode "Biased" seems to dynamically alter the ratio, and scaling mode "Off" forces DLAA/Native AA (1.0 scaling) for the upscaler.
 
 |**Reported By**
 |TheRazerMD
