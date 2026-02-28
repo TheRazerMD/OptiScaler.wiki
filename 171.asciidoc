@@ -1,6 +1,6 @@
 [cols="1,1"]
 |===
-|**Version**
+|**Last Tested Version**
 |0.7.7-pre12
 
 |**Filename**
@@ -12,22 +12,24 @@
 |**GPU**
 |AMD/Intel
 
-|**Inputs**
-|DLSS, FSR 3.0 (check below)
+|**Upscaler Inputs**
+|DLSS, FSR3 (check below)
+
+|**FG Sources**
+|DLSSG via Streamline
 
 |**Settings**
 |-
 
-|**FG-Settings**
-|-
-
 |**Known Issues**
-a|
-* To fix crashes on boot, disable FSR3 inputs all together (`fsr3=false` in pre9, or `EnableFsr3Inputs=false` in pre12 Nightly) and use DLSS inputs.
-* or if you want to use FSR 3.0 inputs, then requires https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr3-inputs-game-is-crashing[this 3.0 inputs crashing fix], otherwise crash on boot
+|-
 
 |**Notes**
-|-
+a|
+* FSR3 inputs are disabled by default due to startup crashes. Use https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS and DLSS-FG inputs without spoofing.
+** To still use FSR3 inputs:
+1. In the game's Engine.ini file (create it if it doesn't exist), add https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-and-the-game-is-crashing[these commands], and make it read-only.
+2. In OptiScaler.ini, Set `EnableFsr3Inputs=true`.
 
 |**Reported By**
 |-
