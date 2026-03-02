@@ -667,9 +667,9 @@ TEMPLATE FOR NEW ENTRIES
 | [Wild Hearts](Wild-Hearts) |  ✔️  | ✅ | DLSS | Works on Linux as `winmm.dll`| [1](https://github.com/user-attachments/assets/092dd1f1-68a4-4a73-afa5-60d479600e68) <br>🐧[1](https://github.com/user-attachments/assets/20e5cda4-d1f5-4919-89e3-4594f022704b) |
 | Witchfire | ✔️ |  | DLSS, FSR2, XeSS |   | [1](https://github.com/user-attachments/assets/06b51c7e-a5e1-48a4-9d92-5fcc87809f48) [2](https://github.com/user-attachments/assets/9abbe95e-9c59-42dd-a79b-7e7b44bbade2) [3](https://github.com/user-attachments/assets/8960782d-225f-4f8e-8338-621d941a4f18) |
 | Wo Long: Fallen Dynasty | ✔️ | ✅ | DLSS, XeSS  | | [1](https://github.com/user-attachments/assets/3ea4f2fa-04e8-41f8-8e9e-9629f3017298) <br>🐧[1](https://github.com/user-attachments/assets/de32bf22-4af1-4645-a281-d64979b09051) | 
-| Wolfenstein: Youngblood |  ❌  |  | DLSS | Vulkan – Optiscaler Nvidia GPU spoofing can’t expose ray tracing option on AMD/Intel – game uses early draft Nvidia Vulkan RT extensions |  |
+| Wolfenstein: Youngblood | ❌ |  | DLSS | Vulkan – Optiscaler Nvidia GPU spoofing can’t expose ray tracing option on AMD/Intel – game uses early draft Nvidia Vulkan RT extensions |  |
 | Wonderball | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/f736353d-05aa-4c79-b3c0-f775127a41c9) |
-| World War Z |  ❌  |  | FSR2 | Vulkan |   |
+| World War Z | ✔️ |  | FSR2 | **Vulkan game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/e9e13d2b-0a82-45ad-bae8-9f2aa121648c) |
 | WRC Generations | ✔️ |  | DLSS | [Fakenvapi](Fakenvapi) is required | [1](https://github.com/user-attachments/assets/3629b43e-f056-4292-975e-732e67110523) |
 | Wreckfest 2 | ✔️ |  | DLSS, FSR3 | **Officially supported game**. Update brought FSR/DLSS upscaling. | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
 | Wrench | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/4acd382f-bd2f-4269-bcbf-3981c030ed04) |
