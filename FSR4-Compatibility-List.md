@@ -193,7 +193,7 @@ TEMPLATE FOR NEW ENTRIES
 | Blind Fate: Edo no Yami | ✔️| | DLSS | | [1](https://github.com/user-attachments/assets/02207259-81f7-416a-8004-b89d8ce63a39)|
 | Bloodhound | ✔️ | | DLSS, FSR3 | Create a shortcut with `-dx12` launch parameter |[1](https://github.com/user-attachments/assets/93a83d27-5fb3-4563-a6f6-10c9a149bda1)|
 | Blue Protocol: Star Resonance | ✔️ | | DLSS | **Unity Dx11 game**, use FSR3.X/4 w/Dx12. Shader compilation crashes if FSR4 selected. Compile shaders first, then change upscaler. | [1](https://github.com/user-attachments/assets/89e75bb2-5416-4ff3-92cb-d5f9a867ed86) [2](https://github.com/user-attachments/assets/b9ca8e77-74c0-4333-baf3-d3b0564e4470) |
-| [Borderlands 4](Borderlands-4) | ✔️ |  | DLSS, FSR3, XeSS | spoofing causes a big performance overhead, so recommended to use FSR or XeSS inputs. Reflex works without spoof | [1](https://github.com/user-attachments/assets/923526e7-bc57-4369-8b27-c7e759c02550) |
+| [Borderlands 4](Borderlands-4) | ✔️ |  | DLSS, FSR3.1, XeSS | Spoofing causes a big performance overhead, so recommended to use FSR or XeSS inputs. Reflex works without spoof. | [1](https://github.com/user-attachments/assets/923526e7-bc57-4369-8b27-c7e759c02550) |
 | Bottle Pilgrim Redux | ✔️ | | DLSS | Create a shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/833a8688-2be5-4643-aeb4-bff7151ba961) |
 | Brawlers of the West | ✔️ |  | DLSS | Unity **DX11** game | [1](https://github.com/user-attachments/assets/bc20d8c7-507f-4a89-aa39-e91aeb757adc) |
 | Break Arts III | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/12a47bc0-2a2a-4185-8eb6-45cdd221c5d5) |
