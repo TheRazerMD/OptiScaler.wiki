@@ -1,41 +1,42 @@
 [cols="1,1"]
 |===
-|**Version**
-|0.9.0-pre9
+|**Last Tested Version**
+|0.9-pre9
 
 |**Filename**
 |`dxgi.dll`, `winmm.dll`
 
 |**OS**
-|Windows 11
+|W11 24H2
 
 |**GPU**
-|Radeon RX 9070 XT
+|RX 9070 XT
 
-|**Inputs**
-|DLSS (w/ https://github.com/optiscaler/OptiPatcher[OptiPatcher]), FSR3.0, FSR4, XeSS
+|**Upscaler Inputs**
+|DLSS, FSR3, FSR4 (check below), XeSS
+
+|**FG Sources**|
+DLSSG via Streamline
 
 |**Settings**
-|`Dxgi=false`
-
-|**FG-Settings**
-a|
-* If FSR4 is available in game settings, then possible to use FSR 3.1 FG -> XeFG
-* Otherwise, use https://github.com/optiscaler/OptiPatcher[OptiPatcher], then either:
-** Nukems
-** DLSSG input -> XeFG/FSR-FG output
+|-
 
 |**Known Issues**
 a|
-* *Spoofing* causes *blue texture corruptions* on *AMD/Intel* - hence `Dxgi=false`. For DLSS(G) inputs, use https://github.com/optiscaler/OptiPatcher[OptiPatcher].
-* Using XeSS/DLSS/FSR3.0 inputs, in-game resolution scale resets after launch, i.e., 100% -> 100%, 75% -> 66% (goes to the closest hardcoded preset), ratio override doesn't work. Applying the scale setting once again fixes it until the next launch. Stick to normal ratios otherwise (100%, 66%, 50% etc.). FSR4 inputs do not have that issue.
-* Native coupled FSR 3.0 FG doesn't play well with OptiScaler when replacing the upscaler (not smooth, drunken feeling).
+* Spoofing causes blue texture corruptions.
+** Use https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS and DLSS-FG inputs without spoofing (recommended).
++
+or
+** Disable spoofing by setting `Dxgi=false` in `OptiScaler.ini`.
+* In-game resolution scale resets to the nearest preset on the next launch, i.e., 99% -> 100%, 75% -> 66%. Ratio override doesn't work. FSR4 inputs do not have that issue.
+* Native FSR FG loses its smoothness while OptiScaler is active.
 
 |**Notes**
-a|* The game contains the FSR3.1 DLL, but only uses it for the FSR4 driver upgrade. FSR3.1 itself is not available to be used as an input (FFX) for cards that don't support FSR4.
-* XeSS input only works for XeSS output or FSR4 output - _UE XeSS plugin limitation as usual_
-* Spoofing on Linux may require changes in `dxvk.conf` for whatever reason - https://github.com/optiscaler/OptiScaler/blob/master/Spoofing.md#linux[link]
-** Best to stick to https://github.com/optiscaler/OptiPatcher[OptiPatcher]
+a|
+* The game contains the FSR3.1 DLL, but only uses it for the FSR4 driver upgrade. FSR3.1 itself is not available to be used as an input (FFX) for cards that don't support FSR4.
+* XeSS input only works for XeSS or FSR4 output due to a limitation of the UE XeSS plugin.
+* Spoofing on Linux may require changes in `dxvk.conf`—read more https://github.com/optiscaler/OptiScaler/blob/master/Spoofing.md#linux[here].
+** Recommended to use https://github.com/optiscaler/OptiPatcher[OptiPatcher].
 
 |**Reported By**
 |san9, TheRazerMD
