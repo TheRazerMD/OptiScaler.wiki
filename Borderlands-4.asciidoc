@@ -1,37 +1,36 @@
 [cols="1,1"]
 |===
-|**Version**
-|Optiscaler v0.7.9
+|**Last Tested Version**
+|0.9-pre6
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|Win 11 24H2
+|W11 24H2
 
 |**GPU**
 |RX 9070 XT
 
-|**Inputs**
-|DLSS
+|**Upscaler Inputs**
+|DLSS, FSR3.1, XeSS
+
+|**FG Sources**
+|DLSSG via Streamline, FSR 3.1 FG
 
 |**Settings**
-a|
-* DLSS input -> FSR4 output
-* AntiLag 2 via Fakenvapi
-
-|**FG-Settings**
-a|
-* nukems
-* DLSSG input -> FSR-FG output
+|-
 
 |**Known Issues**
 a|
-* Nukem's FG will cause intense flickering if Non-Linear sRGB Input is enabled after FG begins
-* Fix broken visuals on Nukem's causes a crash to desktop
+* Disable spoofing by setting `Dxgi=false` in `OptiScaler.ini` to avoid performance overhead. Use FSR3.1 + FSR 3.1 FG inputs instead.
+* Nukem's DLSSG will cause intense flickering if Non-Linear sRGB Input is enabled with FG active.
+* Turning on `Fix broken visuals` with Nukem's DLSSG crashes the game.
 
 |**Notes**
-|Performance of FSR-FG using FSR4 and AntiLag2 using DLSS inputs is significantly less latent than the vanilla implementation.
+a|
+* Performance of FSR FG using DLSS-FG inputs is significantly less latent than the vanilla implementation.
+* Reflex is unlocked without spoofing.
 
 |**Reported By**
 |IceAmaura
