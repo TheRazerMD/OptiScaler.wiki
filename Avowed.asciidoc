@@ -32,9 +32,9 @@ or
 |**Notes**
 a|
 * FSR3 inputs are disabled by default due to startup and 3rd person switch crashes. Use https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS and DLSS-FG inputs without spoofing.
-** To still use FSR3 inputs:
-1. In `%LOCALAPPDATA%\Alabama\Saved\Config\Windows\Engine.ini` (Steam/Battle.net) or `%LOCALAPPDATA%\Alabama\Saved\Config\WinGDK\Engine.ini` (Xbox), add https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-and-the-game-is-crashing[these commands], and make it read-only.
-2. In OptiScaler.ini, Set `EnableFsr3Inputs=true`.
+** To fix them:
+1. In `%LOCALAPPDATA%\Alabama\Saved\Config\Windows\Engine.ini` (Steam/Battle.net) or `%LOCALAPPDATA%\Alabama\Saved\Config\WinGDK\Engine.ini` (Xbox), add https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-and-the-game-is-crashing[these lines], and make it read-only.
+2. Set `EnableFsr3Inputs=true` in `OptiScaler.ini`.
 
 * Slight ghosting on weapons seems to be a lingering effect, not related to Nukem's mod.
 
