@@ -1,34 +1,34 @@
 [cols="1,1"]
 |===
-|**Version**
+|**Last Tested Version**
 |0.9-pre9
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|-
+|W11 24H2
 
 |**GPU**
-|-
+|RX 6700 XT, Arc 140V
 
-|**Inputs**
+|**Upscaler Inputs**
 |DLSS, FSR3.1, XeSS
+
+|**FG Sources**
+|DLSSG via Streamline
 
 |**Settings**
 |-
 
-|**FG-Settings**
-|Probably best to use DLSSG SL -> XeFG
-
 |**Known Issues**
 a|
-* Streamline/DLSS-FG doesn't provide a HUDless resource - Nukems and DLSSG SL -> FSR-FG will have ghosting issues, but DLSSG SL -> XeFG should deal with it more or less well
-* *Intel* users might need to set Dxgi=true to unlock DLSS/DLSS-FG
+* DLSS-FG interpolates the HUD. XeFG output is recommended for the least HUD ghosting.
+* Intel Arc users might need to set `Dxgi=true` to unlock DLSS/DLSS-FG.
 
 |**Notes**
 |-
 
 |**Reported By**
-|Bayu
+|Bayu, onehoon
 |=== 
