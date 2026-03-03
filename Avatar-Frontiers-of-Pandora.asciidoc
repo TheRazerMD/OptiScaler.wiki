@@ -29,7 +29,7 @@ a|
 * XeSS inputs are locked to Intel cards using latest XeSS DLLS. Use FSR3.1 inputs on AMD.
 * The game's native XeFG implementation is broken.
 * Preset ratios are hard-coded, cannot be overridden through OptiScaler; Ultra Quality is 1.2 ratio, scaling mode "Biased" seems to dynamically alter the ratio, and scaling mode "Off" forces DLAA/Native AA (1.0 scaling) for the upscaler.
-* Spoofing is off by default as DLSS-FG inputs can be unlocked without it.
+* Spoofing is off by default as AMD cards can unlock DLSS-FG inputs without it. Intel cards may have to set `Dxgi=true`.
 
 |**Reported By**
 |TheRazerMD
