@@ -16,21 +16,22 @@
 |DLSS, FSR3.1, XeSS
 
 |**FG Sources**
-|DLSSG via Streamline
+|DLSSG via Streamline, FSR 3.1 FG
 
 |**Settings**
 |-
 
 |**Known Issues**
-|-
+a|
+* Spoofing causes abnormally dark shadows.
+* Preset ratios are hard-coded and cannot be overridden by OptiScaler; Ultra Quality is 1.2 ratio, scaling mode "Biased" seems to dynamically alter the ratio, and scaling mode "Off" forces DLAA/Native AA (1.0 scaling) for the upscaler.
 
 |**Notes**
 a|
 * XeSS inputs are locked to Intel cards using latest XeSS DLLS. Use FSR3.1 inputs on AMD.
 * The game's native XeFG implementation is broken.
-* Preset ratios are hard-coded, cannot be overridden through OptiScaler; Ultra Quality is 1.2 ratio, scaling mode "Biased" seems to dynamically alter the ratio, and scaling mode "Off" forces DLAA/Native AA (1.0 scaling) for the upscaler.
-* Spoofing is off by default as AMD cards can unlock DLSS-FG inputs without it. Intel cards may have to set `Dxgi=true`.
+* Spoofing is off by default as AMD users can unlock DLSS-FG inputs without it. Intel users should use FSR 3.1 FG inputs.
 
 |**Reported By**
-|TheRazerMD
+|TheRazerMD, Bayu, onehoon
 |=== 
