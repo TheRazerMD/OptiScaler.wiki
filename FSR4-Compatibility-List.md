@@ -125,12 +125,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **546**  
+> **Working** :muscle: – **549**  
 > **Not working** :skull: – **4**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 2 March 2026_
+> _Last updated – 4 March 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -160,8 +160,9 @@ TEMPLATE FOR NEW ENTRIES
 | A Quiet Place: The Road Ahead | ✔️  | ✅ |  DLSS | **Officially supported game**. Use OptiScaler as `winmm.dll`. | [1](https://github.com/user-attachments/assets/565ba961-fbf5-4542-8787-76b8b0e9823b) <br>🐧[1](https://github.com/user-attachments/assets/d26b051b-aaac-48ea-a91c-f08d63ac90c2) |
 | Arcadegeddon | ✔️ | | DLSS, XeSS | Free online co-op game, no anticheat | [1](https://github.com/user-attachments/assets/782e2869-b7d6-490b-a70a-871fe5f74675) [2](https://github.com/user-attachments/assets/373a887d-ab8c-4f07-87bb-af322bd74b44)|
 | Ark: Survival Ascended |  ✔️  |  | DLSS | **Officially supported game**. FG doesn’t work. | [1](https://github.com/user-attachments/assets/4bd67cd4-9559-400e-b67d-6be8a32a9c1d) |  
-| Arons Adventure | ✔️ |  | DLSS, FSR2 | | [1](https://github.com/user-attachments/assets/d1116d3b-61e4-4a31-bd66-7010c555e6d4)|
-| Ashgard : Infinity Mask | ✔️ | | DLSS, FSR3.1, XESS | | [1](https://github.com/user-attachments/assets/3e58b6ad-24f6-49fe-9e26-c1188a0fe352) [2](https://github.com/user-attachments/assets/b40d21f3-7abe-4d3b-975a-e7d707e4fd5c)|
+| Armatus (demo) | ✔️ |  | FSR3.1 |  | [1](https://github.com/user-attachments/assets/78913aee-7bfa-4295-9518-7909fdfb4fea) |
+| Arons Adventure | ✔️ |  | DLSS, FSR2 | | [1](https://github.com/user-attachments/assets/d1116d3b-61e4-4a31-bd66-7010c555e6d4) |
+| Ashgard : Infinity Mask | ✔️ | | DLSS, FSR3.1, XESS | | [1](https://github.com/user-attachments/assets/3e58b6ad-24f6-49fe-9e26-c1188a0fe352) [2](https://github.com/user-attachments/assets/b40d21f3-7abe-4d3b-975a-e7d707e4fd5c) |
 | ASKA | ✔️ | ✅ | DLSS, FSR |  **Dx11 game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/374bfd3d-c5e9-4d2c-9d06-2ad327160aa4) <br>🐧[1](https://github.com/user-attachments/assets/5865a7a3-cd82-4ea8-8f66-fb3dfbcf3eae) |
 | [Assassin’s Creed Mirage](Assassins-Creed-Mirage) | ✔️ |  | DLSS, XeSS, FSR3.1 | Recommended to disable spoofing, use FSR/XeSS inputs + native XeFG (requires updating XeSS files to latest 2.1 SDK, latest Opti already ships with them) | [1](https://github.com/user-attachments/assets/91fa1ece-3376-453e-9897-3defb2a45bb3) [2](https://github.com/user-attachments/assets/0b115930-9aa7-421e-9d47-c4d2687f5db4) [3](https://github.com/user-attachments/assets/8c35ac1e-2036-4e65-a552-392e776d09c3) |
 | [Assassin’s Creed Shadows](Assassins-Creed-Shadows) | ✔️ |  | DLSS, FSR 3.1, XeSS |  **Officially supported game**. Need to disable Ubisoft overlay. Click on your profile in the Ubisoft app, than settings, interface and uncheck `Enable overlay in the compatible games`. DLSS inputs and [Nukem’s](Nukem's-dlssg‐to‐fsr3) FG works without issues. Don’t use HDR, it causes extreme ghosting. | [1](https://github.com/user-attachments/assets/8917fa89-cb67-4e6e-9b96-402301c7ff89) |
@@ -299,8 +300,9 @@ TEMPLATE FOR NEW ENTRIES
 | F1 24 | ✔️ | | FSR3.1, XeSS | **Offline mode ONLY!** Spoofing for DLSS inputs doesn't work, set `Dxgi=false`. | [1](https://github.com/user-attachments/assets/7a7d1614-f0f9-45c5-b328-909ca8e2fd82) |
 | F1 25 | ✔️ | | FSR3.1, XeSS | **Officially supported game**. Use OptiScaler in **offline mode ONLY!** Spoofing for DLSS inputs doesn't work, set `Dxgi=false`. | [1](https://github.com/user-attachments/assets/b27c6cb6-0e8b-481f-a1d1-f7bed3ab0c14) |
 | [F1 Manager 2024](F1-Manager-2024) | ✔️ | |  DLSS |   |  |
-| Fairy Tail 2 | ✔️ | | XeSS | | [1](https://github.com/user-attachments/assets/8de919dd-b582-4fb0-ba9e-c3bab581f16c) [1](https://github.com/user-attachments/assets/a5602d24-2308-40ec-9bee-e654cb138019)|
+| Fairy Tail 2 | ✔️ | | XeSS | | [1](https://github.com/user-attachments/assets/8de919dd-b582-4fb0-ba9e-c3bab581f16c) [2](https://github.com/user-attachments/assets/a5602d24-2308-40ec-9bee-e654cb138019)|
 | Faraday Protocol | ✔️ | DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/9dc404a9-ca4f-4018-9ada-58eeb07164c4)|
+| Far Far West (demo) | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/c9180957-96e8-4be4-9cf7-5c6aa8f8b4b7) |
 | Farming Simulator 22  | ✔️ | ✅ | DLSS, FSR3 | | [1](https://github.com/user-attachments/assets/27d3be1b-b8ad-4b6f-a5f0-6addb904629c) <br>🐧[1](https://github.com/user-attachments/assets/c3cd6d07-3919-4443-bd30-1ab90c02338a) |
 | Farming Simulator 25 | ✔️ | | DLSS, FSR3, XeSS | Ensure Detours API Hooking is enabled in RTSS overlay | [1](https://github.com/user-attachments/assets/4921cc63-d5ec-4bea-9e7f-69b8dbdbba20)|
 | Ferocious | ✔️ | | DLSS | Unity DX11 game | [1](https://github.com/user-attachments/assets/5e59c941-bf61-4dfa-840f-849ad12f02d0) [2](https://github.com/user-attachments/assets/d43b681b-5512-453b-ad09-ff4c3b23b519) |
@@ -517,6 +519,7 @@ TEMPLATE FOR NEW ENTRIES
 | Romancelvania | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter, Dx11 mode has low performance. | [1](https://github.com/user-attachments/assets/edebc6e5-208f-493a-ad40-d50b8e6f602d) |
 | [ROMEO IS A DEAD MAN](ROMEO-IS-A-DEAD-MAN) | ✔️ | | DLSS, FSR3.1, XeSS | Select **TSR** or **TAA** as anti-aliasing for upscalers to be hooked. | [1](https://github.com/user-attachments/assets/93436f17-b456-456e-9ac5-023a3946d067) [2](https://github.com/user-attachments/assets/7b663e80-c9ed-495d-a3fd-aa7568d80cf9) [3](https://github.com/user-attachments/assets/d28eb884-637a-4b35-b3dd-fcb620b42f93) |
 | Roundtrip | ✔️ | | DLSS | Unity game (DX12) | [1](https://github.com/user-attachments/assets/e3b504c7-6df3-4e62-af7d-57e5fc0f53db) |
+| ROUTINE | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/a1dc62e6-4d53-4615-83ca-4a2442ca87e1) |
 | Rune Factory: Guardians of Azuma | ✔️ | | DLSS | `EnableFsr3Inputs=false` must be set in OptiScaler.ini to prevent a crash during startup. | [1](https://github.com/user-attachments/assets/ac38a779-bfd0-4505-b874-329010af8c54)
 | Runescape: Dragonwilds | ✔️ | | DLSS, FSR3.1 | Early Access game - online co-op or offline singleplayer  | [1](https://github.com/user-attachments/assets/ddd88bf9-298c-4217-94e2-0c5b9b463f16) [2](https://github.com/user-attachments/assets/23fa56d6-bd9e-498d-8864-e5b0f5b2127c)|
 | Sackboy: A Big Adventure | ✔️ | ✅ |  DLSS |  | [1](https://github.com/user-attachments/assets/d0cb23bd-9d29-4cfc-86d9-f24509891106) [2](https://github.com/user-attachments/assets/f02d48fc-97d0-442b-97b6-6b618c40cabb) |
