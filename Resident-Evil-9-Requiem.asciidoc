@@ -10,7 +10,7 @@
 |Win 11 24H2
 
 |**GPU**
-|9070XT
+|9070XT, 5070 Ti
 
 |**Upscaler Inputs**
 |DLSS + DLSS FG, FSR3.1 + FSR FG
@@ -28,7 +28,7 @@ a|
 * Crashes even with REF due to Crapcom anti-modding DRM - _wait for further REF/Opti fixes_
 * *XeFG* seems to disable the *REF overlay*
 * If it's similar to MH Wilds, *DLSSG via SL -> XeFG may crash on boot* - seems to depend on the vendor???
-** _Works on 9070XT_
+** _Works on 9070XT and 5070 Ti_
 
 |**Notes**
 a|
