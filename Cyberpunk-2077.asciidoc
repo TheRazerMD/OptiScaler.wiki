@@ -7,28 +7,27 @@
 |`dxgi.dll`, `wininet.dll`
 
 |**OS**
-|Win 11 24H2
+|W11 24H2
 
 |**GPU**
-|RX 9070XT
+|RX 9070 XT
 
-|**Inputs**
-|DLSS, FSR2.1 (not supported), FSR3, FSR3.1/4, XeSS
+|**Upscaler Inputs**
+|DLSS, FSR3, FSR3.1/4, XeSS
+
+|**FG Sources**
+|DLSSG via Streamline
 
 |**Settings**
 |-
 
-|**FG-Settings**
-|-
-
 |**Known Issues**
 a|
-* *Avoid using DLSS inputs on AMD/Intel* - game tries to force Nvidia denoiser or whatever and causes artifacts
-** Recommended to use either *FSR3/4 or XeSS inputs*
+* Avoid using DLSS inputs on AMD/Intel with PT as the game tries to force DLSS RR, leading to a *noisy image*. Use either FSR or XeSS inputs.
 
 |**Notes**
 a|
-* AMD currently crashes on RT Reflections/PT - _**known driver issue**_
+* AMD currently crashes on RT Reflections/PT, which is a known driver issue. Use this https://www.nexusmods.com/cyberpunk2077/mods/25673[mod] to fix it.
 
 |**Reported By**
 |-
