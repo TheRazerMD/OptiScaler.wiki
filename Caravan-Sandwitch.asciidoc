@@ -1,34 +1,33 @@
 [cols="1,1"]
 |===
-|**Version**
+|**Last Tested Version**
 |0.9-pre4
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|Win 11 24H2
+|W11 24H2
 
 |**GPU**
-|RX 9070XT
+|RX 9070 XT
 
-|**Inputs**
-|FSR 3.1 (check below)
+|**Upscaler Inputs**
+|FSR3.1 (check below)
+
+|**FG Sources**
+|FSR 3.1 FG
 
 |**Settings**
 |-
 
-|**FG-Settings**
-|-
-
 |**Known Issues**
 a|
-* FSR 3.1 inputs crash - requires https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-and-the-game-is-crashing[FSR 3.1 inputs crashing fix], otherwise crash when selecting
+* To fix FSR3.1 inputs crashes, create a file called Engine.ini in `%LOCALAPPDATA%\CaravanSandWitch\Saved\Config\Windows`, add https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-and-the-game-is-crashing[these commands], and make it read-only.
 
 |**Notes**
-a|
-
+|-
 
 |**Reported By**
-|-
+|Boobuddy
 |=== 
