@@ -125,7 +125,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **551**  
+> **Working** :muscle: – **552**  
 > **Not working** :skull: – **4**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -305,6 +305,7 @@ TEMPLATE FOR NEW ENTRIES
 | Far Far West (demo) | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/c9180957-96e8-4be4-9cf7-5c6aa8f8b4b7) |
 | Farming Simulator 22  | ✔️ | ✅ | DLSS, FSR3 | | [1](https://github.com/user-attachments/assets/27d3be1b-b8ad-4b6f-a5f0-6addb904629c) <br>🐧[1](https://github.com/user-attachments/assets/c3cd6d07-3919-4443-bd30-1ab90c02338a) |
 | Farming Simulator 25 | ✔️ | | DLSS, FSR3, XeSS | Ensure Detours API Hooking is enabled in RTSS overlay | [1](https://github.com/user-attachments/assets/4921cc63-d5ec-4bea-9e7f-69b8dbdbba20)|
+| FATAL FRAME II: Crimson Butterfly REMAKE | ✔️ | | DLSS | Requires [Fakenvapi](fakenvapi). Set `Dxgi=false` and use DLSS inputs. FSR2 inputs don't work. | [1](https://github.com/user-attachments/assets/ecf285b4-7179-458b-b6b0-307605421138)|
 | Ferocious | ✔️ | | DLSS | Unity DX11 game | [1](https://github.com/user-attachments/assets/5e59c941-bf61-4dfa-840f-849ad12f02d0) [2](https://github.com/user-attachments/assets/d43b681b-5512-453b-ad09-ff4c3b23b519) |
 | [Final Fantasy VII Rebirth](FINAL-FANTASY-VII-REBIRTH) | ✔️ | ✅ | DLSS | Use OptiPatcher for AMD/Intel to avoid any extra spoofing performance overhead or stutters | [1](https://github.com/user-attachments/assets/d4e0a57a-4f7d-48ba-ab07-5183006d8fea) [2](https://github.com/user-attachments/assets/6ee5e3f7-a3f5-47ab-b71f-d9b2e7a71756)  |
 | [Final Fantasy XIV](Final-Fantasy-XIV-Dawntrail) | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. Requires [Fakenvapi](Fakenvapi). | [1](https://github.com/user-attachments/assets/86f03747-3a4c-4660-a464-1b9d408034f8) [2](https://github.com/user-attachments/assets/cfb4f0cd-03aa-4bf1-b09c-4b4fd857b188) |
