@@ -125,7 +125,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **552**  
+> **Working** :muscle: – **553**  
 > **Not working** :skull: – **4**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -668,6 +668,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Way of the Hunter](Way-of-the-Hunter) | ✔️ |  | DLSS, FSR2 | Run in DX12 (even FSR2 works), but FSR2 inputs crash the game in DX11 - `EnableFsr2Inputs=false`, DX11 mode requires [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11) | [1](https://github.com/user-attachments/assets/c07c4966-0dd8-451c-a840-cdc1fcb09a46) |
 | Wayfinder | ✔️ |  |  DLSS | | [1](https://github.com/user-attachments/assets/2f65e484-dccc-481f-9311-e0810984342e) |
 | Welcome to ParadiZe | ✔️ |  | FSR2 |  | [1](https://github.com/user-attachments/assets/08fd6925-1a9c-4f2b-ab37-cefffdfd1a44) |
+| Welcome to the Game III Demo | ✔️ |  | DLSS | DX11 only. | [1](https://github.com/user-attachments/assets/4a37935f-5f15-4b45-bf45-77d590639eb8) |
 | Where Winds Meet| ✔️ | | DLSS | **Online game, use at your own risk!** | [1](https://github.com/user-attachments/assets/4bafb46b-445b-4397-8a5f-2500015de247) |
 | Whiskerwood | ✔️ | | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/864fa962-3bfe-46fc-a53a-03fb7e22e95c) [2](https://github.com/user-attachments/assets/99fae769-88f0-45c5-9e24-34880a0c761f)|
 | [Wild Hearts](Wild-Hearts) |  ✔️  | ✅ | DLSS | Works on Linux as `winmm.dll`| [1](https://github.com/user-attachments/assets/092dd1f1-68a4-4a73-afa5-60d479600e68) <br>🐧[1](https://github.com/user-attachments/assets/20e5cda4-d1f5-4919-89e3-4594f022704b) |
