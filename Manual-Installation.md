@@ -43,7 +43,8 @@ For more info, please check [Readme - How it works?](https://github.com/optiscal
 **2.** Rename OptiScaler's `OptiScaler.dll` (for old versions, it's `nvngx.dll`) to one of the [supported filenames](#optiscaler-supports-these-filenames) (preferred `dxgi.dll`, but depends on the game)$`^1`$  
 
 > [!NOTE]
-> _For FSR2/3-only games that **don't have DLSS** (e.g. The Callisto Protocol or The Outer Worlds: Spacer's Choice Edition), you have to **provide** the `nvngx_dlss.dll` in order to use DLSS in Optiscaler - download link e.g. [TechPowerUp](https://www.techpowerup.com/download/nvidia-dlss-dll/)_
+> _For FSR2/3-only games that **don't have DLSS** (e.g. The Callisto Protocol or The Outer Worlds: Spacer's Choice Edition), you have to **provide the `nvngx_dlss.dll`** in order to use DLSS in Optiscaler - download link e.g. [TechPowerUp](https://www.techpowerup.com/download/nvidia-dlss-dll/)_  
+> * _If DLSS is still crashing, try using OptiScaler as `d3d12.dll`_
 
 ## <img src="https://github.com/user-attachments/assets/5f84e646-2e9f-4405-9ec7-3342177040d0" width="150" /> / <img src="https://github.com/user-attachments/assets/2f09d69b-bf4b-40a6-91c1-e4de61f9fd64" width="100" />
 
@@ -63,6 +64,15 @@ For more info, please check [Readme - How it works?](https://github.com/optiscal
 
 > [!NOTE]
 > * **Spoofing** is always **enabled** by default. If you want to disable it, then set `Dxgi=false` in _**OptiScaler.ini**_.
+
+---
+
+> [!TIP]
+> ## RTSS
+> * If you are using RTSS (MSI Afterburner, CapFrameX), please **enable Use MS Detours API hooking** in RTSS Setup/Settings (and try updating RTSS also if possible).  
+> * **XeFG** usually requires **disabling Inject Reflex Markers** to work properly.  
+>  
+> ![image](https://github.com/optiscaler/OptiScaler/assets/35529761/8afb24ac-662a-40ae-a97c-837369e03fc7)
 
 ---
 
@@ -90,10 +100,9 @@ For more info, please check [Readme - How it works?](https://github.com/optiscal
 ---
 
 > [!NOTE]
-> ### _Example of correct AMD/Intel installation (with additional Fakenvapi and Nukem mod)_
-> _And now deprecated nvngx.dll renaming step_  
+> ### _Example of correct installation_
 >  
-> ![Installation](https://github.com/user-attachments/assets/977a2a68-d117-42ea-a928-78ec43eedd28)
+> ![Installed](https://github.com/user-attachments/assets/dc6cd0d8-99de-48ec-ae8c-310d6bf9fa2e)
 
 ---
 ---
@@ -120,3 +129,7 @@ For more info, please check [Readme - How it works?](https://github.com/optiscal
 > * [**NukemFG mod**](https://github.com/optiscaler/OptiScaler/wiki/Nukem's-dlssg%E2%80%90to%E2%80%90fsr3)
 > * [**Fakenvapi**](https://github.com/optiscaler/OptiScaler/wiki/Fakenvapi)
 
+> [!NOTE]
+> ### _Example of correct AMD/Intel installation (with additional Fakenvapi and Nukem mod)_
+>  
+> ![Installation](https://github.com/user-attachments/assets/977a2a68-d117-42ea-a928-78ec43eedd28)
