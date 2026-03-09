@@ -130,7 +130,7 @@
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 4 March 2026_
+> _Last updated – 9 March 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
