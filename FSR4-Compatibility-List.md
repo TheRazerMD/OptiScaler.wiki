@@ -125,7 +125,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **553**  
+> **Working** :muscle: – **554**  
 > **Not working** :skull: – **4**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -506,6 +506,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Resident Evil 2](Resident-Evil-2) | ✔️ |  | XeSS | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-2) | [1](https://github.com/user-attachments/assets/981a794b-ce09-4319-be7c-803252ca451c) [2](https://github.com/user-attachments/assets/380668f2-32b4-4864-86f6-a7c09c8c8630) [3](https://github.com/user-attachments/assets/94e3a15b-0b7c-46cc-8b2a-fdb84bdcdfa2) [4](https://github.com/user-attachments/assets/96d96f8b-7e0d-44a3-aae2-7c412ac3df3c) | 
 | [Resident Evil 3](Resident-Evil-3) | ✔️ |  | XeSS | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-3)  |  | 
 | [Resident Evil 4](Resident-Evil-4-Remake) | ✔️ |  | XeSS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-4-Remake)  | [1](https://github.com/user-attachments/assets/4dcdb34e-d85d-4eed-90c1-434a4e4a06e1) [2](https://github.com/user-attachments/assets/bc2f0109-7f5a-4b0e-8a15-7845c3ace7d5) |
+| [Resident Evil 7 Biohazard](Resident-Evil-7-Biohazard) | ✔️ |  | XeSS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-7-Biohazard)  | [1](https://github.com/user-attachments/assets/534e9f9f-209d-4e60-bc10-9298df0c8757) |
 | [Resident Evil 8 Village](Resident-Evil-8-Village) | ❌ | ✅ | XeSS | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-8-Village) Black screen when switching to FSR4, cause unknown (windows), For Linux use method 2 | <br>🐧[1](https://github.com/user-attachments/assets/896c3422-6fca-47d5-946c-90a8e0a00204) |
 | [Resident Evil 9 Requiem](Resident-Evil-9-Requiem) | ✔️ |  | DLSS, FSR3.1/4 | Requires REFramework, check [Wiki](Resident-Evil-9-Requiem) | [1](https://github.com/user-attachments/assets/93e38e3b-a83b-4dbb-8919-f2c8d432a9c8) [2](https://github.com/user-attachments/assets/ae93bfb7-635f-4e09-8ae4-817390530a40) |
 | [Returnal](Returnal) | ✔️ | |  XeSS, DLSS  | [Non-Linear sRGB Input](#Image-Quality) seems to work best | [1](https://github.com/user-attachments/assets/1e98d7f9-f181-4e26-b4ba-5dab62591533) |
