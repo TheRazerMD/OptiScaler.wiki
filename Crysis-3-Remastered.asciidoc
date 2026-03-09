@@ -1,33 +1,32 @@
 [cols="1,1"]
 |===
-|**Version**
+|**Last Tested Version**
 |0.9-pre9
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|Win 11 24H2
+|W11 24H2
 
 |**GPU**
-|RX 6950XT, 9070XT
+|RX 6950 XT, RX 9070 XT
 
-|**Inputs**
+|**Upscaler Inputs**
 |DLSS
+
+|**FG Sources**
+|None
 
 |**Settings**
 |-
 
-|**FG-Settings**
-|-
-
 |**Known Issues**
 a|
-* Requires using *atleast 1.01 ratio scaling* - trying to use DLAA/Native AA 1.0 scaling disables upscaling
+* Requires a minimum of *1.01 upscale ratio*, DLAA/Native AA 1.0 scaling disables upscaling.
 
 |**Notes**
 |-
-
 
 |**Reported By**
 |TheRazerMD
