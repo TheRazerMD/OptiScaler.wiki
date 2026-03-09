@@ -129,7 +129,6 @@
 [Metal Gear Solid Δ: Snake Eater](Metal-Gear-Solid-Δ-Snake-Eater)  
 [Metro Exodus Enhanced Edition](Metro-Exodus-Enhanced-Edition)  
 [Microsoft Flight Simulator 2020](Microsoft-Flight-Simulator-2020)   
-[Microsoft Flight Simulator 2024](Microsoft-Flight-Simulator-2024)  
 [Minecraft RTX](Minecraft-RTX)  
 [Minecraft RTX (Minecraft Education)](Minecraft-RTX-(Minecraft-Education))  
 [Monster Hunter Rise](Monster-Hunter-Rise)  
