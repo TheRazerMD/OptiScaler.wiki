@@ -23,7 +23,7 @@ a|
 * OptiScaler needs to be injected as `winmm.dll` or `winhttp.dll`, it crashes as anything else
 * Changes to the resolution scale require a game restart to apply.
 * AMD/Intel users need `Fakenvapi` to expose DLSS in-game
-* For Linux you might need to add `d3d12.dll` and `d3d12core.dll` to Wine DLL overrides in order to make w/Dx12 upscalers work
+* For Linux you might need to add `d3d12.dll` and `d3d12core.dll` to Wine DLL overrides in order to make w/Dx12 upscalers work - check https://github.com/optiscaler/OptiScaler/issues/728#issuecomment-4035697250[here]
 * For other Linux issues - check https://github.com/optiscaler/OptiScaler/issues/629#issuecomment-3144270156[here]
 
 |**Notes**
