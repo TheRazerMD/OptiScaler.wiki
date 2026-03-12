@@ -1,33 +1,125 @@
 [cols="1,1"]
 |===
-|**Version**
-|0.9-pre5, 0.7.9
+|**Last Tested Version**
+|0.9-pre11
 
 |**Filename**
 |`dxgi.dll`, `winmm.dll`
 
 |**OS**
-|Win11 24H2, 23H2
+|W11 24H2
 
 |**GPU**
-|RX 6800XT, RX 9070XT
+|RX 6800 XT, RX 9070 XT, RTX 3080
 
-|**Inputs**
-|DLSS, FSR3.1 (RDNA2/3/4 only) , XESS(Intel gpus only)
+|**Upscaler Inputs**
+|DLSS, FSR3.1 (AMD only), XeSS (Intel only)
+
+|**FG Sources**
+|DLSSG via Streamline
 
 |**Settings**
-|
-
-|**FG-Settings**
-|
+|-
 
 |**Known Issues**
 a|
-* Devs keep breaking stuff with every update and arbitrarily blocking AMD/Intel from DLSS etc
-* Check this guide for unlocking DLSS with 2.8 update - https://steamcommunity.com/sharedfiles/filedetails/?id=3609207760[link]
+* To unlock DLSS and DLSS-FG inputs (locked by the game to specific cards), paste this at `Wuthering Waves\Wuthering Waves Game\Client\Content\Config\Windows\DeviceProfiles.ini`:
+```ini
+[Windows_RTX_30XX_Laptop DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_RTX_3060_Ti_Laptop DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_RTX_3060_Laptop DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_RTX_30XX_LOW_Laptop DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_RTX_30XX DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_RTX_3060_Ti DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_Titan_RTX DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_RTX_2080 DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_RTX_2070S DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_RTX_High DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_RTX_3060 DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_RTX_30XX_LOW DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_GTX_High DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_GTX_Mid DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_GTX_Low DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[AMD_Radeon_9xxx_Low DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[AMD_Radeon_7xxx DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[AMD_Radeon_7xxx_Low DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_AMD_VeryHigh DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_AMD_66XT DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_AMD_66xx DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_AMD_6xxx DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_AMD_High DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_AMD_Mid DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_AMD_Graphics DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_IntelARCB580 DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_IntelARCB570 DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_IntelARCA770 DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_IntelARCMiddle DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
+[Windows_Intel DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+```
+endif::collapse[]
 
 |**Notes**
-|DLSSG > XeFG has lower latency than DLSSG>FSRFG when fps is uncapped.
+a|
+* XeFG output has lower latency than FSR FG output when fps is uncapped.
 
 |**Reported By**
 |ID9442
