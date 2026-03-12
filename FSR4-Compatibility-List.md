@@ -125,12 +125,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **554**  
+> **Working** :muscle: – **555**  
 > **Not working** :skull: – **4**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 9 March 2026_
+> _Last updated – 12 March 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -345,6 +345,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Grand Theft Auto: San Andreas – Definitive Edition](Grand-Theft-Auto:-San-Andreas-%E2%80%90-Definitive-Edition) | ✔️ |  | DLSS | Use [Fakenvapi](Fakenvapi) to fix performance under Dx11 as game crashes with `-dx12`. DX11 version requires checking [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11). | [1](https://github.com/user-attachments/assets/d408bbd9-da19-4d15-ac4c-47a8c110e492) |  
 | [Grand Theft Auto: Vice City – Definitive Edition](Grand-Theft-Auto-Vice-City-%E2%80%90-Definitive-Edition) | ✔️ |  | DLSS | Use [Fakenvapi](Fakenvapi) to fix performance under Dx11 as game crashes with `-dx12`. DX11 version requires checking [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11). |  |
 | [Grand Theft Auto V Enhanced](Grand-Theft-Auto-V-Enhanced) |  ✔️  | |  FSR, DLSS  | **Officially supported game**. To stop crashes with OptiScaler, either set `Dxgi=false` or add [Fakenvapi](Fakenvapi) (also enables DLSS inputs). | [1](https://github.com/user-attachments/assets/72224e43-9c2b-41c2-9040-69feec7e96bb) [2](https://github.com/user-attachments/assets/3419d7da-feca-45d7-80f9-74a481bdd304) |
+| GreedFall - The Dying World | ✔️ | | DLSS | |  [1](https://github.com/user-attachments/assets/cdc16b1e-a505-4e1a-a76d-4a79a2f90147) [2](https://github.com/user-attachments/assets/08271b7f-b3f4-4ffe-b0df-1fb58868b638)|
 | Greedland | ✔️ | | FSR3, DLSS | If DLSS input is selected then the game needs to be reloaded for Optiscaler to detect DLSS. FSR3 input works fine without restarting. | [1](https://github.com/user-attachments/assets/d1cfa45e-b5b7-446a-a3c1-b2b41e20a506) [2](https://github.com/user-attachments/assets/1e05b647-e391-490d-a66a-41d129e3c707)|
 | Grid Legends | ✔️ |  | XeSS | May need to force disable TAA if image looks blurry. Refer to the [PCGW entry](https://www.pcgamingwiki.com/wiki/GRID_Legends#Anti-aliasing_.28AA.29) | [1](https://github.com/user-attachments/assets/cc2fe998-4b22-478e-892d-09cda8c26c62) [2](https://github.com/user-attachments/assets/150e00ba-0968-41af-926f-61f1585d06d2) |  
 | Gripper | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/1e39b1c6-25ca-4759-a3f5-938709ab0069)|
