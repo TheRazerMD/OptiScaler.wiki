@@ -1,39 +1,38 @@
 [cols="1,1"]
 |===
-|**Version**
-|0.7.7-pre9, 0.7.7-pre11
+|**Last Tested Version**
+|0.9-pre11
 
 |**Filename**
 |`winmm.dll`
 
 |**OS**
-|Win 11 24H2
+|W11 24H2
 
 |**GPU**
-|RX 6950XT
+|RX 6950 XT
 
-|**Inputs**
-|FSR3.1, XeSS, DLSS (not working for AMD/Intel)
+|**Upscaler Inputs**
+|DLSS (Nvidia only), FSR3.1, XeSS
+
+|**FG Sources**
+|Nukem's DLSSG (Nvidia only; use native FSR FG for AMD/Intel)
 
 |**Settings**
 |-
 
-|**FG-Settings**
-|-
-
 |**Known Issues**
 a|
-* DLSS inputs are not unlockable on AMD/Intel, spoofing doesn't work due to extra checks, Nukem also won't work on AMD consequently
-* RTSS overlay conflicts with Optiscaler - when RTSS active, Opti overlay is invisible, when you hide RTSS, Opti overlay works fine
-* While FSR FG is turned ON, RTSS overlay causes crashes - https://forums.guru3d.com/threads/doom-the-dark-ages-and-overlay-compatibility.456384/[workaround]
-* While FSR FG is turned ON, invoking Opti Overlay causes crashes - workaround is to disable FG first
-
+* DLSS/DLSS-FG inputs are not unlockable on AMD/Intel, *spoofing doesn't work* due to extra checks.
+* RTSS overlay *conflicts with OptiScaler's*. Only one of their overlays is visible when the other is hidden.
+* While native FSR FG is active, overlays *cause crashes*:
+** For RTSS, use this https://forums.guru3d.com/threads/doom-the-dark-ages-and-overlay-compatibility.456384/[workaround].
+** For OptiScaler's overlay, disable FG before opening it.
 
 |**Notes**
 a|
-* Using Optiscaler as `winmm.dll` works
-* FSR 3.1 FG sadly isn't decoupled, but you can replace FSR with XeSS and still use FSR FG (should work with DLSS also)
-* To update the FSR DLL, replace the one in `amd-ffx` folder
+* The game's FSR 3.1 FG isn't decoupled, so you'd have to use FSR3.1 inputs.
+* To update the FSR DLLs, replace them in the `amd-ffx` folder.
 
 |**Reported By**
 |TheRazerMD
