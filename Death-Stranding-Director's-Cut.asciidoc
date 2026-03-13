@@ -1,35 +1,35 @@
 [cols="1,1"]
 |===
-|**Version**
-|0.7.8, 0.9-pre9
+|**Last Tested Version**
+|0.9-pre9
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|Windows 11
+|W11 24H2
 
 |**GPU**
-|AMD RX 9070 XT
+|RX 9070 XT
 
-|**Inputs**
-|DLSS, XeSS, FSR2 (not working)
+|**Upscaler Inputs**
+|DLSS, XeSS
+
+|**FG Sources**
+|OptiFG
 
 |**Settings**
-|For FSR4 output, try `Non-Linear PQ Input` - may improve image quality.
-
-|**FG-Settings**
 a|
-* OptiFG on / HUDFix 2 / Immediate Capture ON / Async On
-** Maybe OptiFG -> XeFG/FSR-FG, HUDfix 1, Extended ON with/without Immediate ON
+*FSR4*: `FsrNonLinearPQ=true` (may improve image quality) +
+
+*OptiFG*: `HUDFix=true`, `HUDFixExtended=true` (ignore for HDR)
 
 |**Known Issues**
-a|
-* FSR2 inputs crash, set `EnableFsr2Inputs=false` in OptiScaler.ini
+|-
 
 |**Notes**
 |-
 
 |**Reported By**
-|onehoon (FG), san9 (rest)
+|onehoon, san9, Bayu
 |=== 
