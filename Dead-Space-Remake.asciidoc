@@ -1,40 +1,38 @@
 [cols="1,1"]
 |===
-|**Version**
-|0.7.9, 0.9-pre9
+|**Last Tested Version**
+|0.9-pre9
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|Win 10/11
+|W11 24H2
 
 |**GPU**
-|AMD, RX 9070XT
+|RX 9070 XT
 
-|**Inputs**
+|**Upscaler Inputs**
 |DLSS, FSR2
 
-|**Settings**
-a| Set `Dxgi=false` under `[Spoofing]` (_already applied in 0.9 builds_)
+|**FG Sources**
+|OptiFG
 
-|**FG-Settings**
-a|
-* OptiFG (Upscaler) -> XeFG/FSR-FG
-** *XeFG* requires setting `OverrideVsync=true` in *OptiScaler.ini* (and *Vsync Off* under V-Sync Settings in Opti Overlay if you want to go over your monitor's Vsync FPS cap)
+|**Settings**
+|-
 
 |**Known Issues**
 a|
 * Disable *Motion Blur* to fix ghosting around Isaac’s head.  
-* Game likes to force a *Vsync-like frame cap in Borderless* - disable it by ticking *Vsync OFF* in V-Sync Settings in Opti Overlay
-* *Game suffers from wrong Mipmap LOD Bias when using upscalers, textures are blurry* 
-** Use the MipMap Bias override with the `Calculate Mipmap Bias` option in Opti overlay, along with `MB Fixed Override` (might also require `MB Override All Textures` if not applying properly), **either change the preset back and forth or restart the game after Save INI to properly apply**  -  https://github.com/user-attachments/assets/45a3d63c-45f7-49e9-9654-45a5321db4ee[example for Quality preset]  
+* Game forces a *Vsync-like frame cap* in Borderless mode. Disable it by ticking `Vsync OFF` under the `V-Sync Settings` section in the OptiScaler overlay (fps will go over the monitor's refresh rate).
+* Game suffers from *wrong mipmap LOD bias* when using upscalers, causing *blurry textures*.
+** Use the `Calculate Mipmap Bias` option under the `Mipmap Bias` section in the OptiScaler overlay, along with `MB Fixed Override` and `MB Override All Textures`, either change the preset back and forth or restart the game after clicking `Save INI` to properly apply. It should look like this https://github.com/user-attachments/assets/45a3d63c-45f7-49e9-9654-45a5321db4ee[screenshot] (mipmap bias numbers may differ).
 
 |**Notes**
 a|
-* AL2 (probably XeLL too) can be used with *Fakenvapi* and *Reflex Force Enabled* option
+* Force enable Reflex in the https://github.com/optiscaler/fakenvapi[fakenvapi] section of the OptiScaler overlay to convert it to Anti-Lag 2/XeLL.
 
 
 |**Reported By**
-|BayuPratama, TheRazerMD
+|Bayu, TheRazerMD
 |=== 
