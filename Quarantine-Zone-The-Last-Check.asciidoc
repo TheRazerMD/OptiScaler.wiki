@@ -1,6 +1,6 @@
 [cols="1,1"]
 |===
-|**Version**
+|**Last Tested Version**
 |0.9-pre9
 
 |**Filename**
@@ -12,26 +12,25 @@
 |**GPU**
 |Arc A750, RX 6700 XT, RTX 4070S
 
-|**Inputs**
-| *Upscaler*: DLSS, FSR3.1, XeSS +
-*FG*: OptiFG, DLSSG via Streamline (check notes)
-|**Settings**
-|`FsrNonLinearColorSpace=true`
+|**Upscaler Inputs**
+|DLSS, FSR3.1, XeSS
 
-|**FG-Settings**
-|`HUDFix=true`, `HUDFixImmediate=true`
+|**FG Sources**
+|DLSSG via Streamline (check notes), OptiFG
+
+|**Settings**
+|*FSR4*: `FsrNonLinearColorSpace=true` (required to fix sky effects like raining) +
+
+*OptiFG*: `HUDFix=true`, `HUDFixImmediate=true` (FSR FG output only)
 
 |**Known Issues**
 a|
-* *Non-linear Color Space* is required to fix sky effects like raining when using FSR4.
-* HUDFix doesn't work with *XeFG output*.
-* Intel cards need `Dxgi=false` and `StreamlineSpoofing=false` to avoid *crashing*.
+* Intel cards need to set `Dxgi=false` and `StreamlineSpoofing=false` in `OptiScaler.ini` to not *crash*.
 
 |**Notes**
 a|
-* Enable *HUDFix* and *Immediate Capture* with OptiFG to prevent HUD interpolation.
-* To enable *DLSSG input*, create an `Engine.ini` file at `%LOCALAPPDATA%\QZSim\Saved\Config\Windows` & paste the following into it:
-```
+* To enable *DLSS-FG inputs*, create an `Engine.ini` file at `%LOCALAPPDATA%\QZSim\Saved\Config\Windows` & paste the following into it:
+```ini
 [SystemSettings]
 r.Streamline.DilateMotionVectors=0
 r.Streamline.DLSSG.Enable=1
@@ -40,8 +39,8 @@ r.NGX.DLSS.DilateMotionVectors=0
 ```
 
 ---
-* To use *native XeFG*, paste the following into your `Engine.ini`:
-```
+* To use *native XeFG*, create an `Engine.ini` file at `%LOCALAPPDATA%\QZSim\Saved\Config\Windows` & paste the following into it:
+```ini
 [SystemSettings]
 r.XeSS.Enabled=1
 r.XeFG.Enabled=1
