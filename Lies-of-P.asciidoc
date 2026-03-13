@@ -1,37 +1,37 @@
 [cols="1,1"]
 |===
-|**Version**
+|**Last Tested Version**
 |0.9-pre9
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|Win 11 24H2
+|W11 24H2
 
 |**GPU**
-|RX 6950XT, 9070XT
+|RX 6950 XT, RX 9070 XT
 
-|**Inputs**
-|DLSS, FSR 3.1 _(previously FSR2)_
+|**Upscaler Inputs**
+|DLSS, FSR3.1 (previously FSR2; read notes)
+
+|**FG Sources**
+|FSR 3.1 FG
 
 |**Settings**
-|- 
-
-|**FG-Settings**
-a|
-* FSR3.1-FG -> FSR-FG/XeFG
+|`Dxgi=false`
 
 |**Known Issues**
-a|
-* -
+|-
 
 |**Notes**
 a|
-* Game version 1.8.0.0 and newer: updated to FSR 3.1, and FFX inputs work fine.
-** Updates older than 1.8.0.0: FSR2 inputs work, but require using `Fsr2Pattern=true` in `OptiScaler.ini`.
-* Spoofing to NVIDIA incurs a performance penalty, better use `Dxgi=false` and stick to FSR inputs.
-** For DLSS inputs without the performance penalty, try https://github.com/optiscaler/OptiPatcher[OptiPatcher].
+* Game version <1.8.0.0 requires setting `Fsr2Pattern=true` in `OptiScaler.ini` for FSR2 inputs.
+* Spoofing incurs a performance penalty, avoid it by:
+** Setting `Dxgi=false` in `OptiScaler.ini` and using FSR inputs.
++
+or
+** Using https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS inputs without spoofing.
 
 |**Reported By**
 |TheRazerMD, san9
