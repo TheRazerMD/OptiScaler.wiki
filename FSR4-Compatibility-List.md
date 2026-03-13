@@ -128,13 +128,13 @@
 > **Working** :muscle: – **555**  
 > **Not working** :skull: – **4**  
 > 
-> _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
+> _**ATM the only FSR4 games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
 > _Last updated – 12 March 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
-| GAME NAME           | ✔️/❌ | ✅/⛔ | DLSS/FSR2/XeSS | Notes go here                | [#](url) |
+| GAME NAME           | ✔️/❌ | ✅/⛔ | DLSS/FSR3.1/XeSS | Notes go here                | [#](url) |
 -->
 
 | Game | Win | Linux | Inputs | Notes   | Images | 
