@@ -1,36 +1,35 @@
 [cols="1,1"]
 |===
-|**Version**
+|**Last Tested Version**
 |0.9-pre9
 
 |**Filename**
-|`winmm.dll`
+|`dxgi.dll`, `winmm.dll`
 
 |**OS**
-|Win 11 24H2
+|W11 24H2
 
 |**GPU**
-|9070XT
+|RX 9070 XT
 
-|**Inputs**
+|**Upscaler Inputs**
 |DLSS
+
+|**FG Sources**
+|OptiFG
 
 |**Settings**
 |-
 
-|**FG-Settings**
-|-
-
 |**Known Issues**
 a|
-* **Game detects unsupported software and shuts down!**
-** Unsigned Opti builds may get detected
-** FSR4 INT8 dll will probably get detected and won't work as it's unsigned
+* Game detects unsupported software and *shuts down*.
+** Use signed OptiScaler builds such as 0.9-pre8 and higher or 0.7.8.
+** FSR4 INT8 will probably get detected and won't work as it's unsigned.
 
 |**Notes**
 a|
-* **Signed Opti builds** seem to work fine as `winmm.dll`
-** if `dxgi.dll` doesn’t work, then try `winmm.dll`
+* if `dxgi.dll` doesn’t work, then try `winmm.dll`.
 
 |**Reported By**
 |TheRazerMD
