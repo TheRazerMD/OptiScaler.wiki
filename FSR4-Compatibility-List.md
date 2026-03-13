@@ -125,12 +125,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **555**  
+> **Working** :muscle: – **556**  
 > **Not working** :skull: – **4**  
 > 
 > _**ATM the only FSR4 games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 12 March 2026_
+> _Last updated – 14 March 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -554,7 +554,8 @@ TEMPLATE FOR NEW ENTRIES
 | SlavicPunk: Oldtimer | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/8539759e-311e-41bb-9c90-52b271f52718)|
 | Slender: The Arrival | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/1a7c8195-bb1d-427c-85b8-57967ba441c8)|
 | Smalland: Survive the Wilds | ✔️ |   | DLSS, FSR2 |  |  [1](https://github.com/user-attachments/assets/989f529f-0bdb-4506-89dd-3e411135dfac) |  
-| Someday You’ll Return: Director’s Cut | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/4f4308fa-abfd-44ab-9172-4d861c85528b) |
+| Smalland: Survive the Wilds | ✔️ |   | DLSS, FSR2 |  |  [1](https://github.com/user-attachments/assets/989f529f-0bdb-4506-89dd-3e411135dfac) |  
+| Solasta II | ✔️ | | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/2aab34dc-08c8-4390-bd78-eda45f65b750) |
 | Sons of the Forest |  ✔️  | ✅ | DLSS, FSR3 | **Dx11 game**, use FSR3.X/4 w/Dx12. Might have issues when opening/ closing inventory. RDNA3 with FSR4 working. | [1](https://github.com/user-attachments/assets/a8d1d8b2-f811-4f2d-acdf-d78430eab535) <br>🐧[1](https://github.com/user-attachments/assets/2d85a3db-3c6d-43b9-aeed-963c07d89528) [2](https://github.com/user-attachments/assets/47f8e4e2-4e3f-4413-9750-2c35af81b540) |
 | Sora No Kiseki the 1st | ✔️ |   | FSR2 | [**Needs this build of OptiScaler from Discord**](https://discord.com/channels/995299945492008990/1005863090044284938/1459549966883098768) and `UseFsr2Dx11Inputs=true`. Resolution scale below 100% required for FSR2 to be hooked. |  [1](https://github.com/user-attachments/assets/4c306264-e8e4-47e3-a117-fd583e363e98) |  
 | Soulmask | ✔️  |  | DLSS  | Use [Fakenvapi](Fakenvapi), need to enable DLSS from `GameUserSettings.ini` in `%LocalAppData%\WS\Saved\Config\WindowsNoEditor` | [1](https://github.com/user-attachments/assets/f0315d9f-c21f-4780-b5de-ac68612ab854) |
