@@ -10,13 +10,13 @@
 |W11 24H2
 
 |**GPU**
-|RX 6950 XT
+|RX 9070 XT, RTX 3070
 
 |**Upscaler Inputs**
 |DLSS (Nvidia only), FSR3.1, XeSS
 
 |**FG Sources**
-|Nukem's DLSSG (Nvidia only; use native FSR FG for AMD/Intel)
+|-
 
 |**Settings**
 |-
@@ -24,6 +24,7 @@
 |**Known Issues**
 a|
 * DLSS/DLSS-FG inputs are not unlockable on AMD/Intel, *spoofing doesn't work* due to extra checks.
+* Nukems doesn't seem to work on either Nvidia or AMD/Intel, use *native FSR FG* with *Reflex turned off*.
 * RTSS overlay *conflicts with OptiScaler's*. Only one of their overlays is visible when the other is hidden.
 * While native FSR FG is active, overlays *cause crashes*:
 ** For RTSS, use this https://forums.guru3d.com/threads/doom-the-dark-ages-and-overlay-compatibility.456384/[workaround].
@@ -35,5 +36,5 @@ a|
 * To update the FSR DLLs, replace them in the `amd-ffx` folder.
 
 |**Reported By**
-|TheRazerMD
+|TheRazerMD, mikhail24073267
 |=== 
