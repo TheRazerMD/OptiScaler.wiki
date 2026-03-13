@@ -16,7 +16,7 @@
 |DLSS (Nvidia only), FSR3.1, XeSS
 
 |**FG Sources**
-|-
+|FSR 3.1 FG in game, no FG in OptiScaler
 
 |**Settings**
 |-
