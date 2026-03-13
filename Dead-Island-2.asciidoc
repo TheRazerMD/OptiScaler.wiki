@@ -1,37 +1,33 @@
 [cols="1,1"]
 |===
-|**Version**
+|**Last Tested Version**
 |0.9-pre8
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|Windows 11 24H2, Windows 10 22H2
+|W11 24H2, W10 22H2
 
 |**GPU**
-|AMD Radeon 9070XT
+|RX 9070 XT
 
-|**Inputs**
+|**Upscaler Inputs**
 |FSR2
 
-|**Settings**
-|`Dxgi=false` for AMD/Intel _(Opti already autoapplies in 0.9 builds)_
+|**FG Sources**
+|OptiFG
 
-|**FG-Settings**
-a|
-* OptiFG (Upscaler) -> FSR-FG/XeFG + HUDfix limit 1
+|**Settings**
+|`HUDFix=true` (OptiFG)
 
 |**Known Issues**
 a|
-* **Nvidia users need to add DLSS dll** since no nvngx_dlss.dll in the game -> simply download the file ( for example with DLSS Swapper / or copy it from the folder of any game that has DLSS ) and paste it next to Optiscaler
-** Autoswitching to DLSS on Nvidia causes a crash since no DLSS dll
-* *Forcing 1.0 ratio for DLAA/Native AA disables the upscaler*
-** Use ratio `1.01` atleast, but since the game accepts ratio overrides realtime, try 1.1 first then add the 0 for 1.01
+* Nvidia users need to paste `nvngx_dlss.dll` (DLSS DLL) in the game folder; otherwise, game **will crash** when auto-switching to DLSS.
+* Requires a minimum of *1.01 upscale ratio*, DLAA/Native AA 1.0 scaling disables upscaling. Try 1.1 first, then add the 0 for 1.01.
 
 |**Notes**
-a|
-* AMD/Intel users, select **No** when asked about DLSS inputs
+|-
 
 
 |**Reported By**
