@@ -11,7 +11,8 @@
 
 With the release of OptiScaler 0.9, the FG section has received a major rewrite/revamp in order to expand support for different tech. This section will try explaining each setting and recommended use cases.  
 
-**_Both FG Source and FG Output now must be selected in order for FG to work!_**
+**_Both FG Source and FG Output now must be selected in order for FG to work!_**  
+**_It's required to Save INI and restart the game as FG options don't apply realtime!_**
 
 > [!NOTE]
 > * Added enable/disable **FG shortcut key** - default is **`End`** _(customisable, Keybinds in Overlay, `FGShortcutKey` in INI)_
@@ -30,7 +31,7 @@ With the release of OptiScaler 0.9, the FG section has received a major rewrite/
 > * **DLSSG via SL** FG Source is _**recommended**_, then **FSR-FG/Nukems** and ultimately **OptiFG/Upscaler** as a final resort
 > * _Always best to use native FG inputs if the game already supports FG!_
 > * _OptiFG/Upscaler should only be used for games without any FG support_
-> * _**DLSS-FG will be greyed out in game options unless you select DLSSG via SL or Nukems!**_
+> * _**DLSS-FG will be greyed out in game options unless you select DLSSG via SL or Nukems! Shows on next boot after saving the INI!**_
 
 ### DLSSG via Streamline inputs 
 * Only supports **DX12** and **Streamline 2+ games**, _otherwise tooltip warns about unsupported version_
