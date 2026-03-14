@@ -25,7 +25,8 @@ a|
 *OptiFG*: `HUDFix=true`, `HUDFixExtended=true` (ignore for HDR)
 
 |**Known Issues**
-|-
+a|
+* DLSS inputs cause *noticeable shimmer*. Use XeSS inputs instead
 
 |**Notes**
 |-
