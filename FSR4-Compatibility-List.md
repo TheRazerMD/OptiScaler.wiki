@@ -1,18 +1,18 @@
 > [!IMPORTANT]
 > FSR4 officially supported on **RDNA4 GPUs only** (9060, 9060 XT, 9070 GRE, 9070 and 9070 XT)
->
-> * FSR4 **doesn’t _officially_ support Vulkan** yet!
-> * Since driver **25.9.1** added the **Global FSR4 Override** toggle and got rid of the whitelist, _**technically every FSR 3.1 DX12 game (with a signed DLL) should be supported**_
+> 
+> * For everyone else (RDNA3 etc), there's **FSR4 INT8** built from leaked code
+> * FSR4 **doesn’t _officially_ support Vulkan** yet! 
+>   * _but latest Opti 0.9 test builds support it through the **DX12 interop** **(FSR3.X/4 w/Dx12)**_
+> * Since driver **25.9.1** added the **Global FSR4 Override** toggle (no more whitelist), _**technically every FSR 3.1 DX12 game (with a signed DLL) should be supported**_
 > * FSR4 should work on **DX11** and **Vulkan** when using **FSR3.X/4 w/Dx12** - [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11)
-> * FSR4 doesn't seem to like DLSS/XeSS **Ultra Quality** preset in general, best to avoid it if flickering/artifacting
-> * **Windows 10** might need Agility SDK, check [here](#directx-12-agility-sdk-for-windows-10) 
+> * FSR4 may have issues with DLSS/XeSS **Ultra Quality** preset in general, best to avoid it if flickering/artifacting
+> * **Windows 10** might need Agility SDK Update enabled, check [here](#directx-12-agility-sdk-for-windows-10) 
 > ---
 > * Please check the [general compatibility list](Compatibility-List) first for already documented fixes and workarounds (game titles are hyperlinked if existing)  
 > * For **Luma Unreal Engine**, check [Luma UE](#luma-unreal-engine)  
-> * If the game doesn’t expose DLSS inputs, most likely it requires [Fakenvapi](Fakenvapi)  
-> * **Linux** devs managed to get FSR4 FP8 working on RDNA3 – performance overhead explains why no official support (yet?) 
-> * **Linux** devs managed to get FSR ML FG (Redstone) working on RDNA 4 and RDNA3 (slight performance overhead compared to FSR 3.1 FG for RDNA3)
-> * **Linux**: FSR ML FG needs per game WineCFG change for Windows compatibility flag changed from Windows 10 to Windows 11
+> * ~~If the game doesn’t expose DLSS inputs, most likely it requires [Fakenvapi](Fakenvapi)~~  
+> * For **Linux specific** information - please check [FSR4 Linux Setup](#fsr4-linux-setup)
 
 ### TEST EXPERIMENTAL BUILDS
 > [!TIP]
@@ -38,7 +38,7 @@
 > <details>
 >  <summary><b>Click here for more info</b></summary>
 >  
-> * _**FSR 4.0.3 requires [Proton GE 10-27](https://github.com/GloriousEggroll/proton-ge-custom/releases) or any other newer which contains latest VKD3D which added FSR 4.0.3/FFX SDK 2.1 support in order to work**_  
+> * _**FSR 4.0.3 requires [Proton GE 10-27](https://github.com/GloriousEggroll/proton-ge-custom/releases) or any other up-to-date Proton which contains latest VKD3D which added FSR 4.0.3/FFX SDK 2.1 support in order to work**_  
 > * _Also requires `Mesa 25.2+` for FSR4-FG to work and setting `Proton prefix` to **Windows 11** with Winecfg (might require per-game)_
 > * FFX 2.0 SDK (which Opti 0.7.9+ uses) now comes with the `Upscaler dll` which also contains built-in FSR 4.0.2. To downgrade back to FSR 4.0.0, you'll also have to replace the AMD files with the old ones from FFX SDK 1.1.4/Opti 0.7.8, along with providing the `amdxcffx64.dll`. 
 >  
@@ -58,7 +58,7 @@
 
 ### DirectX 12 Agility SDK for Windows 10
 > [!NOTE]  
-> [**PotatoOfDoom**](https://github.com/PotatoOfDoom) added experimental support for updating the DirectX 12 Agility SDK which should help games crashing on Windows 10.  
+> [**PotatoOfDoom**](https://github.com/PotatoOfDoom) added experimental support for updating the DirectX 12 Agility SDK which should **help games crashing on Windows 10 with FSR4**.  
 > To make it work, copy `D3D12_Optiscaler` folder from OptiScaler archive to games exe folder and set `FsrAgilitySDKUpgrade=true` in **OptiScaler.ini**
 
 ### RDNA4 Detection
@@ -106,7 +106,7 @@
 > r.NGX.DLSS.DilateMotionVectors=0  
 > ```
 > * Check PCGamingWiki for config file location
-> * If the **Engine.ini doesn't exist**, you'll have to create it and possibly make it Read-Only if the game deletes it on boot
+> * If the **Engine.ini doesn't exist**, you'll have to **create it** and possibly make it **Read-Only** if the game deletes it on boot
 > ---
 > * **If you're using/forcing Native AA** (1.0 scaling), you can just **disable Dilated MV** under `Advanced Init Flags` in OptiScaler overlay without editing the Engine.ini
 >   * This **_won't work for upscaling presets_** (e.g. Quality), as motion vectors will be broken due to mismatched resolution
@@ -122,7 +122,7 @@
 > ${{\color{orangered}\{\textsf{Before saving the page, please add a message for the changelog at the bottom if adding a new game or screenshot. \}}}}\$
 
 >
->  ### This is `not` a complete list of games supported by OptiScaler.
+>  ### This is `NOT` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
 > **Working** :muscle: – **556**  
@@ -555,7 +555,7 @@ TEMPLATE FOR NEW ENTRIES
 | Slender: The Arrival | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/1a7c8195-bb1d-427c-85b8-57967ba441c8)|
 | Smalland: Survive the Wilds | ✔️ |   | DLSS, FSR2 |  |  [1](https://github.com/user-attachments/assets/989f529f-0bdb-4506-89dd-3e411135dfac) |  
 | Smalland: Survive the Wilds | ✔️ |   | DLSS, FSR2 |  |  [1](https://github.com/user-attachments/assets/989f529f-0bdb-4506-89dd-3e411135dfac) |  
-| Solasta II | ✔️ | | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/2aab34dc-08c8-4390-bd78-eda45f65b750) |
+| Solasta II | ✔️ | | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/2aab34dc-08c8-4390-bd78-eda45f65b750) [2](https://github.com/user-attachments/assets/8693d386-2887-44c9-9ddf-b340c520edb6) [3](https://github.com/user-attachments/assets/2f2ffe20-58cb-4bbd-80ae-aca6f1636d11) [4](https://github.com/user-attachments/assets/ff8bde7e-db72-4bd0-bb16-86abfd596741) |
 | Sons of the Forest |  ✔️  | ✅ | DLSS, FSR3 | **Dx11 game**, use FSR3.X/4 w/Dx12. Might have issues when opening/ closing inventory. RDNA3 with FSR4 working. | [1](https://github.com/user-attachments/assets/a8d1d8b2-f811-4f2d-acdf-d78430eab535) <br>🐧[1](https://github.com/user-attachments/assets/2d85a3db-3c6d-43b9-aeed-963c07d89528) [2](https://github.com/user-attachments/assets/47f8e4e2-4e3f-4413-9750-2c35af81b540) |
 | Sora No Kiseki the 1st | ✔️ |   | FSR2 | [**Needs this build of OptiScaler from Discord**](https://discord.com/channels/995299945492008990/1005863090044284938/1459549966883098768) and `UseFsr2Dx11Inputs=true`. Resolution scale below 100% required for FSR2 to be hooked. |  [1](https://github.com/user-attachments/assets/4c306264-e8e4-47e3-a117-fd583e363e98) |  
 | Soulmask | ✔️  |  | DLSS  | Use [Fakenvapi](Fakenvapi), need to enable DLSS from `GameUserSettings.ini` in `%LocalAppData%\WS\Saved\Config\WindowsNoEditor` | [1](https://github.com/user-attachments/assets/f0315d9f-c21f-4780-b5de-ac68612ab854) |
