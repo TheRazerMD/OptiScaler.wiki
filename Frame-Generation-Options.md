@@ -12,7 +12,11 @@
 With the release of OptiScaler 0.9, the FG section has received a major rewrite/revamp in order to expand support for different tech. This section will try explaining each setting and recommended use cases.  
 
 **_Both FG Source and FG Output now must be selected in order for FG to work!_**  
-**_It's required to Save INI and restart the game as FG options don't apply realtime!_**
+  
+_It's required to **Save INI** and **restart the game** as FG options don't apply realtime!_  
+  
+:exclamation::exclamation::exclamation: **Select FG options -> Save INI -> Restart game** :exclamation::exclamation::exclamation:
+  
 
 > [!NOTE]
 > * Added enable/disable **FG shortcut key** - default is **`End`** _(customisable, Keybinds in Overlay, `FGShortcutKey` in INI)_
