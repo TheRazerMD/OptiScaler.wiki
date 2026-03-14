@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|OptiScaler v0.7.7-pre13 (20250731)
+|Optiscaler_0.9.0-pre11 (20260311)_RC4.5
 
 |**Filename**
 |winmm.dll
@@ -10,23 +10,23 @@
 |Windows 11 24H2
 
 |**GPU**
-|Radeon RX 6600
+|Radeon RX 9070 XT
 
 |**Inputs**
-|DLSS
+|DLSS, XeSS (Update RTX Remix)
 
 |**Settings**
-|VulkanExtensionSpoofing=true
+|
 
 |**FG-Settings**
-|No FG, option is blanked.
+|Crashes when attempting to Enable.
 
 |**Known Issues**
 |Menu overlay doesn’t show.
 
 |**Notes**
-|Updating RTX Remix improves performance a little, doesn't affect Optiscaler.
-Don't use FakeNVapi, causes the game to crash.
+|Updating RTX Remix improves performance, doesn't affect Optiscaler.
+FSR 4 VK w/DX12 seems to run fine with little overhead.
 
 |**Reported By**
 |Mine18
