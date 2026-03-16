@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|v0.7.7-pre13_20250731
+|0.9-pre11
 
 |**Filename**
 |`dxgi.dll`
@@ -10,7 +10,7 @@
 |Windows 11 24H2
 
 |**GPU**
-|Radeon RX 7900 XTX
+|Radeon RX 7900 XTX, 9070XT
 
 |**Inputs**
 |DLSS, FSR3.1, XeSS
@@ -19,14 +19,17 @@
 |-
 
 |**FG-Settings**
-|Nukem's DLSSG
+a|
+* DLSSG via SL -> FSR-FG/XeFG
+* Nukem's DLSSG
 
 |**Known Issues**
 |OptiFG HUDFix incompatible
 
 |**Notes**
-|-
+a|
+* FG options are coupled to their upscalers
 
 |**Reported By**
-|btanis20
+|btanis20, TheRazerMD
 |=== 
