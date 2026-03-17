@@ -16,14 +16,20 @@
 |DLSS, FSR3.1 (AMD only), XeSS (Intel only)
 
 |**FG Sources**
-|DLSSG via Streamline
+a|
+* Nukems
+* DLSSG via Streamline -> XeFG
 
 |**Settings**
 |-
 
 |**Known Issues**
 a|
+* *DLSSG via SL -> FSR-FG* seems to crash - no fix yet
+
 * To unlock DLSS and DLSS-FG inputs (locked by the game to specific cards), paste this at `Wuthering Waves\Wuthering Waves Game\Client\Content\Config\Windows\DeviceProfiles.ini`:
+** _This wasn't required for 9070XT when testing the Steam version_
+
 ```ini
 [Windows_RTX_30XX_Laptop DeviceProfile]
 CVars=r.Streamline.InitializePlugin=1
