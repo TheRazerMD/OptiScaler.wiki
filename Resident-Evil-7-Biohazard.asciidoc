@@ -28,7 +28,7 @@ a|
 |**Notes**
 a|
 * *HOW TO GET OPTISCALER WORKING WITH REF*  
-* Download https://github.com/praydog/REFramework/releases/tag/v1.5.8[REFramework] **1.5.8**
+* Download **REFramework** https://github.com/praydog/REFramework/actions?query=branch%3Apd-upscaler++[pd-upscaler branch] (find the appropriate game file under Artifacts, _requires being *logged in on Github* to see artifacts_)
 * Download https://www.nexusmods.com/site/mods/502?tab=files&file_id=2293[PDUpscaler] **1.1.2** plugin (_as version 1.2.0 doesn't load backend properly_)
 * Extract *REFramework*, *UpscalerBasePlugin* and *OptiScaler files* to the game folder
 
