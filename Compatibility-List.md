@@ -117,7 +117,6 @@
 
 ## L
 [Lies of P](Lies-of-P)  
-[Lords of the Fallen](Lords-of-the-Fallen)  
 [Luma Unreal Engine - Luma UE](Luma-Unreal-Engine-Luma-UE)  
 
 ## M
