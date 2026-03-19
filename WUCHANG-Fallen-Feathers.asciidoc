@@ -1,36 +1,40 @@
 [cols="1,1"]
 |===
-|**Version**
-|0.9.0-pre8
+|**Last Tested Version**
+|0.9-pre11
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|Win 11 24H2/25H2
+|W11 25H2
 
 |**GPU**
 |RX 9070 XT, RTX 5060 Ti
 
-|**Inputs**
-|FSR3.1, DLSS
+|**Upscaler Inputs**
+|DLSS, FSR3.1
+
+|**FG Sources**
+|DLSSG via Streamline
 
 |**Settings**
-| 
-
-|**FG-Settings**
-| FSR 3.1 FG / DLSSG via Streamline -> XeFG
+|-
 
 |**Known Issues**
-a|* Using FSR4 at a 77%-99% resolution scale, force "Model 1" to avoid *foliage flickering*.
+a|
 * The resolution slider breaks FSR4's model selection. Be sure to 'reset' the model by selecting a random one and then reverting to default again to prevent *flickering*.
-* When using **DLSS inputs**, native AA isn't possible unless you use the UE4SS console to set `r.ScreenPercentage 100`.
+** At 77%-99% resolution scale, force "Model 1".
+* With **DLSS inputs**, the game cannot go above the quality preset, regardless of the resolution slider, which cannot be overriden by OptiScaler. To bypass this, paste these lines in `%LOCALAPPDATA%\Project_Plague\Saved\Config\Windows\Engine.ini`, replace `1080.0` with your desired resolution:
+```ini
+[/Script/Engine.RendererOverrideSettings]
+r.ScreenPercentage.MinResolution=1080.0
+```
 ** The resolution slider also uses the nearest preset to your selected resolution scale.
-* Use https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS inputs without the *~9% performance penalty* that comes from spoofing.
-** You can also *disable spoofing* altogether by setting `dxgi=false` in `OptiScaler.ini` and using *FSR3.1* and *FSR 3.1 FG inputs*.
 
 |**Notes**
 a|
+* Use https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS and DLSS-FG inputs without the performance penalty of spoofing.
 
 |**Reported By**
 |san9, Keu
