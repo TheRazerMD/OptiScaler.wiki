@@ -29,6 +29,7 @@ a|
 
 * To unlock DLSS and DLSS-FG inputs (locked by the game to specific cards), paste this at `Wuthering Waves\Wuthering Waves Game\Client\Content\Config\Windows\DeviceProfiles.ini`:
 ** _This wasn't required for 9070XT when testing the Steam version_
+** *Older Nvidia* cards also might require setting `Dxgi=true` in *OptiScaler.ini*
 
 ```ini
 [Windows_RTX_30XX_Laptop DeviceProfile]
