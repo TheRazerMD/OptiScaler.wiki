@@ -54,7 +54,7 @@ a|
 . Create a `reframework` folder, then a `plugins` folder inside that folder.
 . Move **PDPerfPlugin.dll** and the **OptiScaler** files to the `reframework/plugins` folder (running the OptiScaler setup is unnecessary with this method).
 ** Folder structure example: https://github.com/user-attachments/assets/00ed669c-39c7-4049-b508-fdf128a22d5d[1].
-** In-game screenshots: https://github.com/user-attachments/assets/4a46e3d4-b37c-4360-8aca-2130fc061588[1], https://github.com/user-attachments/assets/7f9439d2-347c-4bd5-9d37-d1f12341f281[2].
+** In-game screenshots: https://github.com/user-attachments/assets/4dcdb34e-d85d-4eed-90c1-434a4e4a06e1[1], https://github.com/user-attachments/assets/bc2f0109-7f5a-4b0e-8a15-7845c3ace7d5[2].
 
 |**Reported By**
 |TheRazerMD, Keu
