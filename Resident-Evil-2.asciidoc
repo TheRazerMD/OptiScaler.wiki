@@ -23,7 +23,7 @@
 
 |**Known Issues**
 a|
-* UpscalerBasePlugin cannot isolate the HUD, so it also gets upscaled.
+* UpscalerBasePlugin cannot isolate the HUD, so *it also gets upscaled*.
 
 |**Notes**
 a|
@@ -42,18 +42,19 @@ a|
 ---
 
 * *Alternate Method 1 — using Ultimate ASI Loader*:
-** Rename REFramework's `dinput8.dll` to `*REF.asi*`.
-** Install OptiScaler as `*OptiScaler.asi*`.
-** Download and extract https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases/latest/download/Ultimate-ASI-Loader_x64.zip[Ultimate ASI Loader] to game folder.
-** `PDPerfPlugin.dll` should either be in the game folder or in `reframework\plugins`.
-** _https://github.com/user-attachments/assets/cec7da35-62f0-49e3-90bd-06e7b247945b[Folder structure] example_
+. Rename REFramework's `dinput8.dll` to `*REF.asi*`.
+. Install OptiScaler as `*OptiScaler.asi*`.
+. Download and extract https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases/latest/download/Ultimate-ASI-Loader_x64.zip[Ultimate ASI Loader] to game folder.
+. `PDPerfPlugin.dll` should either be in the game folder or in `reframework\plugins`.
+** Folder structure example: https://github.com/user-attachments/assets/cec7da35-62f0-49e3-90bd-06e7b247945b[1].
 
 ---
 
 * *Alternate Method 2 — using REFramework to load OptiScaler*:
-** Create a `reframework` folder then a `plugins` folder inside it
-** Move **PDPerfPlugin.dll** and the **OptiScaler** files to the `reframework/plugins` folder (running the OptiScaler setup is unnecessary with this method)
-** Folder structure example: https://github.com/user-attachments/assets/00ed669c-39c7-4049-b508-fdf128a22d5d[1]. In-game screenshots: https://github.com/user-attachments/assets/4a46e3d4-b37c-4360-8aca-2130fc061588[1], https://github.com/user-attachments/assets/7f9439d2-347c-4bd5-9d37-d1f12341f281[2].
+. Create a `reframework` folder, then a `plugins` folder inside that folder.
+. Move **PDPerfPlugin.dll** and the **OptiScaler** files to the `reframework/plugins` folder (running the OptiScaler setup is unnecessary with this method).
+** Folder structure example: https://github.com/user-attachments/assets/00ed669c-39c7-4049-b508-fdf128a22d5d[1].
+** In-game screenshots: https://github.com/user-attachments/assets/4a46e3d4-b37c-4360-8aca-2130fc061588[1], https://github.com/user-attachments/assets/7f9439d2-347c-4bd5-9d37-d1f12341f281[2].
 
 |**Reported By**
 |Amu, TheRazerMD, Keu
