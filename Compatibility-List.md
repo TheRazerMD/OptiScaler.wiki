@@ -44,7 +44,7 @@
 [Caravan Sandwitch](Caravan-Sandwitch)  
 [Clair Obscur Expedition 33](Clair-Obscur-Expedition-33)  
 [Control Ultimate Edition](Control-Ultimate-Edition)  
-[Crimson Desert](Crimson-Desert)
+[Crimson Desert](Crimson-Desert)  
 [Cronos: The New Dawn](Cronos-The-New-Dawn)  
 [Crysis 3 Remastered](Crysis-3-Remastered)  
 [Cyberpunk 2077](Cyberpunk-2077)  
