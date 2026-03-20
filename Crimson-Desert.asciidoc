@@ -1,0 +1,34 @@
+[cols="1,1"]
+|===
+|**Last Tested Version**
+|0.9-pre11
+
+|**Filename**
+|`dxgi.dll`
+
+|**OS**
+|W11 24H2
+
+|**GPU**
+|RX 9070 XT
+
+|**Upscaler Inputs**
+|DLSS (Nvidia only), FSR3.1/4
+
+|**FG Sources**
+|DLSSG via Streamline (Nvidia only), FSR 3.1 FG
+
+|**Settings**
+|`Dxgi=false`
+
+|**Known Issues**
+a|
+* AMD cards require setting `Dxgi=false` in `OptiScaler.ini` as spoofing *causes crashes*.
+* The game doesn't officially support Intel cards, causing *crashes on launch*.
+
+|**Notes**
+|-
+
+|**Reported By**
+|-
+|=== 
