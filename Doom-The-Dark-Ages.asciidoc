@@ -25,8 +25,7 @@
 a|
 * DLSS/DLSS-FG inputs are not unlockable on AMD/Intel, *spoofing doesn't work* due to extra checks.
 * Nukems doesn't seem to work for all vendors, use *native FSR FG* with *Reflex turned off*.
-** *HDR must be enabled*; otherwise, Native FSR FG will double the FPS value *without generating any frames*.
-** The game's native FSR FG implementation is broken, and for some people, no actual frame generation occurs despite the FPS value doubling.
+** Game's FSR FG implementation *is broken*, and it *may require HDR being enabled*; otherwise, native FSR FG will double the FPS value *without generating any frames*.
 * RTSS overlay *conflicts with OptiScaler's*. Only one of their overlays is visible when the other is hidden.
 * While native FSR FG is active, overlays *cause crashes*:
 ** For RTSS, use this https://forums.guru3d.com/threads/doom-the-dark-ages-and-overlay-compatibility.456384/[workaround].
