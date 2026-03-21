@@ -25,14 +25,19 @@ a|
 |**Known Issues**
 a|
 * *AMD/Intel* requires spoofing for DLSS option to show up (*Yes* to DLSS inputs)
-** _Using Opti as `dxgi.dll` loads fine, but *spoofing is blocked* - *avoid* dxgi.dll_
+** *Optimal filename* -> Opti as `*d3d12.dll*` 
+*** _avoid dxgi.dll as it blocks spoofing in spite of loading_
+
+---
 
 * *Tested working combinations*
 ** Only OptiScaler - `d3d12.dll`, `winmm.dll`, `Optiscaler.asi` (with https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases[**UASI loader x64**])
 ** OptiScaler + REF - *Opti* as `d3d12.dll`, *REF* as `dinput8.dll`
 ** OptiScaler + REF + UASI Loader - *Opti* as `OptiScaler.asi`, *REF* as `dinput8.dll`, *UASI Loader* as `winmm.dll`
 
-* Using Opti as `dbghelp.dll/winmm.dll` causes a crash when using **REFramework**
+---
+
+* _Using Opti as `dbghelp.dll/winmm.dll` causes a crash when using **REFramework**_
 
 |**Notes**
 a|
