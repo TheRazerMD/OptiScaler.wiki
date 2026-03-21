@@ -151,8 +151,8 @@ _It's required to **Save INI** and **restart the game** as FG options don't appl
 
 * For Unreal Engine games, when trying to use **OptiFG(Upscaler) FG Source with DLSS inputs selected in-game**, please **disable dilated motion vectors**
   * To locate the game's `Engine.ini`, the easiest way is to go to **PCGW** and look at the **`Configuration file(s) location`** section.
-  * **Example** - for Clair Obscur Expedition 33, it's located in `%LOCALAPPDATA%\Sandfall\Saved\Config\Windows`, create if missing
-  * **Example** - for Witchfire, `%LOCALAPPDATA%\Witchfire\Saved\Config\WindowsNoEditor`
+    * **Example** - for Clair Obscur Expedition 33, it's located in `%LOCALAPPDATA%\Sandfall\Saved\Config\Windows`, create if missing
+    * **Example** - for Witchfire, `%LOCALAPPDATA%\Witchfire\Saved\Config\WindowsNoEditor`
   * _**If the `Engine.ini` doesn't exist, you'll have to create it, and possibly make it `Read-Only` if the game deletes it on boot or doesn't work in general.**_
 * Add the command below, _requires a free line space from last entry_
 
