@@ -28,15 +28,15 @@ a|
 
 ---
 * *Known working combinations:*
-** OptiScaler alone: install as `d3d12.dll`/`winmm.dll`.
-** With Ultimate ASI Loader: install as `OptiScaler.asi` and https://github.com/ThirteenAG/Ultimate-ASI-Loader[Ultimate ASI Loader] as `dinput8.dll`
-** With REFramework: install as `d3d12.dll`, *REFramework* as `dinput8.dll`
-** With REFramework + Ultimate ASI Loader: install as `OptiScaler.asi`, *REFramework* as `dinput8.dll`, *Ultimate ASI Loader* as `winmm.dll`
+** *OptiScaler alone*: install as `d3d12.dll`/`winmm.dll`.
+** *With Ultimate ASI Loader*: install as `OptiScaler.asi` and https://github.com/ThirteenAG/Ultimate-ASI-Loader[Ultimate ASI Loader] as `dinput8.dll`.
+** *With REFramework*: install as `d3d12.dll`, *REFramework* as `dinput8.dll`.
+** *With REFramework + Ultimate ASI Loader*: install as `OptiScaler.asi`, *REFramework* as `dinput8.dll`, *Ultimate ASI Loader* as `winmm.dll`.
 
 |**Notes**
 a|
 * Unlike other Capcom games, REFramework *isn't required* to load OptiScaler.
-** Also unlike them, spoofing *is required* to expose *DLSS inputs* on AMD/Intel (set `Dxgi=auto` in `OptiScaler.ini`)
+** Also unlike them, spoofing *is required* to expose *DLSS inputs* on AMD/Intel (set `Dxgi=auto` in `OptiScaler.ini`).
 * **AMD/Intel** cards require https://github.com/optiscaler/fakenvapi[fakenvapi] to use DLSS inputs.
 
 |**Reported By**
