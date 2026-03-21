@@ -28,6 +28,7 @@ a|
 |**Notes**
 a|
 * AMD currently crashes on RT Reflections/PT, which is a known driver issue. Use this https://www.nexusmods.com/cyberpunk2077/mods/25673[mod] to fix it.
+** Fixed as of AMD driver 26.3.1.
 
 |**Reported By**
 |-
