@@ -24,6 +24,7 @@
 |**Known Issues**
 a|
 * DLSS-FG inputs provide bad HUDless (entire screen is sent as HUD). Use FSR 3.1 FG inputs.
+* DLSS inputs cause *noticeable shimmer*. Use XeSS inputs instead.
 
 |**Notes**
 |-
