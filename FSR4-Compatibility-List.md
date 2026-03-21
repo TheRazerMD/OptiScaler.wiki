@@ -1,7 +1,6 @@
 > [!IMPORTANT]
 > FSR4 officially supported on **RDNA4 GPUs only** (9060, 9060 XT, 9070 GRE, 9070 and 9070 XT)
 > 
-> * For everyone else (RDNA3 etc), there's **FSR4 INT8** built from leaked code
 > * FSR4 **doesn’t _officially_ support Vulkan** yet! 
 >   * _but latest Opti 0.9 test builds support it through the **DX12 interop** **(FSR3.X/4 w/Dx12)**_
 > * Since driver **25.9.1** added the **Global FSR4 Override** toggle (no more whitelist), _**technically every FSR 3.1 DX12 game (with a signed DLL) should be supported**_
