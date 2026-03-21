@@ -613,8 +613,8 @@ TEMPLATE FOR NEW ENTRIES
 | The Invincible | ✔️ | ✅ | FSR2, DLSS | For DLSS Inputs please refer to [UE Tweaks](Unreal-Engine-Tweaks) | [1](https://github.com/user-attachments/assets/e3389d1a-6fd2-4e9b-93fd-c20c7a7c3a80) [2](https://github.com/user-attachments/assets/9ca9c9cc-740e-4753-b7ed-0fd03b22d1dc) |
 | The Killing Antidote | ✔️ | | DLSS |  | [1](https://github.com/user-attachments/assets/1b55745b-ad69-43e1-a3f2-85ddd0cffb1c) |
 | The Last Caretaker | ✔️ | | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/45eb18d8-a1fa-4975-b5b7-58ae4833e848) [2](https://github.com/user-attachments/assets/e3c6fd4a-79ef-4a32-b138-5eb053a5f7b8) [3](https://github.com/user-attachments/assets/fd1ca388-634e-46d3-b035-308ae4f48075) |
-| The Last of Us Part I | ✔️ |  | DLSS, FSR3.1 | **Officially supported game**. Use [Fakenvapi](Fakenvapi). | [1](https://github.com/user-attachments/assets/751828bf-fb95-4bdf-b451-bb59d560c1d2) [2](https://github.com/user-attachments/assets/0ad76971-9ece-4f54-878e-b79a5a306c18) |
-| The Last of Us Part II | ✔️ |  | DLSS, FSR3.1 | **Officially supported game**. | |
+| [The Last of Us Part I](The-Last-of-Us-Part-I) | ✔️ |  | DLSS, FSR3.1 | **Officially supported game**. Use [Fakenvapi](Fakenvapi). | [1](https://github.com/user-attachments/assets/751828bf-fb95-4bdf-b451-bb59d560c1d2) [2](https://github.com/user-attachments/assets/0ad76971-9ece-4f54-878e-b79a5a306c18) |
+| [The Last of Us Part II Remastered](The-Last-of-Us-Part-II-Remastered) | ✔️ |  | DLSS, FSR3.1, XeSS | **Officially supported game**. | |
 | The Last Oricru | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/fe94d516-659e-455f-acbf-b91eb8b5c315)|
 | The Legend of Heroes: Trails through Daybreak II | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/0699ca00-d6f9-4ce3-9c5e-ad59900d9d33) |
 | The Lord of the Rings: Gollum | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/170bf3e5-8f14-49c1-bda7-292ba95204d0) |
