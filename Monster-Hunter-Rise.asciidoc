@@ -16,7 +16,8 @@
 |DLSS
 
 |**FG Sources**
-|-
+a|
+* OptiFG -> XeFG/FSR4-FG
 
 |**Settings**
 |-
