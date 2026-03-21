@@ -7,42 +7,37 @@
 |`d3d12.dll`, `winmm.dll`, `OptiScaler.asi`
 
 |**OS**
-|Win 11 24H2
+|W11 24H2
 
 |**GPU**
-|Nvidia, AMD 9070XT
+|RX 9070 XT
 
 |**Upscaler Inputs**
 |DLSS
 
 |**FG Sources**
-a|
-* OptiFG -> XeFG/FSR4-FG
+|OptiFG 
 
 |**Settings**
 |-
 
 |**Known Issues**
 a|
-* *AMD/Intel* requires spoofing for DLSS option to show up (*Yes* to DLSS inputs)
-** *Optimal filename* -> Opti as `*d3d12.dll*` 
-*** _avoid dxgi.dll as it blocks spoofing in spite of loading_
+* Installing OptiScaler as `dxgi.dll` *doesn't expose* DLSS inputs on AMD/Intel.
+** Additionally, `dbghelp.dll`/`winmm.dll` *conflict* with https://github.com/praydog/reframework[REFramework], leaving `d3d12.dll` as the optimal filename.
 
 ---
-
-* *Tested working combinations*
-** Only OptiScaler - `d3d12.dll`, `winmm.dll`, `Optiscaler.asi` (with https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases[**UASI loader x64**])
-** OptiScaler + REF - *Opti* as `d3d12.dll`, *REF* as `dinput8.dll`
-** OptiScaler + REF + UASI Loader - *Opti* as `OptiScaler.asi`, *REF* as `dinput8.dll`, *UASI Loader* as `winmm.dll`
-
----
-
-* _Using Opti as `dbghelp.dll/winmm.dll` causes a crash when using **REFramework**_
+* *Known working combinations:*
+** OptiScaler alone: install as `d3d12.dll`/`winmm.dll`.
+** With Ultimate ASI Loader: install as `OptiScaler.asi` and https://github.com/ThirteenAG/Ultimate-ASI-Loader[Ultimate ASI Loader] as `dinput8.dll`
+** With REFramework: install as `d3d12.dll`, *REFramework* as `dinput8.dll`
+** With REFramework + Ultimate ASI Loader: install as `OptiScaler.asi`, *REFramework* as `dinput8.dll`, *Ultimate ASI Loader* as `winmm.dll`
 
 |**Notes**
 a|
-* Doesn't require https://github.com/praydog/reframework-nightly/releases[**REFramework**] to work
-* Requires **Fakenvapi** for **AMD/Intel** to expose DLSS - Fakenvapi 1.3.4 fixed the weird memory leak
+* Unlike other Capcom games, REFramework *isn't required* to load OptiScaler.
+** Also unlike them, spoofing *is required* to expose *DLSS inputs* on AMD/Intel (set `Dxgi=auto` in `OptiScaler.ini`)
+* **AMD/Intel** cards require https://github.com/optiscaler/fakenvapi[fakenvapi] to use DLSS inputs.
 
 |**Reported By**
 |vlbastos, LeonardoWL037, TheRazerMD
