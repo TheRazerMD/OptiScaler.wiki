@@ -31,6 +31,11 @@ a|
 r.ScreenPercentage.MinResolution=1080.0
 ```
 ** The resolution slider also uses the nearest preset to your selected resolution scale.
+* Reflex *doesn't work* (even if set to On in-game) if DLSS-FG is turned off. Force it on by pasting these lines in `%LOCALAPPDATA%\Project_Plague\Saved\Config\Windows\Engine.ini`:
+```ini
+[SystemSettings]
+t.Streamline.Reflex.Enable=1
+```
 
 |**Notes**
 a|
