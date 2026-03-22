@@ -58,6 +58,7 @@
 [Diablo II: Resurrected](Diablo-II-Resurrected)  
 [Diablo 4](Diablo-4)  
 [Directorate Novitiate](Directorate-Novitiate)   
+[Dishonored 2](Dishonored-2)  
 [DOOM Eternal](DOOM-Eternal)  
 [Doom The Dark Ages](Doom-The-Dark-Ages)  
 [Dragon Age The Veilguard](Dragon-Age-The-Veilguard)  
