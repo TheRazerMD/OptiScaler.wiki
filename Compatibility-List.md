@@ -135,6 +135,7 @@
 [Minecraft RTX](Minecraft-RTX)  
 [Minecraft RTX (Minecraft Education)](Minecraft-RTX-(Minecraft-Education))  
 [Monster Hunter Rise](Monster-Hunter-Rise)  
+[Monster Hunter Stories 3: Twisted Reflection](Monster-Hunter-Stories-3-Twisted-Reflection)  
 [Monster Hunter Wilds](Monster-Hunter-Wilds)  
 
 ## N
