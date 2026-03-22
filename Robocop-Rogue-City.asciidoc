@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|Optiscaler 0.7.0-pre86, 0.7.7-pre9
+|v0.9-pre11
 
 |**Filename**
 |`dxgi.dll`
@@ -10,7 +10,7 @@
 |Windows 11 24H2
 
 |**GPU**
-|AMD Radeon 6950XT, Intel Arc B580
+|AMD Radeon 6950XT, Intel Arc B580, 9070XT
 
 |**Inputs**
 |DLSS, FSR3, XeSS
@@ -23,8 +23,13 @@
 
 |**Known Issues**
 a|
-* Native coupled FSR 3.0 FG doesn't play well when replacing FSR upscaler with Optiscaler (not smooth, drunken feeling)
+* When using OptiPatcher, due to extra checks when not spoofing, to expose DLSS/DLSS-FG properly, requires setting `UpscalingMethod=2` in *GameUserSettings.ini* in `AppData\Local\RoboCop\Saved\Config\Windows` (also maybe `NvidiaReflexLowLatency=1` if it isn't exposed already)
+** _Switching away from DLSS in game settings will require repeating this step_
+
+---
+
 * Spoofing on Intel Arc GPUs seems to cause rainbow artifacts - use `Dxgi=false` in Optiscaler.ini and stick to FSR3 or XeSS inputs - https://github.com/optiscaler/OptiScaler/issues/443[link]
+* Native coupled FSR 3.0 FG doesn't play well when replacing FSR upscaler with Optiscaler (not smooth, drunken feeling)
 
 |**Notes**
 |FSR3 hooking works
