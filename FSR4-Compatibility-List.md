@@ -124,12 +124,12 @@
 >  ### This is `NOT` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **558**  
+> **Working** :muscle: – **561**  
 > **Not working** :skull: – **4**  
 > 
 > _**ATM the only FSR4 games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 21 March 2026_
+> _Last updated – 22 March 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -258,9 +258,11 @@ TEMPLATE FOR NEW ENTRIES
 | Demon Tides | ✔️ | | DLSS | Unity **DX11** (demo) | [1](https://github.com/user-attachments/assets/75dae2ce-608b-4081-88da-c0e5e69fc264) |
 | Desordre | ✔️ | | DLSS | FSR is not detected | [1](https://github.com/user-attachments/assets/454fbfec-17f5-4b16-88c4-4e025bd7e789)|
 | Destroy All Humans! 2 – Reprobed | ✔️ | | DLSS, FSR2 | Use Dx12 | [1](https://github.com/user-attachments/assets/39dfb564-d239-4397-b0b8-cb892906227f) [2](https://github.com/user-attachments/assets/b80a5c33-7e62-40a3-a38e-79f7f9ee20cb) |
+| [Devil May Cry 5](Devil-May-Cry-5) | ✔️ |  | DLSS | Requires REFramework PDUpscaler branch + PDPerfPlugin mod and carefully reading the [compatibility entry](https://github.com/optiscaler/OptiScaler/wiki/Devil-May-Cry-5) | [1](https://github.com/user-attachments/assets/c34be097-db8b-4dc8-bf3f-bc4e9fd57359) |
 | [Diablo II: Resurrected](Diablo-II-Resurrected) | ✔️ | | DLSS | Signed Opti builds seem to work fine as `winmm.dll`  | [1](https://github.com/user-attachments/assets/01efa428-8f2f-45cc-8062-bf4211a8b94a) [2](https://github.com/user-attachments/assets/5c9f43a9-4bf3-4022-ac01-52af8854fd2e) |
 | [Diablo IV](Diablo-4) | ✔️ | |  DLSS | Use Dx12 |
 | [Directorate Novitiate (Demo)](Directorate-Novitiate) | ✔️ | |  DLSS, FSR3.1, XeSS |  | [1](https://github.com/user-attachments/assets/246d68e8-cef7-42f7-aeef-27d10b69a403)
+| [Dishonored 2](Dishonored-2) | ✔️ |  | DLSS | Requires Luma Framework mod and carefully reading the [compatibility entry](https://github.com/optiscaler/OptiScaler/wiki/Dishonored-2) | [1](https://github.com/user-attachments/assets/5e362326-8b54-4bfb-b430-f10843a49778) |
 | Dolmen | ✔️ | |  DLSS | | [1](https://github.com/user-attachments/assets/4df9f4af-fbac-4d2f-b366-26314ac25945)|
 | [Doom Eternal](DOOM-Eternal) | ✔️ | |  DLSS  | **Vulkan game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/294e57e8-e0ee-4ee9-b624-400d539bff8f) [2](https://github.com/user-attachments/assets/13ab7236-8bb4-4569-a38f-ee79fd908ad0) |
 | [Doom: The Dark Ages](Doom-The-Dark-Ages) | ✔️ | |  FSR3.1, XeSS | **Vulkan game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/8bceb495-1187-465b-aad3-f81e8a390354) |
@@ -444,7 +446,8 @@ TEMPLATE FOR NEW ENTRIES
 | Microsoft Flight Simulator 2024 | ✔️ |  | DLSS |  Tested with Windows 11 | [1](https://github.com/user-attachments/assets/0b87c97a-a21a-4b3f-b5ed-c6d618d6b02c) |
 | MindsEye | ✔️ |  | FSR, DLSS, XeSS |  **Officially supported game**. ATM ships an unsigned `ffx.dll` which breaks FSR4 driver toggle – replace with Prebuilt Signed one. | [1](https://github.com/user-attachments/assets/c2704807-c540-4321-a83f-59c99e9d282b) [2](https://github.com/user-attachments/assets/d41edbb9-6807-48ce-9937-a81a0ddcc36f) |
 | [Minecraft RTX](Minecraft-RTX) | ✔️  | ⛔ | DLSS  | Won’t work on Linux since its a UWP game, and Wine does not have support for UWP. | [1](https://github.com/user-attachments/assets/72ebc1d0-cea1-400f-ab17-b9d6afdc6a97) [2](https://github.com/user-attachments/assets/d77f53c9-65c3-49de-aea5-0d754bb75e46) |
-| Monster Hunter Rise | ✔️ |  | DLSS | Requires [Fakenvapi](Fakenvapi). Also delete `config.ini` if dlss in disabled when game is launched.| [1](https://github.com/user-attachments/assets/95e0eb92-6f3a-44eb-8e0b-ec464bb10344)|
+| [Monster Hunter Rise](Monster-Hunter-Rise) | ✔️ |  | DLSS | Read the [compatibility entry](https://github.com/optiscaler/OptiScaler/wiki/Monster-Hunter-Rise). | [1](https://github.com/user-attachments/assets/438842fa-c1f3-4ced-bfa5-c03514ebd04a) [2](https://github.com/user-attachments/assets/95e0eb92-6f3a-44eb-8e0b-ec464bb10344)|
+| [Monster Hunter Stories 3: Twisted Reflection](Monster-Hunter-Stories-3-Twisted-Reflection) | ✔️ |  | DLSS, FSR3.1 | Read the [compatibility entry](https://github.com/optiscaler/OptiScaler/wiki/Monster-Hunter-Stories-3-Twisted-Reflection). | [1](https://github.com/user-attachments/assets/243a0b17-6fab-4d4a-ab65-372cd6b02d88) [2](https://github.com/user-attachments/assets/028ed5d4-d6da-459c-a030-8b76d3c8a4eb)|
 | [Monster Hunter Wilds](Monster-Hunter-Wilds) | ✔️ | ✅ | DLSS, FSR, XeSS | **Officially supported game**. Requires REFramework, set `Dxgi=false` in the OptiScaler.ini to avoid crashes. | [1](https://github.com/user-attachments/assets/6b8ecf92-78b7-4c3c-bac4-77347f8407ec) |
 | Moroi | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/73ec4125-41be-4b7d-9bb1-246c9c499b9d)|
 | Mortal Kombat 1 | ✔️ | | DLSS, FSR2, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/cec90bdd-a864-41a3-9855-c6c2de755fe1) [2](https://github.com/user-attachments/assets/4aaf78b5-4044-4e4f-b5b1-3e6a6fe32318) [3](https://github.com/user-attachments/assets/f3b0172d-e5b8-4030-ac4f-e6d4a26c6707) [4](https://github.com/user-attachments/assets/903eb6c7-7858-4558-95be-c964df67cb09) |
