@@ -53,6 +53,7 @@
 [Dead Island 2](Dead-Island-2)  
 [Dead Space (2023)](Dead-Space-(2023))  
 [Death Stranding Director's Cut](Death-Stranding-Director's-Cut)  
+[DEATH STRANDING 2: ON THE BEACH](DEATH-STRANDING-2-ON-THE-BEACH)  
 [Diablo II: Resurrected](Diablo-II-Resurrected)  
 [Diablo 4](Diablo-4)  
 [Directorate Novitiate](Directorate-Novitiate)   
