@@ -13,7 +13,7 @@
 |RX 9070 XT, RTX 5060 Ti
 
 |**Upscaler Inputs**
-|DLSS, XeSS (read notes)
+|DLSS, XeSS (read notes), _in-game FSR2 is not useable_
 
 |**FG Sources**
 |None
@@ -23,6 +23,8 @@
 
 |**Known Issues**
 a|
+* *In-game FSR2 inputs are not useable!*
+** Requires using REF PDUpscaler branch to use upscalers
 * UpscalerBasePlugin cannot isolate the HUD, so *it also gets upscaled*.
 
 |**Notes**
