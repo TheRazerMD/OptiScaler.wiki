@@ -28,7 +28,7 @@ a|
 |**Known Issues**
 a|
 * DLSS-FG HUDless is currently broken, so only XeFG and FSR4-FG are useable, FSR3-FG won't work properly
-** Disable HUDless option under Advanced FG Options will help with smoothness, but HUD will ghost on FSR3-FG
+** `Disable HUDless` option under *Advanced FG Options* will help with smoothness, but HUD will ghost on FSR3-FG
 * If DLSS inputs are causing noticeable shimmer, then use XeSS inputs instead.
 
 |**Notes**
