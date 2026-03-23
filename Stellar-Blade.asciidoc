@@ -23,11 +23,11 @@ a|* DLSSG via Streamline
 |-
 
 |**Known Issues**
-|-
+a|* Game may crash on first boot, but works fine afterwards.
 
 |**Notes**
 |-
 
 |**Reported By**
-|san9
+|TheRazerMD, san9
 |=== 
