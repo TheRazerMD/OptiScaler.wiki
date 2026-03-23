@@ -25,7 +25,7 @@
 a|
 * Game detects unsupported software and *shuts down*.
 ** Use signed OptiScaler builds such as 0.9-pre8 and higher or 0.7.8.
-** FSR4 INT8 will probably get detected and won't work as it's unsigned.
+** Unsigned FFX DLLs will probably get detected and not work.
 
 |**Notes**
 a|
