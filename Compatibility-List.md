@@ -161,6 +161,7 @@
 
 ## R
 [Ratchet & Clank: Rift Apart](Ratchet-&-Clank-Rift-Apart)    
+[Ready or Not](Ready-or-Not)  
 [REANIMAL](REANIMAL)  
 [Red Dead Redemption](Red-Dead-Redemption)  
 [Red Dead Redemption II](Red-Dead-Redemption-II)  
