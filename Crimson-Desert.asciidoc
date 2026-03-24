@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9-pre11
+|0.9-pre12
 
 |**Filename**
 |`dxgi.dll`
@@ -13,22 +13,26 @@
 |RX 9070 XT
 
 |**Upscaler Inputs**
-|DLSS (Nvidia only), FSR3.1/4
+|DLSS, FSR3.1/4
 
 |**FG Sources**
-|DLSSG via Streamline (Nvidia only), FSR 3.1 FG
+|DLSSG via Streamline, FSR 3.1 FG
 
 |**Settings**
-|`Dxgi=false`
+|-
 
 |**Known Issues**
 a|
-* AMD cards require setting `Dxgi=false` in `OptiScaler.ini` as spoofing *causes crashes*.
 * The game doesn't officially support Intel cards, causing *crashes on launch*.
+* Both FG inputs suffer from bad HUD resources sent by the game:
+** DLSSG via Streamline interpolates everything, including the HUD.
+** FSR 3.1 FG interpolates only the center of the screen. Advised to use the `Disable hudless` option under `Advanced FG Settings`.
 
 |**Notes**
-|-
+a|
+* Use https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS and DLSS-FG inputs without spoofing.
+** Ray Regeneration will be unusable when using OptiPatcher.
 
 |**Reported By**
-|-
+|TheRazerMD
 |=== 
