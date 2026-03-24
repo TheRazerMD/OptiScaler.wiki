@@ -34,7 +34,7 @@ t.Streamline.Reflex.Mode=2
 
 |**Notes**
 a|
-* -
+* Use https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS and DLSS-FG inputs without spoofing.
 
 |**Reported By**
 |realdody, krispy
