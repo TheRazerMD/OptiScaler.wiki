@@ -18,10 +18,7 @@
 |**Upscaler Inputs**
 |-
 
-|**FG Sources**
-|-
-
-|**Settings**
+|**FG Inputs**
 |-
 
 |**Known Issues**
@@ -41,7 +38,7 @@ a|
 
 [cols="1,1"]
 |===
-|**Version**
+|**Last Tested Version**
 a|
 .For example:
 * v0.7.9
@@ -64,9 +61,9 @@ a|
 |**GPU**
 a|
 .For example:
-* AMD
-* Nvidia
-* Intel
+* RX 9070 XT
+* RTX 5070 Ti
+* Arc B580
 
 |**Upscaler Inputs**
 a|
@@ -77,29 +74,26 @@ a|
 * FSR3
 * FSR3.1/FFX
 
-|**FG Sources**
+|**FG Inputs**
 a|
 .For example:
-* Nukems
-* DLSSG via SL -> FSR-FG/XeFG
-
-|**Settings**
-a|
-.Settings suggested for OptiScaler to work correctly, for example:
-* `ColorResourceBarrier=4`
-* `OverlayMenu=false`
+* Nukem's DLSSG
+* DLSSG via Streamline
+* OptiFG
+* FSR 3.1 FG
+* FSR 3.0 FG
 
 |**Known Issues**
 a|
 .For example:
-* With FG crosshair flickers
-* FSR3 inputs crash - use XeSS inputs instead
+* With FG, crosshair flickers
+* FSR3 inputs crash, use XeSS inputs instead
 
 |**Notes**
 a|
 .For example:
-* Videos have flickering
-* To prevent shimmer, use XeSS if possible
+* FSR and FSR FG are decoupled
+* DLSS is unlocked without spoofing
 
 |**Reported By**
 |-
