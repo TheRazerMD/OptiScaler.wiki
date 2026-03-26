@@ -1,33 +1,31 @@
 [cols="1,1"]
 |===
-|**Version**
-|0.9.0-pre6
+|**Last Tested Version**
+|0.9-pre12
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|Windows 11
+|W11 24H2
 
 |**GPU**
-|AMD
+|RX 9070 XT
 
-|**Inputs**
-|DLSS, XeSS, FSR3.1
+|**Upscaler Inputs**
+|DLSS, FSR3.1, XeSS
 
-|**Settings**
-|-
-
-|**FG-Settings**
-a|* DLSSG Streamline -> XeFG
-* FSR 3.1 FG -> XeFG; in the `fakenvapi` section `Force Reflex` set to `Force Enable` to make XeLL work
+|**FG Inputs**
+|DLSSG via Streamline, FSR 3.1 FG
 
 |**Known Issues**
-|-
+a|
+* In the `fakenvapi` section, `Force Reflex` needs to be set to `Force Enable` for Anti-Lag 2/XeLL.
 
 |**Notes**
-a|* Run in DirectX 12 mode.
-* https://github.com/optiscaler/OptiPatcher[OptiPatcher] recommended instead of spoofing for DLSS(G) inputs.
+a|
+* Run in DirectX 12 mode.
+* Use https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS and DLSS-FG inputs without spoofing.
 
 |**Reported By**
 |san9
