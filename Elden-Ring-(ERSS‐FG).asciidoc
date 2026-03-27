@@ -1,34 +1,31 @@
 [cols="1,1"]
 |===
-|**Version**
-|0.9.0-pre4
+|**Last Tested Version**
+|0.9.0-pre12
 
 |**Filename**
 |`dxgi.dll`, `version.dll`
 
 |**OS**
-|Windows 11 24H2
+|W11 24H2
 
 |**GPU**
-|AMD
+|RX 9070 XT, Arc 140V
 
-|**Inputs**
+|**Upscaler Inputs**
 |DLSS, FSR3.1, XeSS
 
-|**Settings**
-a|* `Dxgi = false` for Intel/AMD: Spoofing unnecessary. 
-* DLSSG is unlocked without spoofing.
-* DLSS is locked without spoofing, but FSR/XeSS upscaling inputs work just fine, use them instead.
-
-|**FG-Settings**
-|DLSSG via Streamline -> XeFG
+|**FG Inputs**
+|DLSSG via Streamline (Nvidia/AMD), FSR 3.1 FG (Intel)
 
 |**Known Issues**
-|-
+a|
+* DLSS-FG inputs *are locked* on Intel. Select FSR + FSR-FG in ERSS-FG, then use FSR 3.1 FG inputs and enable "Draw UI over" in OptiScaler.
 
 |**Notes**
-|Requires **ERSS-FG mod** to get upscaler/FG inputs required for OptiScaler to work _(tested with https://www.patreon.com/posts/125972766[v4.10.4] version)_.
+a|
+* Requires huutaiii's *ERSS-FG mod*, that adds upscalers and FG to the game, for OptiScaler to work _(tested with version https://www.patreon.com/posts/erss-fg-free-v4-125972766[v4.13.0])_.
 
 |**Reported By**
-|san9
+|san9, onehoon
 |=== 
