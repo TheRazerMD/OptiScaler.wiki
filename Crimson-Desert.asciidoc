@@ -24,8 +24,8 @@
 |**Known Issues**
 a|
 * Both FG inputs suffer from bad HUD resources sent by the game:
-** DLSSG via Streamline interpolates everything, including the HUD.
-** FSR 3.1 FG interpolates only the center of the screen. Advised to use the `Disable hudless` option under `Advanced FG Settings`.
+** DLSSG via Streamline doesn't even provide a HUDless resource, so it works as much as FSR-FG/XeFG can deal with the HUD
+** FSR 3.1 FG interpolates only the center of the screen. Advised to use the `Disable HUDless` option under `Advanced FG Settings`.
 
 |**Notes**
 a|
