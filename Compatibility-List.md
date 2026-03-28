@@ -121,6 +121,7 @@
 
 ## L
 [Lies of P](Lies-of-P)  
+[Like a Dragon: Infinite Wealth](Like-a-Dragon-Infinite-Wealth)  
 [Luma Unreal Engine - Luma UE](Luma-Unreal-Engine-Luma-UE)  
 
 ## M
@@ -222,6 +223,7 @@
 
 ## U
 [UNCHARTED: Legacy of Thieves Collection](UNCHARTED-Legacy-of-Thieves-Collection)  
+
 ## V
 
 ## W
@@ -230,6 +232,7 @@
 [Witchfire](Witchfire)  
 [WUCHANG: Fallen Feathers](WUCHANG-Fallen-Feathers)   
 [Wuthering Waves](Wuthering-Waves)
+
 ## X
 
 ## Y
