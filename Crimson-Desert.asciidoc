@@ -30,6 +30,8 @@ a|
 
 |**Notes**
 a|
+* DLSS inputs don't have any sharpening applied, while FSR inputs have maximum sharpness forced
+** Use Sharpness Override in Opti to fix both cases
 * Use https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS and DLSS-FG inputs without spoofing.
 ** Ray Regeneration will be unusable when using OptiPatcher.
 
