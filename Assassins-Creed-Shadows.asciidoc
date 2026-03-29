@@ -26,6 +26,7 @@ a|
 * To avoid crashes:
 ** Disable the Ubisoft overlay by clicking on your profile in the Ubisoft Connect app -> Settings -> Interface -> uncheck "Enable in-game overlay for supported games".
 ** Enable `Use Microsoft Detours API hooking` in RTSS, also recommended to disable `Inject NVIDIA Reflex latency markers`. For more details, read https://github.com/optiscaler/OptiScaler/wiki/Known-Issues[here].
+** Don't use Opti as winhttp.dll
 * You may need to enable FSR FG in-game to open the OptiScaler menu. 
 
 |**Notes**
