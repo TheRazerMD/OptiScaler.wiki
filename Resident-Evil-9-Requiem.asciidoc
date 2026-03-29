@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9-pre10
+|0.9-pre12
 
 |**Filename**
 |`dxgi.dll`
@@ -26,6 +26,7 @@ a|
 |**Known Issues**
 a|
 * _OptiScaler depends on REF bypassing Crapcom's anti-modding DRM, so expect crashes after new game updates until REF gets updated_
+* *Latest game update seems to cause some massive stuttering with REF + XeFG* - check below for solution
 * *XeFG* seems to disable the *REF overlay*
 * If it's similar to MH Wilds, *DLSSG via SL -> XeFG may crash on boot* - seems to depend on the vendor???
 ** _Works on 9070XT and 5070 Ti_
@@ -41,6 +42,11 @@ a|
 * *INSTALL METHOD 1*
 ** Keep *REFramework's* default `dinput8.dll`
 ** Either install *OptiScaler* as `*dxgi.dll*` or manually rename `OptiScaler.dll` to `*dxgi.dll*`
+
+* *Additional SpecialK method* - seems to fix the new XeFG stutters + makes REF overlay show up, along with working scripting
+** Download https://github.com/SpecialKO/SpecialK/releases[SpecialK]
+** Create `plugins` folder, transfer SpecialK64.dll inside
+** Rename SpecialK64.dll to `dxgi.dll` to match Opti install
 
 ---
 
