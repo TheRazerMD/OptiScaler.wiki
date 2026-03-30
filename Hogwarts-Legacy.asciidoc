@@ -1,33 +1,31 @@
 [cols="1,1"]
 |===
 |**Version**
-|Optiscaler 0.7.0-pre93
+|0.9-pre12
 
 |**Filename**
-|-
+|`dxgi.dll`
 
 |**OS**
-|Win 11 24H2
+|W11 24H2
 
 |**GPU**
-|7900XT
+|RX 7900 XT
 
-|**Inputs**
-|FSR, DLSS
+|**Upscaler Inputs**
+|DLSS, FSR3.1, XeSS
 
-|**Settings**
-|`ColorResourceBarrier=4`, `MotionVectorResourceBarrier=8`
-
-|**FG-Settings**
-|-
+|**FG Inputs**
+|DLSSG via Streamline
 
 |**Known Issues**
 a|
-Optiscaler doesn't detect Hogwarts correctly as a UE game, and doesn't apply Xmas lights fix +
-https://github.com/user-attachments/assets/80d6a112-9704-4335-8da3-9f9859ba0eda[Xmas lights-sparkles sample]; **XeSS** requires AutoExposure ON to work properly
+* If game *is crashing* on startup, disable the Epic Games Store overlay by setting `DisableOverlays=true` in `OptiScaler.ini`.
+* DLSS inputs may have some dark checkerboard artifacts, use FSR or XeSS inputs instead.
+* Use https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS and DLSS-FG inputs without spoofing.
 
 |**Notes**
-|Setting the above commands in `Optiscaler.ini`/`nvngx.ini` should fix FSR upscaler
+|-
 
 |**Reported By**
 |FakeMichau
