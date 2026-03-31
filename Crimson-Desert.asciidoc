@@ -25,7 +25,7 @@
 a|
 * OptiFG is currently the only FG input capable of *removing HUD ghosting*.
 ** DLSSG via Streamline inputs don't provide a HUDless resource.
-** FSR 3.1 FG inputs interpolate only the center of the screen. Enable `Disable HUDless` under `Advanced FG Settings`.
+** FSR 3.1 FG inputs interpolate only the center of the screen. To interpolate everything (including HUD), enable `Disable HUDless` under `Advanced FG Settings`.
 ** *To configure OptiFG:*
 . Enable `HUDFix` and set `Limit` to 2.
 . Enable `Immediate Capture`.
