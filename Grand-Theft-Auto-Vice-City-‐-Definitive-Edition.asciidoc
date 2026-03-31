@@ -1,30 +1,33 @@
 [cols="1,1"]
 |===
-|**Version**
-|v0.7.0-pre71
+|**Last Tested Version**
+|0.9-pre12
 
 |**Filename**
-|`dxgi.dll`
+|`d3d12.dll`
 
 |**OS**
-|Windows 11
+|W11 25H2
 
 |**GPU**
-|NVIDIA 
+|RX 9070 XT
 
-|**Settings**
-|- N/A
+|**Upscaler Inputs**
+|DLSS
 
-|**FG-Settings**
-|- Hud Fix 1, Allow Async
+|**FG Inputs**
+|OptiFG
 
 |**Known Issues**
 a|
-* `City Glow Effect -> Off` required to fix crashes with Opti if present
+* Turn off `City Glow Effect` in the game settings to *fix startup crashes*.
+* Installing OptiScaler as `d3d12.dll` and setting the launch command `-dx12` may be required to *avoid crashes*.
 
 |**Notes**
-|- Launch Command `-dx12` on Steam to force DX12
+a|
+* Use https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS inputs without spoofing.
+* Enable HUDFix in the OptiScaler menu to prevent HUD ghosting using OptiFG.
 
 |**Reported By**
 |Switchwise
-|=== 
+|===
