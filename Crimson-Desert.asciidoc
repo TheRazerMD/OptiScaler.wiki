@@ -4,13 +4,13 @@
 |0.9-pre12
 
 |**Filename**
-|`dxgi.dll`
+|`dxgi.dll`, `OptiScaler.asi`
 
 |**OS**
 |W11 24H2
 
 |**GPU**
-|RX 9070 XT
+|RX 9070 XT, RTX 3070
 
 |**Upscaler Inputs**
 |DLSS, FSR3.1/4
@@ -38,6 +38,7 @@ a|
 * Use https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS and DLSS-FG inputs without spoofing.
 ** Ray Regeneration will be unusable when using OptiPatcher.
 ** Turning on Ray Reconstruction on non-RTX cards will result in a black screen.
+* To get ReShade to work with OptiScaler, install OptiScaler as `OptiScaler.asi`, install ReShade and rename its `dxgi.dll` file to `ReShade.asi`, then extract https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases/latest/download/Ultimate-ASI-Loader_x64.zip[Ultimate ASI Loader]'s `dinput8.dll` file to the game folder and rename it to `winmm.dll` or `version.dll`
 
 |**Reported By**
 |TheRazerMD, ACanadianDude, Bayu
