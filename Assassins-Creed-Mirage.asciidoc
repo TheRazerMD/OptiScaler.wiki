@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9-pre5
+|0.9-pre12
 
 |**Filename**
 |`dxgi.dll`
@@ -18,71 +18,22 @@
 |**FG Sources**
 |OptiFG
 
-|**Settings**
-|`Dxgi=false` (recommended for AMD/Intel)
-
 |**Known Issues** 
 a|
+* Spoofing doesn't unlock DLSS-FG in-game.
 * An annoying notification `Warning: You are running an unsupported video driver, please update your driver for optimal performance.` might show up and persist, remove it by:
 ** Setting `Dxgi=false` in OptiScaler.ini and using FSR/XeSS inputs.
 +
 or
 ** Clicking on your profile in the Ubisoft Connect app -> Settings -> Interface -> uncheck "Enable in-game overlay for supported games".
-* Spoofing doesn't unlock DLSS-FG in-game.
 
 |**Notes**  
 a| 
-* *Update 1.1.0 "VALLEY OF MEMORY"* added DLSS-FG, FSR FG and XeFG, making OptiFG no longer needed.
+* *Update 1.1.0 "VALLEY OF MEMORY"* added DLSS-FG, FSR-FG and XeFG, making OptiFG no longer needed.
 ** To unlock XeFG for all GPUs, requires updating to XeSS 2.1 SDK files or higher (already bundled with OptiScaler 0.9+)
 * Recommended to set `Dxgi=false` in OptiScaler.ini (AMD/Intel only), use FSR3.1/XeSS inputs, and native XeFG/FSR FG
 
 
 |**Reported By**
 |TheRazerMD
-|=== 
-
----
-
-Older game versions
-
-[cols="1,1"]
-|===
-|**Last Tested Version**
-|0.9-pre3
-
-|**Filename**
-|dxgi.dll
-
-|**OS**
-|W11 24H2
-
-|**GPU**
-|RX 6500M
-
-|**Inputs**
-|FSR2 (required to use DLSSG via Streamline inputs)
-
-|**FG Sources**
-|DLSSG via Streamline (Using LukeFZ's DLSS-FG mod)
-
-|**Settings**
-|`Dxgi=false`
-
-|**Known Issues** 
-a|
-* An annoying notification `Warning: You are running an unsupported video driver, please update your driver for optimal performance.` might show up and persist, remove it by:
-** Setting `Dxgi=false` in OptiScaler.ini and using FSR/XeSS inputs.
-+
-or
-** Clicking on your profile in the Ubisoft Connect app -> Settings -> Interface -> uncheck "Enable in-game overlay for supported games".
-* FSR FG has HUD ghosting, recommended to use XeFG.
-
-|**Notes**  a| 
-* Download https://www.nexusmods.com/assassinscreedmirage/mods/48?tab=files[LukeFZ's DLSS-FG mod]
-1. Extract the mod's files to the game folder.
-2. Press `END` key to enable FG or edit `enableFrameGeneration: true` in `FSR2Streamline_config.json` (generates after 1st launch).
-
-
-|**Reported By**
-|neostein
 |=== 
