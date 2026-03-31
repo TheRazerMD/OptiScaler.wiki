@@ -16,25 +16,29 @@
 |DLSS, FSR3.1/4
 
 |**FG Sources**
-|DLSSG via Streamline, FSR 3.1 FG
+|OptiFG, DLSSG via Streamline, FSR 3.1 FG
 
 |**Settings**
 |-
 
 |**Known Issues**
 a|
-* **Both FG inputs suffer from bad HUD resources sent by the game:**
-** DLSSG via Streamline doesn't even provide a HUDless resource, so it works as much as FSR-FG/XeFG can deal with the HUD
-** FSR 3.1 FG inputs interpolate only the center of the screen. Advised to use the `Disable HUDless` option under `Advanced FG Settings`.
-* ***In both cases, XeFG is the recommended FG Output***
+* OptiFG is currently the only FG input capable of *removing HUD ghosting*.
+** DLSSG via Streamline inputs don't provide a HUDless resource.
+** FSR 3.1 FG inputs interpolate only the center of the screen. Enable `Disable HUDless` under `Advanced FG Settings`.
+** *To configure OptiFG:*
+. Enable `HUDFix` and set `Limit` to 2.
+. Enable `Immediate Capture`.
+. Use an upscaler preset lower than DLAA/Native AA.
 
 |**Notes**
 a|
-* DLSS inputs don't have any sharpening applied, while FSR inputs have maximum sharpness forced
-** Use Sharpness Override in Opti to fix both cases
+* While FSR inputs have maximum forced sharpness, DLSS inputs do not.
+** Use `Sharpness Override` in OptiScaler to toggle the sharpness for both.
 * Use https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS and DLSS-FG inputs without spoofing.
 ** Ray Regeneration will be unusable when using OptiPatcher.
+** Turning on Ray Reconstruction on non-RTX cards will result in a black screen.
 
 |**Reported By**
-|TheRazerMD
+|TheRazerMD, ACanadianDude, Bayu
 |=== 
