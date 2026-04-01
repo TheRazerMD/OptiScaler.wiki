@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|Optiscaler_0.9 (20260311)_RC4.5
+|0.9
 
 |**Filename**
 |winmm.dll
@@ -25,8 +25,8 @@
 |Menu overlay doesn’t show.
 
 |**Notes**
-|Updating RTX Remix improves performance, doesn't affect Optiscaler.
-FSR 4 VK w/DX12 seems to run fine with little overhead.
+a|* Updating RTX Remix improves performance, doesn't affect Optiscaler.
+* FSR 4 VK w/DX12 seems to run fine with little overhead.
 
 |**Reported By**
 |Mine18
