@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|OptiScaler 0.7.8
+|0.9
 
 |**Filename**
 |`dxgi.dll`, `winmm.dll`
@@ -16,7 +16,7 @@
 |DLSS, FSR3.1
 
 |**Settings**
-|`Dxgi=false` to stop crashing for just FSR inputs; for DLSS inputs - requires `Fakenvapi` for **AMD/Intel**
+|-
 
 |**FG-Settings**
 |Nukems should be working fine now since DLSS-FG was added

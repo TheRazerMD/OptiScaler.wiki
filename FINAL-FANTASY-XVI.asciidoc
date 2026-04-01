@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|OptiScaler 0.9
+|0.9
 
 |**Filename**
 |`dxgi.dll`

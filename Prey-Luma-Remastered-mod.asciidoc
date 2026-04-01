@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.7.7-pre13, 0.9
+|0.9
 
 |**Filename**
 |_Check below for methods_

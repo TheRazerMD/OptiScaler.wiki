@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|v0.7-pre23, pre66, pre92, v0.7.7-pre2, pre4, 0.7.7-pre9
+|0.7.7-pre9
 
 |**Filename**
 |`dxgi.dll`
