@@ -15,14 +15,12 @@
 |**Upscaler Inputs**
 |DLSS, FSR3.1/4
 
-|**FG Sources**
+|**FG Inputs**
 |OptiFG, DLSSG via Streamline, FSR 3.1 FG
-
-|**Settings**
-|-
 
 |**Known Issues**
 a|
+* Intel cards *cannot play the game* as the game doesn't support it.
 * OptiFG is currently the only FG input capable of *removing HUD ghosting*.
 ** DLSSG via Streamline inputs don't provide a HUDless resource.
 ** FSR 3.1 FG inputs interpolate only the center of the screen. To interpolate everything (including HUD), enable `Disable HUDless` under `Advanced FG Settings`.
@@ -38,7 +36,7 @@ a|
 * Use https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS and DLSS-FG inputs without spoofing.
 ** Ray Regeneration will be unusable when using OptiPatcher.
 ** Turning on Ray Reconstruction on non-RTX cards will result in a black screen.
-* To get ReShade to work with OptiScaler, install OptiScaler as `OptiScaler.asi`, install ReShade and rename its `dxgi.dll` file to `ReShade.asi`, then extract https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases/latest/download/Ultimate-ASI-Loader_x64.zip[Ultimate ASI Loader]'s `dinput8.dll` file to the game folder and rename it to `winmm.dll` or `version.dll`
+* To get ReShade to work with OptiScaler, install OptiScaler as `OptiScaler.asi`, install ReShade and rename its `dxgi.dll` file to `ReShade.asi`, then extract https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases/latest/download/Ultimate-ASI-Loader_x64.zip[Ultimate ASI Loader]'s `dinput8.dll` file to the game folder and rename it to `winmm.dll` or `version.dll`.
 
 |**Reported By**
 |TheRazerMD, ACanadianDude, Bayu, onehoon
