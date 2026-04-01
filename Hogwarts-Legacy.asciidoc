@@ -21,11 +21,10 @@
 |**Known Issues**
 a|
 * If game *is crashing* on startup, disable the Epic Games Store overlay by setting `DisableOverlays=true` in `OptiScaler.ini`.
-* DLSS inputs may have some dark checkerboard artifacts, use FSR or XeSS inputs instead.
-* Use https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS and DLSS-FG inputs without spoofing.
 
 |**Notes**
-|-
+a|
+* Use https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS and DLSS-FG inputs without spoofing.
 
 |**Reported By**
 |FakeMichau
