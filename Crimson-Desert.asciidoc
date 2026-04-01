@@ -30,7 +30,7 @@ a|
 . Enable `HUDFix` and set `Limit` to 2.
 . Enable `Immediate Capture`.
 . Use an upscaler preset lower than DLAA/Native AA.
-
+*** Disable FG in-game before selecting OptiFG to avoid *black screens*.
 |**Notes**
 a|
 * While FSR inputs have maximum forced sharpness, DLSS inputs do not.
@@ -41,5 +41,5 @@ a|
 * To get ReShade to work with OptiScaler, install OptiScaler as `OptiScaler.asi`, install ReShade and rename its `dxgi.dll` file to `ReShade.asi`, then extract https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases/latest/download/Ultimate-ASI-Loader_x64.zip[Ultimate ASI Loader]'s `dinput8.dll` file to the game folder and rename it to `winmm.dll` or `version.dll`
 
 |**Reported By**
-|TheRazerMD, ACanadianDude, Bayu
+|TheRazerMD, ACanadianDude, Bayu, onehoon
 |=== 
