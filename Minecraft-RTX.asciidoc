@@ -12,7 +12,7 @@
 |**GPU**
 |RX 6950XT
 
-|**Inputs**
+|**Upscaler Inputs**
 |DLSS
 
 |**Settings**

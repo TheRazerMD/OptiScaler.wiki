@@ -12,7 +12,7 @@
 |**GPU**
 |RX 6950XT, 9070XT, RTX 5070 Ti
 
-|**Inputs**
+|**Upscaler Inputs**
 |FSR3.1, XeSS, DLSS
 
 |**Settings**
@@ -59,7 +59,7 @@ a|
 |**GPU**
 |`Nvidia`
 
-|**Inputs**
+|**Upscaler Inputs**
 |`DLSS`
 
 |**Settings**

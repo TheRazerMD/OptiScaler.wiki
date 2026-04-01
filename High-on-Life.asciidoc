@@ -15,7 +15,7 @@ Windows 10 22H2
 a|
 * AMD 7900XTX
 
-|**Inputs**
+|**Upscaler Inputs**
 a|
 * DLSS
 

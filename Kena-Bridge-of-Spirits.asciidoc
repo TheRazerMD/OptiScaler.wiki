@@ -12,7 +12,7 @@
 |**GPU**
 |Radeon RX 6650 XT
 
-|**Inputs**
+|**Upscaler Inputs**
 |DLSS
 
 |**Settings**

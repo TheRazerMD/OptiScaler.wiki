@@ -12,7 +12,7 @@
 |**GPU**
 |RX 7900 XTX, RX 9070 XT
 
-|**Inputs**
+|**Upscaler Inputs**
 |*Upscaler*: DLSS +
 *FG*: DLSSG via Streamline
 

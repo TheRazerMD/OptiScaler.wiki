@@ -12,7 +12,7 @@
 |**GPU**
 |RX 6950XT, 9070XT
 
-|**Inputs**
+|**Upscaler Inputs**
 |DLSS, XeSS, FSR3/4
 
 |**Settings**

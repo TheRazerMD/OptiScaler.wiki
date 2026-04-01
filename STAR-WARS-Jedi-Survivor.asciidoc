@@ -12,7 +12,7 @@
 |**GPU**
 |AMD Radeon 6950XT, 9070XT
 
-|**Inputs**
+|**Upscaler Inputs**
 |DLSS, FSR2 (unsupported)
 
 |**Settings**

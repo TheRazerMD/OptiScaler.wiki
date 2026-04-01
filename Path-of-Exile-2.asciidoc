@@ -12,7 +12,7 @@
 |**GPU**
 |RX9070XT
 
-|**Inputs**
+|**Upscaler Inputs**
 |DLSS
 
 |**Settings**
@@ -45,7 +45,7 @@
 |**GPU**
 |RX6800
 
-|**Inputs**
+|**Upscaler Inputs**
 |DLSS/XeSS
 
 |**Settings**

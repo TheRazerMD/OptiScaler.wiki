@@ -12,7 +12,7 @@
 |**GPU**
 |9070XT
 
-|**Inputs**
+|**Upscaler Inputs**
 |XeSS, DLSS, FSR3.1 (not working)
 
 |**Settings**
