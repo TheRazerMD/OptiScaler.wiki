@@ -303,7 +303,7 @@ TEMPLATE FOR NEW ENTRIES
 | F1 25 | ✔️ | | FSR3.1, XeSS | **Officially supported game**. Use OptiScaler in **offline mode ONLY!** Spoofing for DLSS inputs doesn't work, set `Dxgi=false`. | [1](https://github.com/user-attachments/assets/b27c6cb6-0e8b-481f-a1d1-f7bed3ab0c14) |
 | [F1 Manager 2024](F1-Manager-2024) | ✔️ | |  DLSS |   |  |
 | Fairy Tail 2 | ✔️ | | XeSS | | [1](https://github.com/user-attachments/assets/8de919dd-b582-4fb0-ba9e-c3bab581f16c) [2](https://github.com/user-attachments/assets/a5602d24-2308-40ec-9bee-e654cb138019)|
-| Faraday Protocol | ✔️ | DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/9dc404a9-ca4f-4018-9ada-58eeb07164c4)|
+| Faraday Protocol | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/9dc404a9-ca4f-4018-9ada-58eeb07164c4)|
 | Far Far West (demo) | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/c9180957-96e8-4be4-9cf7-5c6aa8f8b4b7) |
 | Farming Simulator 22  | ✔️ | ✅ | DLSS, FSR3 | | [1](https://github.com/user-attachments/assets/27d3be1b-b8ad-4b6f-a5f0-6addb904629c) <br>🐧[1](https://github.com/user-attachments/assets/c3cd6d07-3919-4443-bd30-1ab90c02338a) |
 | Farming Simulator 25 | ✔️ | | DLSS, FSR3, XeSS | Ensure Detours API Hooking is enabled in RTSS overlay | [1](https://github.com/user-attachments/assets/4921cc63-d5ec-4bea-9e7f-69b8dbdbba20)|
@@ -485,7 +485,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Path of Exile 2](Path-of-Exile-2) |  ✔️  |  | DLSS  |  | [1](https://github.com/user-attachments/assets/c43620f1-c960-4031-8841-3b0b9a2ba12a) |
 | PC Building Simulator 2 | ✔️ | | DLSS | Unity Dx11 Game, Use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/840f998b-ddfd-4508-979c-4fd5d13f8876) [2](https://github.com/user-attachments/assets/eee30251-87fa-4c2d-8c1c-9501f0d914b2)|
 | Pizzapocalypse | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/ac592156-cf50-416b-b3ca-ce8cda344ccb)|
-| [Postal 4](POSTAL-4-No-Regerts) | ✔️ |  | DLSS | [1](https://github.com/user-attachments/assets/0ed21fca-fca3-4402-a8c8-7530c8e598b0) |
+| [Postal 4](POSTAL-4-No-Regerts) | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/0ed21fca-fca3-4402-a8c8-7530c8e598b0) |
 | POOLS | ✔️ | | DLSS | **Dx11 Game**, Use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/c76d4c88-7ec8-4100-86e7-fc046176911a) |
 | PRAGMATA Demo | ✔️ |  | DLSS, FSR3.1 | SL Spoof already unlocks everything DLSS/DLSSG related, FFX inputs may require `EnableHotswapping=false`  | [1](https://github.com/user-attachments/assets/fbf29e93-7187-42ed-98e2-f63a5045ed68) [2](https://github.com/user-attachments/assets/8a9131f6-a19f-4efe-abee-9ef50a08ff3d) |
 | [Prey 2017 Luma](Prey-Luma-Remastered-mod) | ✔️ | | DLSS | Requires Prey Luma Remastered mod and carefully reading the [compatibility entry](Prey-Luma-Remastered-mod) | [1](https://github.com/user-attachments/assets/b23c6598-44bd-4810-862d-424c73694e5b)|
