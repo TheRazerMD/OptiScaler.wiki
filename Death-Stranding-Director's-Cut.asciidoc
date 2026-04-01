@@ -15,21 +15,17 @@
 |**Upscaler Inputs**
 |DLSS, XeSS
 
-|**FG Sources**
+|**FG Inputs**
 |OptiFG
-
-|**Settings**
-a|
-*FSR4*: `FsrNonLinearPQ=true` (may improve image quality) +
-
-*OptiFG*: `HUDFix=true`, `HUDFixExtended=true` (ignore for HDR)
 
 |**Known Issues**
 a|
 * DLSS inputs cause *noticeable shimmer*. Use XeSS inputs instead
 
 |**Notes**
-|-
+a|
+* Turning on `Non-Linear PQ Input` in the OptiScaler menu may improve FSR4's image quality at the cost of slight ghosting.
+* To prevent HUD ghosting with OptiFG, enable `HUDFix` and `Extended` in the OptiScaler menu (neither option is needed in HDR).
 
 |**Reported By**
 |onehoon, san9, Bayu
