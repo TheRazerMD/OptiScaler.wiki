@@ -15,7 +15,7 @@
 |**Upscaler Inputs**
 |DLSS, XeSS, FSR3.1
 
-|**FG Sources**
+|**FG Inputs**
 |OptiFG
 
 |**Known Issues** 

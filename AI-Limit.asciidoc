@@ -15,7 +15,7 @@
 |**Upscaler Inputs**
 |DLSS (DLAA)
 
-|**FG Sources**
+|**FG Inputs**
 |None
 
 |**Settings**

@@ -15,7 +15,7 @@
 |**Upscaler Inputs**
 |FSR2
 
-|**FG Sources**
+|**FG Inputs**
 |OptiFG
 
 |**Settings**

@@ -15,7 +15,7 @@
 |**Upscaler Inputs**
 |DLSS, FSR3
 
-|**FG Sources**
+|**FG Inputs**
 |DLSSG via Streamline (unavailable on Microsoft Store version)
 
 |**Settings**

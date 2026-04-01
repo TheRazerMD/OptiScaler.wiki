@@ -15,7 +15,7 @@
 |**Upscaler Inputs**
 |DLSS (Nvidia only), FSR3.1, XeSS
 
-|**FG Sources**
+|**FG Inputs**
 |None (use the game's native FSR 3.1 FG in-game instead of OptiScaler)
 
 |**Settings**

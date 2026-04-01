@@ -15,7 +15,7 @@
 |**Upscaler Inputs**
 |DLSS
 
-|**FG Sources**
+|**FG Inputs**
 |OptiFG, Nukem's DLSSG
 
 |**Settings**

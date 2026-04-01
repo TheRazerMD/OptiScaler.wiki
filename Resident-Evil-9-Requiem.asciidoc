@@ -15,7 +15,7 @@
 |**Upscaler Inputs**
 |DLSS + DLSS FG, FSR3.1 + FSR FG
 
-|**FG Sources**
+|**FG Inputs**
 a|
 * DLSSG via SL -> FSR-FG/XeFG
 * FSR3.1 FG -> FSR-FG/XeFG

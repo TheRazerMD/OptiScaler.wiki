@@ -15,7 +15,7 @@
 |**Upscaler Inputs**
 |FSR3.1/4, DLSS (not showing)
 
-|**FG Sources**
+|**FG Inputs**
 a|
 * With below commands added to Engine.ini
 ** DLSSG via SL -> FSR-FG/XeFG

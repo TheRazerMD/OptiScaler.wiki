@@ -19,7 +19,7 @@
 |-
 
 |**FG-Settings**
-a|* FG Source: DLSSG via Streamline / FSR 3.1 FG
+a|* FG Input: DLSSG via Streamline / FSR 3.1 FG
 * FG Output: XeFG
 * Enable NVIDIA Reflex in game settings for XeLL/AL2 injection
 

@@ -1,5 +1,5 @@
 ## Table of Contents
-* [**FG Source**](#fg-source---the-native-fg-which-the-game-supports)  
+* [**FG Input**](#fg-input---the-native-fg-which-the-game-supports)  
 * [**FG Output**](#fg-output---what-you-select-in-optiscaler-and-want-to-use)  
 * [**Example use cases**](#example-use-cases) 
 * [**XeFG requirements**](#xefg-requirements)  
@@ -7,11 +7,11 @@
 
 ---
 
-# FG Source and FG Output
+# FG Input and FG Output
 
 With the release of OptiScaler 0.9, the FG section has received a major rewrite/revamp in order to expand support for different tech. This section will try explaining each setting and recommended use cases.  
 
-**_Both FG Source and FG Output now must be selected in order for FG to work!_**  
+**_Both FG Input and FG Output now must be selected in order for FG to work!_**  
   
 _It's required to **Save INI** and **restart the game** as FG options don't apply realtime!_  
   
@@ -20,19 +20,19 @@ _It's required to **Save INI** and **restart the game** as FG options don't appl
 
 > [!NOTE]
 > * Added enable/disable **FG shortcut key** - default is **`End`** _(customisable, Keybinds in Overlay, `FGShortcutKey` in INI)_
-> * _Some options aren't supported and may be implemented down the line (e.g. XeFG as FG Source, DLSSG as FG Output)_
+> * _Some options aren't supported and may be implemented down the line (e.g. XeFG as FG Input, DLSSG as FG Output)_
 > * _**OptiScaler now comes bundled with latest Fakenvapi and Nukems dlssg-to-fsr3**_
 
 ![FGsource_and_output](https://github.com/user-attachments/assets/ffb5854d-2379-41c6-9be5-9bfd14e692eb)
 
 ---
 
-## FG Source - the native FG which the game supports
+## FG Input - the native FG which the game supports
 
 ![FGSources](https://github.com/user-attachments/assets/df5ca519-5b5a-4831-9068-22d3925736ab)
 
 > [!TIP]
-> * **DLSSG via SL** FG Source is _**recommended**_, then **FSR-FG/Nukems** and ultimately **OptiFG/Upscaler** as a final resort
+> * **DLSSG via SL** FG Input is _**recommended**_, then **FSR-FG/Nukems** and ultimately **OptiFG/Upscaler** as a final resort
 > * _Always best to use native FG inputs if the game already supports FG!_
 > * _OptiFG/Upscaler should only be used for games without any FG support_
 > * _**DLSS-FG will be greyed out in game options unless you select DLSSG via SL or Nukems! Shows on next boot after saving the INI!**_
@@ -50,7 +50,7 @@ _It's required to **Save INI** and **restart the game** as FG options don't appl
   * _Selecting automatically locks FG Output to FSR3-FG via Nukem's_
  * Requires _**DLSS FG activated in-game**_
 
-### **FSR 3.1/FSR3.0 FG Sources**
+### **FSR 3.1/FSR3.0 FG Inputs**
 * Also a new addition in Opti 0.9 for games that have native FSR3.1/FSR3.0 FG
 * Requires **_FSR-FG enabled in game settings_** and then _**tick (FG) Active in Opti's overlay**_
 
@@ -72,8 +72,8 @@ _It's required to **Save INI** and **restart the game** as FG options don't appl
 ![FGOutputs](https://github.com/user-attachments/assets/f2bdd549-f0b3-4d2b-b91c-76fdf387d1aa)
 
 ### FSR3-FG via Nukem's
-* **Reserved for Nukem's DLSSG FG Source**
-  * _Selecting automatically locks FG Source to Nukem's DLSSG_
+* **Reserved for Nukem's DLSSG FG Input**
+  * _Selecting automatically locks FG Input to Nukem's DLSSG_
 
 ### FSR FG
 * Depending on your GPU, activates either FSR4-FG or FSR3-FG
@@ -92,7 +92,7 @@ _It's required to **Save INI** and **restart the game** as FG options don't appl
 * **Cyberpunk 2077** - DLSSG via SL -> XeFG/FSR-FG (or Nukems)
 * **The Last of Us Part II** - DLSSG via SL -> XeFG
 * **Lies of P** - FSR 3.1 FG -> FSR-FG/XeFG
-  * Latest version of the game has FSR 3.1 FG which works well as an FG Source  
+  * Latest version of the game has FSR 3.1 FG which works well as an FG Input  
 
 * **STAR WARS Jedi: Survivor** - DLSSG via SL -> FSR-FG/XeFG (Nukems works too)
 * **Warhammer 40,000: Darktide** - DLSSG via SL -> XeFG
@@ -149,7 +149,7 @@ _It's required to **Save INI** and **restart the game** as FG options don't appl
 
 * For Unreal Engine games, **in-game XeSS is not a valid upscaler input!** (no depth provided by the XeSS UE plugin)  
 
-* For Unreal Engine games, when trying to use **OptiFG(Upscaler) FG Source with DLSS inputs selected in-game**, please **disable dilated motion vectors**
+* For Unreal Engine games, when trying to use **OptiFG(Upscaler) FG Input with DLSS inputs selected in-game**, please **disable dilated motion vectors**
   * To locate the game's `Engine.ini`, the easiest way is to go to **PCGW** and look at the **`Configuration file(s) location`** section.
     * **Example** - for Clair Obscur Expedition 33, it's located in `%LOCALAPPDATA%\Sandfall\Saved\Config\Windows`, create if missing
     * **Example** - for Witchfire, `%LOCALAPPDATA%\Witchfire\Saved\Config\WindowsNoEditor`

@@ -15,7 +15,7 @@
 |**Upscaler Inputs**
 |DLSS, FSR3.1
 
-|**FG Sources**
+|**FG Inputs**
 |-
 
 |**Settings**

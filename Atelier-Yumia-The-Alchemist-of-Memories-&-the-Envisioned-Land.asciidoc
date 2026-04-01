@@ -15,7 +15,7 @@
 |**Upscaler Inputs**
 |XeSS
 
-|**FG Sources**
+|**FG Inputs**
 |OptiFG
 
 |**Settings**

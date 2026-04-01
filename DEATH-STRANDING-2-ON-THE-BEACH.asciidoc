@@ -15,7 +15,7 @@
 |**Upscaler Inputs**
 |DLSS, FSR 3.1, XeSS
 
-|**FG Sources**
+|**FG Inputs**
 a|
 * DLSSG via SL -> XeFG/FSR-FG
 ** Devs are currently feeding trash inputs into the DLSS-FG HUDless, so only XeFG and FSR4-FG are useable

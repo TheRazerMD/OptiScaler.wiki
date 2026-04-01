@@ -15,7 +15,7 @@
 |**Upscaler Inputs**
 |DLSS (Vulkan/DX12), FSR2 (DX12 only)
 
-|**FG Sources**
+|**FG Inputs**
 |OptiFG (DX12 only)
 
 |**Settings**

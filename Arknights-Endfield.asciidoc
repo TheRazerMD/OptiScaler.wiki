@@ -15,7 +15,7 @@
 |**Upscaler Inputs**
 |DLSS
 
-|**FG Sources**
+|**FG Inputs**
 |Nukem's DLSSG (Vulkan)
 
 |**Settings**

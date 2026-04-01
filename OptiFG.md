@@ -37,9 +37,9 @@
 > **0.** Before starting with OptiFG, please check the [OptiFG HUDFix incompatible games list](https://github.com/optiscaler/OptiScaler/wiki/Hudfix-incompatible) where OptiFG won't work properly, meaning there will be HUD ghosting or just duplicated frames.  
 > * For FSR3-FG, you can also use the [old guide](#2-after-selecting-the-desired-upscaler-in-opti-overlay-enable-fg-active-and-fg-debug-view) on the bottom of the page **_after Step 1_**
 
-### **1.** To enable **OptiFG**, you need to set both `FG Source` and `FG Output`  
+### **1.** To enable **OptiFG**, you need to set both `FG Input` and `FG Output`  
 
-* Either set it in the OptiScaler overlay by modifying **FG Source** and **FG Output**, press **Save INI** and restart the game
+* Either set it in the OptiScaler overlay by modifying **FG Input** and **FG Output**, press **Save INI** and restart the game
   * Output can be FSR-FG or XeFG
 
 ![optifg overlay](https://github.com/user-attachments/assets/df0078e9-de30-457b-a75d-14609f07939b)

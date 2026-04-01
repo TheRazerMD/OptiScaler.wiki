@@ -35,7 +35,7 @@ a|
 * **How to use XeFG properly**
 ** Rename `sl.common.dll` to something like `*sl.common.dll.bak*` - this will disable Streamline (and DLSS)
 ** Use *FSR 3.1 in game settings* (which you can convert to DLSS in Opti Overlay if Nvidia)
-** Set *FG Source* to `FSR3.1 FG` and *FG Output* to `XeFG` in Opti Overlay, press *Save INI*
+** Set *FG Input* to `FSR3.1 FG` and *FG Output* to `XeFG` in Opti Overlay, press *Save INI*
 ** **Enable Frame Generation in game settings** and **restart the game**
 
 ---

@@ -15,7 +15,7 @@
 |**Upscaler Inputs**
 |DLSS, XeSS, FSR3.1/4
 
-|**FG Sources**
+|**FG Inputs**
 a|
 * DLSSG via Streamline (Use https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS and DLSS-FG inputs without spoofing.)
 * None (if you want to use native implementations like XeFG on Intel and FSR FG on AMD)

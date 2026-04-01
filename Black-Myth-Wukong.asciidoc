@@ -15,7 +15,7 @@
 |**Upscaler Inputs**
 |DLSS, FSR3, FSR4 (check below), XeSS
 
-|**FG Sources**|
+|**FG Inputs**|
 DLSSG via Streamline
 
 |**Settings**

@@ -15,7 +15,7 @@
 |**Upscaler Inputs**
 |DLSS, FSR3.1 (AMD only), XeSS (Intel only)
 
-|**FG Sources**
+|**FG Inputs**
 a|
 * Nukems
 * DLSSG via Streamline -> XeFG

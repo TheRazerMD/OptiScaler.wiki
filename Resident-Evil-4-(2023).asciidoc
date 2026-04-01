@@ -15,7 +15,7 @@
 |**Upscaler Inputs**
 |DLSS, XeSS (read notes), _in-game FSR2 is not useable_
 
-|**FG Sources**
+|**FG Inputs**
 |None
 
 |**Settings**
