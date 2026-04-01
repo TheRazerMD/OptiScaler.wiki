@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9-pre12
+|0.9
 
 |**Filename**
 |`dxgi.dll`
@@ -50,7 +50,7 @@ a|
 
 ---
 
-* _Set `Dxgi=false` if on *AMD/Intel* as SL Spoof already unlocks everything DLSS related (autoapplied in 0.9-pre10)_
+* _Set `Dxgi=false` if on *AMD/Intel* as SL Spoof already unlocks everything DLSS related (autoapplied in 0.9)_
 
 |**Reported By**
 |TheRazerMD

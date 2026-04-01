@@ -2,7 +2,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|Optiscaler_0.9.0-pre11 (20260311)_RC4.5
+|Optiscaler_0.9 (20260311)_RC4.5
 
 |**Filename**
 |winmm.dll

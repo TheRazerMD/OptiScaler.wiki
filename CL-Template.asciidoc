@@ -42,7 +42,7 @@ a|
 a|
 .For example:
 * v0.7.9
-* v0.9-preXX
+* v0.9
 
 |**Filename**
 a|

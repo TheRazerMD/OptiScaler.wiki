@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|OptiScaler_0.7.9-RC3, 0.9-pre5
+|OptiScaler_0.7.9-RC3, 0.9
 
 |**Filename**
 |`dxgi.dll`, `winmm.dll`

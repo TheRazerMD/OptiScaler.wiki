@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.9-pre4, 0.9-pre5
+|0.9, 0.9
 
 |**Filename**
 |`dxgi.dll`, `version.dll`, `dbghelp.dll`, `winmm.dll`
