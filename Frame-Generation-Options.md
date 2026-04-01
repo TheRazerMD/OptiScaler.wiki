@@ -110,6 +110,8 @@ _It's required to **Save INI** and **restart the game** as FG options don't appl
 
 * XeFG **doesn't support Vulkan!**  
 
+* XeFG **doesn't support HDR16 (FP16 HDR) nor scRGB!** XeFG **ONLY supports HDR10!**
+
 * **Do not use RTSS with Reflex injection when using XeFG!**
   * For optimal compatibility, also **enable Use MS Detours API hooking** in RTSS Setup/Settings
 
