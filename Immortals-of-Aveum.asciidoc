@@ -1,34 +1,33 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.7.9
+|0.9
 
 |**Filename**
 |`d3d12.dll`
 
 |**OS**
-|-
+|W11 24H2
 
 |**GPU**
-|-
+|RX 9070 XT
 
 |**Upscaler Inputs**
 |DLSS, FSR3
 
-|**Settings**
-|-
-
-|**FG-Settings**
-|-
+|**FG Inputs**
+|DLSSG via Streamline
 
 |**Known Issues**
 a|
-* Game has some signature verification checks which block OptiScaler from loading successfully
-* **Workaround** - use OptiScaler as `d3d12.dll`
-* Nukem might cause crashes in Chapter 12 during a specific, unskippable cutscene, regardless of the settings - remove Opti to progress, or use 0.9 with DLSSG SL inputs (might work better)
+* Install OptiScaler as `d3d12.dll` to bypass the game's signature verification checks, which can block OptiScaler from loading.
+* Loaded upscaler is often reset when loading a new level and must be reselected.
+* DLSS inputs are needed for correct rendering with Nukem's DLSSG.
+* DLSSG via Streamline inputs are preferred as Nukem's DLSSG crashes in Chapter 12 during a specific, unskippable cutscene, regardless of the settings.
 
 |**Notes**
-|-
+a|
+* Use https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS and DLSS-FG inputs without spoofing.
 
 |**Reported By**
 |-
