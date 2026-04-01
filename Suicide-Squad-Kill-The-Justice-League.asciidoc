@@ -1,6 +1,6 @@
 [cols="1,1"]
 |===
-|**Version**
+|**Last Tested Version**
 |Optiscaler 0.7.7-pre7
 
 |**Filename**

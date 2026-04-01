@@ -1,6 +1,6 @@
 [cols="1,1"]
 |===
-|**Version**
+|**Last Tested Version**
 |OptiScaler 0.7.8
 
 |**Filename**

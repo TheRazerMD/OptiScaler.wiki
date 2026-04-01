@@ -1,6 +1,6 @@
 [cols="1,1"]
 |===
-|**Version**
+|**Last Tested Version**
 |0.9
 
 |**Filename**
@@ -33,7 +33,7 @@
 
 [cols="1,1"]
 |===
-|**Version**
+|**Last Tested Version**
 |0.7
 
 |**Filename**
