@@ -23,13 +23,13 @@ _It's required to **Save INI** and **restart the game** as FG options don't appl
 > * _Some options aren't supported and may be implemented down the line (e.g. XeFG as FG Input, DLSSG as FG Output)_
 > * _**OptiScaler now comes bundled with latest Fakenvapi and Nukems dlssg-to-fsr3**_
 
-![FGsource_and_output](https://github.com/user-attachments/assets/ffb5854d-2379-41c6-9be5-9bfd14e692eb)
+![FGinput_and_output](https://github.com/user-attachments/assets/13056e36-0ca1-4606-b3f7-74f4035f4193)
 
 ---
 
 ## FG Input - the native FG which the game supports
 
-![FGSources](https://github.com/user-attachments/assets/df5ca519-5b5a-4831-9068-22d3925736ab)
+![FGInputs](https://github.com/user-attachments/assets/38627a59-809d-4b78-9f1d-0b8c1e23615f)
 
 > [!TIP]
 > * **DLSSG via SL** FG Input is _**recommended**_, then **FSR-FG/Nukems** and ultimately **OptiFG/Upscaler** as a final resort
@@ -69,7 +69,7 @@ _It's required to **Save INI** and **restart the game** as FG options don't appl
 
 ## FG Output - what you select in OptiScaler and want to use
 
-![FGOutputs](https://github.com/user-attachments/assets/f2bdd549-f0b3-4d2b-b91c-76fdf387d1aa)
+![FGOutputs](https://github.com/user-attachments/assets/4cb47e0c-b7f6-4722-afd0-e8640ff03199)
 
 ### FSR3-FG via Nukem's
 * **Reserved for Nukem's DLSSG FG Input**
