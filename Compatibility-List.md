@@ -91,7 +91,7 @@
 [Ghostrunner](Ghostrunner)  
 [Ghostrunner 2](Ghostrunner-2)  
 [God of War (2018)](God-of-War-2018)  
-[God of War Ragnarök](God-of-War-Ragnarok)  
+[God of War Ragnarok](God-of-War-Ragnarok)  
 [Gotham Knights](Gotham-Knights)   
 [Grand Theft Auto: San Andreas - The Definitive Edition](Grand-Theft-Auto-San-Andreas-‐-Definitive-Edition)  
 [Grand Theft Auto: Vice City - The Definitive Edition](Grand-Theft-Auto-Vice-City-‐-Definitive-Edition)  
