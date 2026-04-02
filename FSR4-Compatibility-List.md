@@ -159,7 +159,7 @@ TEMPLATE FOR NEW ENTRIES
 | A Quiet Place: The Road Ahead | ✔️  | ✅ |  DLSS | **Officially supported game**. Use OptiScaler as `winmm.dll`. | [1](https://github.com/user-attachments/assets/565ba961-fbf5-4542-8787-76b8b0e9823b) <br>🐧[1](https://github.com/user-attachments/assets/d26b051b-aaac-48ea-a91c-f08d63ac90c2) |
 | Arcadegeddon | ✔️ | | DLSS, XeSS | Free online co-op game, no anticheat | [1](https://github.com/user-attachments/assets/782e2869-b7d6-490b-a70a-871fe5f74675) [2](https://github.com/user-attachments/assets/373a887d-ab8c-4f07-87bb-af322bd74b44)|
 | Ark: Survival Ascended |  ✔️  |  | DLSS | **Officially supported game**. FG doesn’t work. | [1](https://github.com/user-attachments/assets/4bd67cd4-9559-400e-b67d-6be8a32a9c1d) |  
-| [Arknights: Endfield](Arknights-Endfield) | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/bdecd152-aef0-45f6-90b8-d7e97db64087) |  
+| [Arknights: Endfield](Arknights-Endfield) | ✔️ |  | DLSS | **Online game, use at your own risk!** | [1](https://github.com/user-attachments/assets/bdecd152-aef0-45f6-90b8-d7e97db64087) |  
 | Armatus (demo) | ✔️ |  | FSR3.1 |  | [1](https://github.com/user-attachments/assets/78913aee-7bfa-4295-9518-7909fdfb4fea) |
 | Arons Adventure | ✔️ |  | DLSS, FSR2 | | [1](https://github.com/user-attachments/assets/d1116d3b-61e4-4a31-bd66-7010c555e6d4) |
 | Ashgard : Infinity Mask | ✔️ | | DLSS, FSR3.1, XESS | | [1](https://github.com/user-attachments/assets/3e58b6ad-24f6-49fe-9e26-c1188a0fe352) [2](https://github.com/user-attachments/assets/b40d21f3-7abe-4d3b-975a-e7d707e4fd5c) |
