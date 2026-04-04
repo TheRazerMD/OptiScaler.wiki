@@ -16,14 +16,12 @@
 |DLSS, FSR3.1/4
 
 |**FG Inputs**
-|OptiFG, DLSSG via Streamline, FSR 3.1 FG
+|FSR 3.1 FG, OptiFG, DLSSG via Streamline
 
 |**Known Issues**
 a|
-* Intel cards *cannot play the game* as the game doesn't support it.
-* OptiFG is currently the only FG input capable of *removing HUD ghosting*.
-** DLSSG via Streamline inputs don't provide a HUDless resource.
-** FSR 3.1 FG inputs interpolate only the center of the screen. To interpolate everything (including HUD), enable `Disable HUDless` under `Advanced FG Settings`.
+* The game *does not support* Intel cards.
+* DLSSG via Streamline inputs don't provide a HUDless resource. FSR 3.1 FG inputs are recommended.
 ** *To configure OptiFG:*
 . Enable `HUDFix` and set `Limit` to 2.
 . Enable `Immediate Capture`.
