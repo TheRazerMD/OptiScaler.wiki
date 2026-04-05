@@ -125,12 +125,12 @@
 >  ### This is `NOT` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **565**  
+> **Working** :muscle: – **566**  
 > **Not working** :skull: – **5**  
 > 
 > _**ATM the only FSR4 games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 01 April 2026_
+> _Last updated – 05 April 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -169,7 +169,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Assassin’s Creed Mirage](Assassins-Creed-Mirage) | ✔️ |  | DLSS, XeSS, FSR3.1 | Recommended to disable spoofing, use FSR/XeSS inputs + native XeFG (requires updating XeSS files to latest 2.1 SDK, latest Opti already ships with them) | [1](https://github.com/user-attachments/assets/91fa1ece-3376-453e-9897-3defb2a45bb3) [2](https://github.com/user-attachments/assets/0b115930-9aa7-421e-9d47-c4d2687f5db4) [3](https://github.com/user-attachments/assets/8c35ac1e-2036-4e65-a552-392e776d09c3) |
 | [Assassin’s Creed Shadows](Assassins-Creed-Shadows) | ✔️ |  | DLSS, FSR 3.1, XeSS |  **Officially supported game**. Need to disable Ubisoft overlay. Click on your profile in the Ubisoft app, than settings, interface and uncheck `Enable overlay in the compatible games`. DLSS inputs and [Nukem’s](Nukem's-dlssg‐to‐fsr3) FG works without issues. Don’t use HDR, it causes extreme ghosting. | [1](https://github.com/user-attachments/assets/8917fa89-cb67-4e6e-9b96-402301c7ff89) |
 | Assetto Corsa Competizione | ✔️ | ✅ | DLSS | Use `-dx12` to force Dx12 mode, default DX11 mode also works |  [1](https://github.com/user-attachments/assets/6e6c391d-4971-4c6d-b692-c3d91a58aa1b) [2](https://github.com/user-attachments/assets/25eff92c-505f-4068-96c7-a15e30bcd5ab) <br>🐧[1](https://github.com/user-attachments/assets/bf621b61-704a-437f-8773-e316aea8d81f) |
-| Assetto Corsa EVO | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/6f440340-b829-4502-b982-06467f37b35b) |
+| Assetto Corsa EVO | ✔️ |  | DLSS, FSR3 |  | [1](https://github.com/user-attachments/assets/5648875d-a850-47a1-b552-f9c39035659b) [2](https://github.com/user-attachments/assets/340e8c05-bf4d-4dc9-b211-7bc24d67feab) [3](https://github.com/user-attachments/assets/6f440340-b829-4502-b982-06467f37b35b) |
 | [Assetto Corsa Rally](Assetto-Corsa-Rally) | ✔️ |  | DLSS, XeSS, FSR3.1 | FSR3.1 inputs require Engine.ini command to stop crashing, check [Compatibility entry](Assetto-Corsa-Rally) | [1](https://github.com/user-attachments/assets/a224f024-2556-4827-8785-46f861ac43f7) [2](https://github.com/user-attachments/assets/d857c027-0bb5-4e5d-bee8-28caee60344b) [3](https://github.com/user-attachments/assets/46311d02-62d5-4689-8ef5-288037b60cb0) |
 | [Asterigos: Curse of the Stars](Asterigos-Curse-of-the-Stars) | ✔️ | ✅ | FSR2 | FSR quality setting needs to be changed in-game for Optiscaler to detect FSR2 input | [1](https://github.com/user-attachments/assets/beb98e3a-b9f7-47e2-a06a-0e6c5cebb7f5) [2](https://github.com/user-attachments/assets/ff7e5621-c3cf-47e0-8c53-8df344c4a7d6) [3](https://github.com/user-attachments/assets/130cdc96-56d7-4fe3-9267-db32121ed72b) <br>🐧[1](https://github.com/user-attachments/assets/ceebbada-ce42-4cff-865c-672a4f13c7eb) |
 | Astrobotanica | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/957b5bc8-60fc-4e80-8664-55aefb3fc823) [2](https://github.com/user-attachments/assets/293daee0-11c4-45c9-b4ae-2d959580ec68)|
@@ -210,6 +210,7 @@ TEMPLATE FOR NEW ENTRIES
 | Capes | ✔️ |  | DLSS | Create a shortcut and add a `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/af1a8338-3772-435f-b0fd-66edf7906af9)|
 | Car Dealer Simulator | ✔️ | | FSR, DLSS | Create a shortcut and add a `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/5daaf8b5-a20e-4395-b8a3-91051984971d)|
 | [Caravan SandWitch](Caravan-Sandwitch) | ✔️ | ✅ | FSR3.1 | Crashes without FSR3.1 [Unreal Engine Tweaks](Unreal-Engine-Tweaks) | 🐧[1](https://github.com/user-attachments/assets/5228d065-4ce0-4772-a95c-6f2eb60d1031) |
+| Carmageddon: Rogue Shift | ✔️ | | DLSS, FSR3.1, XeSS |  | [1](https://github.com/user-attachments/assets/607e395a-908e-4e21-83b0-0d9fd15ea5b2) [2](https://github.com/user-attachments/assets/094aecaf-2098-4f83-a4b4-4fdafb3667fe) [3](https://github.com/user-attachments/assets/31ecaf9c-c67c-4aef-ac69-1c24d51ac7e5) |
 | Celestial Empire | ✔️ | | DLSS, FSR3.1 | FSR crashes without [Unreal Engine Tweaks](Unreal-Engine-Tweaks). Engine.ini must be created in `AppData\Local\CelestialEmpire` `Saved\Config\Windows\` and made read-only| [1](https://github.com/user-attachments/assets/58d94c8f-d442-4ed5-811c-b6b9985c82fa) [2](https://github.com/user-attachments/assets/66650cae-3c49-4087-b7ea-3f7e9e5783a3)|
 | Chernobylite | ✔️ |  | DLSS | Run with `-dx12` launch option | [1](https://github.com/user-attachments/assets/a7c54e74-3f68-4280-87d6-0f9646490efc)|
 | Chernobylite 2: Exclusion Zone | ✔️ | | DLSS, FSR3.1, XeSS | Cinematic Reflections can cause sparkling artifacts on some surfaces, reduce to Ultra or lower setting | [1](https://github.com/user-attachments/assets/2b549a77-337c-4c96-978c-5faab88b72ac) [2](https://github.com/user-attachments/assets/fd69f319-b79d-4165-8ec1-5dc13405798c)|
@@ -582,7 +583,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Starfield](Starfield) |  ✔️  | ✅ | DLSS  | | [1](https://github.com/user-attachments/assets/cb33af99-56a6-4c18-991a-ed5a6ff3564d) <br>🐧[1](https://github.com/user-attachments/assets/0e8cd439-d6e5-416f-88af-11b40a36b538) |
 | Star Overdrive | ✔️ | ✅ | FSR3,DLSS | | [1](https://github.com/user-attachments/assets/fdb8ef53-7277-4ac2-b634-749d8b4483cd) <br>🐧[1](https://github.com/user-attachments/assets/16f72d94-9d80-4718-8745-1d49b26e0a08) |
 | [STAR WARS Jedi: Survivor](STAR-WARS-Jedi-Survivor) | ✔️  | ✅ | DLSS | Run in Fullscreen Windowed mode. May need to restart the game for DLSS toggle to function. | [1](https://github.com/user-attachments/assets/b5224b76-a86e-493f-8504-cf51a47fa3b3) <br>🐧[1](https://github.com/user-attachments/assets/ea7e8b65-be85-4323-b284-2a19adce66aa)|
-| [Star Wars Outlaws](Star-Wars-Outlaws) |  ✔️  | ✅ |  | **Officially supported game** (Whitelist not supported in the not updated demo due to FSR3.0 still). | 🐧[1](https://github.com/user-attachments/assets/f880beca-ea9a-40b7-8c62-c85636c6ce15) |
+| [Star Wars Outlaws](Star-Wars-Outlaws) | ✔️ | ✅ |  | **Officially supported game** (Whitelist not supported in the outdated demo due to FSR3.0 still). | [1](https://github.com/user-attachments/assets/2e7659a5-4521-4544-b7d4-9b8ae463ea93) [2](https://github.com/user-attachments/assets/7eb49135-616e-4989-a997-d36b70a1c270) [3](https://github.com/user-attachments/assets/4e31d7d6-a92b-4b0c-8293-5c0221d4c98e) <br>🐧[1](https://github.com/user-attachments/assets/f880beca-ea9a-40b7-8c62-c85636c6ce15) |
 | Stay in the Light | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/340d12d0-d5f9-40fc-a938-4b48486a7cb0)|
 | Steel Seed | ✔️ |  | DLSS, FSR3, XeSS | **Officially supported game**. Use DLSS input for best results. | [1](https://github.com/user-attachments/assets/700408f4-2c5b-432b-a4ee-23b6f5c09e90)|
 | Steelrising | ✔️ | ✅ | FSR, DLSS | [Non-Linear sRGB Input](#Image-Quality) required to avoid ghosting. | [1](https://github.com/user-attachments/assets/fc1eb79e-dd09-487d-b0b6-d1374777f78c) <br>🐧[1](https://github.com/user-attachments/assets/58491a48-37e3-4c5a-bb80-1ec160ecb5aa) |
