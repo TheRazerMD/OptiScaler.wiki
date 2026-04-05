@@ -29,6 +29,7 @@ a|
 a|
 * Nukems mod not feeling correctly paced - disable in-game Sharpness as it seems to be included in the HUDless
 * Game seems to force extra sharpness depending on the upscaler preset - DLAA/Native AA no sharpening, Quality and below are full of it
+* Disable motion blur as it may cause ghosting/blur artifacts around the character.
 
 |**Notes**
 a|
