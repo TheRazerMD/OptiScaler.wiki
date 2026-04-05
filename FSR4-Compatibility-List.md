@@ -23,12 +23,19 @@
 >  
 > </details>  
 
-### FSR4 DLL Autolocating
+### RDNA4 Detection and FSR4 DLL Autolocating
 > [!NOTE]
+> <details>
+>  <summary><b>Click here for more info</b></summary>  
+>  
+> FSR4 will be automatically enabled when OptiScaler detects an RDNA4 card.  
+> If detection fails, FSR4 can be manually enabled by setting `Fsr4Update=true` in OptiScaler.ini file.
+>
 > OptiScaler will try to automatically locate `amdxcffx64.dll` from Windows folder. If it fails, you’ll need to search for `amdxcffx64.dll` in your `Windows` folder or download it from below and copy it next to OptiScaler.  
 > * [**FSR 4.0.1 – 1.0.0.40394**](https://github.com/user-attachments/files/19853595/FSR4.0.1_1.0.0.40394.zip)  
 > * [FSR 4.0.0 – 1.0.0.39849](https://github.com/user-attachments/files/20740129/FSR.4.0.0.-.1.0.0.39849.zip)  
-
+>  
+> </details>  
 ---
 
 ### FSR4 Linux Setup
@@ -58,11 +65,6 @@
 > [!NOTE]  
 > [**PotatoOfDoom**](https://github.com/PotatoOfDoom) added experimental support for updating the DirectX 12 Agility SDK which should **help games crashing on Windows 10 with FSR4**.  
 > To make it work, copy `D3D12_Optiscaler` folder from OptiScaler archive to games exe folder and set `FsrAgilitySDKUpgrade=true` in **OptiScaler.ini**
-
-### RDNA4 Detection
-> [!NOTE]  
-> FSR4 will be automatically enabled when OptiScaler detects an RDNA4 card.  
-> If detection fails, FSR4 can be manually enabled by setting `Fsr4Update=true` in OptiScaler.ini file.
 
 ### Image Quality
 > [!NOTE]  
