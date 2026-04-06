@@ -21,12 +21,18 @@
 |**Known Issues**
 a|
 * The game *does not support* Intel cards.
-* DLSSG via Streamline inputs don't provide a HUDless resource. FSR 3.1 FG inputs are recommended.
-** *To configure OptiFG:*
+* DLSSG via Streamline inputs don't provide a HUDless resource _(ghosting HUD, but XeFG can deal with it best, FSR4-FG also to a lesser degree)._ 
+* *FSR 3.1 FG inputs are now recommended* as Game Update 1.02 has fixed FSR-FG HUDless resource.
+** _They're properly tagging just the HUD/UI now._
+
+---
+
+* *If you want to use OptiFG, to configure properly:*
 . Enable `HUDFix` and set `Limit` to 2.
 . Enable `Immediate Capture`.
-. Use an upscaler preset lower than DLAA/Native AA.
-*** Disable FG in-game before selecting OptiFG to avoid *black screens*.
+. Use an upscaler preset *_lower_* than DLAA/Native AA.
+** Disable FG in-game before selecting OptiFG to avoid *black screens*.
+
 |**Notes**
 a|
 * While FSR inputs have maximum forced sharpness, DLSS inputs do not.
