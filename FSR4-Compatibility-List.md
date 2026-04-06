@@ -125,12 +125,12 @@
 >  ### This is `NOT` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **566**  
+> **Working** :muscle: – **572**  
 > **Not working** :skull: – **5**  
 > 
 > _**ATM the only FSR4 games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 05 April 2026_
+> _Last updated – 06 April 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -236,7 +236,8 @@ TEMPLATE FOR NEW ENTRIES
 | Crysis Remastered | ✔️ | ✅ | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/4ac94e13-eb44-468a-8545-331ac3d709ca) [2](https://github.com/user-attachments/assets/af4b8d79-e8f3-4b47-b4f5-8869cdb223b2) <br>🐧[1](https://github.com/user-attachments/assets/a0196327-c582-438c-a927-e0f221b8a2cb) |
 | Crysis 2 Remastered | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/5d7bcb18-cd7a-4bf4-9b94-f7140c92d50b) [2](https://github.com/user-attachments/assets/9cad3a53-bf6e-48b8-b3d5-27bb763196a4) |
 | [Crysis 3 Remastered](Crysis-3-Remastered) | ✔️ |  | DLSS | **Dx11 game**, use FSR3 w/Dx12. | [1](https://github.com/user-attachments/assets/3a411e35-874d-4ef5-92be-36238b04a087) |
-| Cursed Deal | ✔️| | DLSS, FSR3.1 | online co-op or solo with AI bots | [1](https://github.com/user-attachments/assets/7e57db94-448c-4ccb-bfcf-8bf4113cd534)|
+| Cthulhu: The Cosmic Abyss | ✔️ |  | DLSS, FSR3.1 |  | [1](https://github.com/user-attachments/assets/b2c53cb1-2ba3-40ad-894e-0f57d35b4c95) |
+| Cursed Deal | ✔️| | DLSS, FSR3.1 |  | [1](https://github.com/user-attachments/assets/7e57db94-448c-4ccb-bfcf-8bf4113cd534)|
 | [Cyberpunk 2077](Cyberpunk-2077) |  ✔️ | ✅ | DLSS, FSR3, FSR3.1/4, XeSS  | **Officially supported game**. On Windows 10, [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10) is required. If FSR3 inputs aren’t working, use XeSS inputs. FSR4 in-game is a preset that can be exposed in-game from game ini when using Opti, regardless of the GPU hardware. It’s using FFX inputs (FSR3.1) – can also be used as an upscaler input for FSR3.1/XeSS/FSR4. | [1](https://github.com/user-attachments/assets/1fdb323e-7979-4338-a51b-53e8fa45347c) <br>🐧[1](https://github.com/user-attachments/assets/d1f01314-78aa-495a-8c40-2a5735e9e23a)|
 | Daemon x Machina Titanic Scion | ✔️ | | DLSS | Use [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker if present | [1](https://github.com/user-attachments/assets/9398300e-5059-4820-baa8-57f3c3139ffe) [2](https://github.com/user-attachments/assets/be17aa1f-47e7-4c2d-84f7-2ce4e28550c1) |
 | Dakar Desert Rally | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/bea14cc6-6766-4587-b8f3-8c442cf32517) |
@@ -453,6 +454,7 @@ TEMPLATE FOR NEW ENTRIES
 | Microsoft Flight Simulator 2024 | ✔️ |  | DLSS |  Tested with Windows 11 | [1](https://github.com/user-attachments/assets/0b87c97a-a21a-4b3f-b5ed-c6d618d6b02c) |
 | MindsEye | ✔️ |  | FSR, DLSS, XeSS |  **Officially supported game**. ATM ships an unsigned `ffx.dll` which breaks FSR4 driver toggle – replace with Prebuilt Signed one. | [1](https://github.com/user-attachments/assets/c2704807-c540-4321-a83f-59c99e9d282b) [2](https://github.com/user-attachments/assets/d41edbb9-6807-48ce-9937-a81a0ddcc36f) |
 | [Minecraft RTX](Minecraft-RTX) | ✔️  | ⛔ | DLSS  | Won’t work on Linux since its a UWP game, and Wine does not have support for UWP. | [1](https://github.com/user-attachments/assets/72ebc1d0-cea1-400f-ab17-b9d6afdc6a97) [2](https://github.com/user-attachments/assets/d77f53c9-65c3-49de-aea5-0d754bb75e46) |
+| MINOS Demo | ✔️ |  | DLSS, XeSS | Set `Dxgi=false` in `OptiScaler.ini` and use XeSS inputs. | [1](https://github.com/user-attachments/assets/d9edc809-1609-4bd3-9501-32912cd79a90) |
 | [Monster Hunter Rise](Monster-Hunter-Rise) | ✔️ |  | DLSS | Read the [compatibility entry](https://github.com/optiscaler/OptiScaler/wiki/Monster-Hunter-Rise). | [1](https://github.com/user-attachments/assets/438842fa-c1f3-4ced-bfa5-c03514ebd04a) [2](https://github.com/user-attachments/assets/95e0eb92-6f3a-44eb-8e0b-ec464bb10344)|
 | [Monster Hunter Stories 3: Twisted Reflection](Monster-Hunter-Stories-3-Twisted-Reflection) | ✔️ |  | DLSS, FSR3.1 | Read the [compatibility entry](https://github.com/optiscaler/OptiScaler/wiki/Monster-Hunter-Stories-3-Twisted-Reflection). | [1](https://github.com/user-attachments/assets/243a0b17-6fab-4d4a-ab65-372cd6b02d88) [2](https://github.com/user-attachments/assets/028ed5d4-d6da-459c-a030-8b76d3c8a4eb)|
 | [Monster Hunter Wilds](Monster-Hunter-Wilds) | ✔️ | ✅ | DLSS, FSR, XeSS | **Officially supported game**. Requires REFramework, set `Dxgi=false` in the OptiScaler.ini to avoid crashes. | [1](https://github.com/user-attachments/assets/6b8ecf92-78b7-4c3c-bac4-77347f8407ec) |
@@ -491,6 +493,7 @@ TEMPLATE FOR NEW ENTRIES
 | Paradise Killer | ✔️ | | DLSS | Create a shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/065ae020-1377-4745-baa0-5bc752759301)|
 | Party Animals |  ✔️  | ✅ | DLSS  |   | [1](https://github.com/user-attachments/assets/befe066b-fb69-4b14-a1d1-bb227003ef5c) <br>🐧[1](https://github.com/user-attachments/assets/4ad74da9-8901-4557-93dc-8f9af10b6779)  |
 | [Path of Exile 2](Path-of-Exile-2) |  ✔️  |  | DLSS  |  | [1](https://github.com/user-attachments/assets/c43620f1-c960-4031-8841-3b0b9a2ba12a) |
+| Pax Autocratica: Prologue | ✔️ |  | DLSS | FSR inputs don't work. | [1](https://github.com/user-attachments/assets/447b1038-7ffb-48fc-b2ba-6ce827e2cfb9) |
 | PC Building Simulator 2 | ✔️ | | DLSS | Unity Dx11 Game, Use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/840f998b-ddfd-4508-979c-4fd5d13f8876) [2](https://github.com/user-attachments/assets/eee30251-87fa-4c2d-8c1c-9501f0d914b2)|
 | Pizzapocalypse | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/ac592156-cf50-416b-b3ca-ce8cda344ccb)|
 | [POOLS](POOLS) | ✔️ | | DLSS | **Dx11 Game**, Use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/c76d4c88-7ec8-4100-86e7-fc046176911a) |
@@ -499,6 +502,7 @@ TEMPLATE FOR NEW ENTRIES
 | PRAGMATA Demo | ✔️ |  | DLSS, FSR3.1 | SL Spoof already unlocks everything DLSS/DLSSG related, FFX inputs may require `EnableHotswapping=false`  | [1](https://github.com/user-attachments/assets/fbf29e93-7187-42ed-98e2-f63a5045ed68) [2](https://github.com/user-attachments/assets/8a9131f6-a19f-4efe-abee-9ef50a08ff3d) |
 | [Prey (2017)](Prey-Luma-Remastered-mod) | ✔️ | | DLSS | Requires Prey Luma Remastered mod and carefully reading the [compatibility entry](Prey-Luma-Remastered-mod) | [1](https://github.com/user-attachments/assets/b23c6598-44bd-4810-862d-424c73694e5b)|
 | Project Borealis: Prologue | ✔️ |  | DLSS, XeSS |   | [1](https://github.com/user-attachments/assets/56f0f846-8b06-4ef3-874a-ce85f7ecc4d6) |
+| Project Songbird Teaser: Faceless | ✔️ |  | DLSS | Enable dynamic resolution scaling in-game for DLSS inputs. FSR inputs don't work. | [1](https://github.com/user-attachments/assets/d188576a-d224-4927-bf90-fd1bfd349290) |
 | Promise Mascot Agency | ✔️ | | DLSS, XeSS | | [1](https://github.com/user-attachments/assets/a24beb33-5887-4742-973d-a361cce2ea2b)|
 | Psycho Fear | ✔️ | | DLSS | Use [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker | [1](https://github.com/user-attachments/assets/a4c50666-d12c-4bd7-80f5-9f04f6bc3784) |
 | Pumpkin Jack |  ✔️  |  | DLSS |   | [1](https://github.com/user-attachments/assets/e5bd1376-feac-4bea-b9da-165794efeaad) |
@@ -595,6 +599,7 @@ TEMPLATE FOR NEW ENTRIES
 | Strayed Lights | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/0f35df46-6824-49fc-9ac6-e659d30b286b) |
 | Stygion : Outer Gods | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/6b9a6461-d95b-48ce-9afc-f32a8ffaa96e) |
 | Styx: Blades of Greed | ✔️ | | FSR, DLSS | DLSS inputs require `Non-Linear` option, otherwise flickering | [1](https://github.com/user-attachments/assets/5beb60ba-b3a2-434e-adee-19fc20d3f6b9) [2](https://github.com/user-attachments/assets/978ed070-25d5-4ad5-86b6-7546926df27f) |
+| Subliminal | ✔️ |  | DLSS, FSR3.1, XeSS |  | [1](https://github.com/user-attachments/assets/0b3fc556-d149-4acd-abb5-006074102c07) |
 | [Suicide Squad: Kill the Justice League](Suicide-Squad-Kill-The-Justice-League) | ✔️ |  | DLSS, FSR | **EAC** active in both single player OFFLINE and multiplayer – works **ONLY** with EAC bypass | |
 | Sumerian Six | ✔️ |  | DLSS | Enable [Non-Linear sRGB Input](#Image-Quality) otherwise screen will flash constantly | [1](https://github.com/user-attachments/assets/08628021-7ebd-43f1-838d-03232e112171)|
 | [Supraworld](Supraworld) |  ✔️  |  | DLSS  | Create shortcut with `-dx12` launch parameter (or use as a launch command on Steam), default DX11 version requires checking [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11) | [1](https://github.com/user-attachments/assets/2d92e61c-68b5-4c25-bab8-14936e9d8abb) [2](https://github.com/user-attachments/assets/1dd444aa-5914-456f-9699-061a5423ef62) |
@@ -688,6 +693,7 @@ TEMPLATE FOR NEW ENTRIES
 | Where Winds Meet| ✔️ | | DLSS | **Online game, use at your own risk!** | [1](https://github.com/user-attachments/assets/4bafb46b-445b-4397-8a5f-2500015de247) |
 | Whiskerwood | ✔️ | | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/864fa962-3bfe-46fc-a53a-03fb7e22e95c) [2](https://github.com/user-attachments/assets/99fae769-88f0-45c5-9e24-34880a0c761f)|
 | [Wild Hearts](Wild-Hearts) |  ✔️  | ✅ | DLSS | Works on Linux as `winmm.dll`| [1](https://github.com/user-attachments/assets/092dd1f1-68a4-4a73-afa5-60d479600e68) <br>🐧[1](https://github.com/user-attachments/assets/20e5cda4-d1f5-4919-89e3-4594f022704b) |
+| WILL: Follow the Light | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/9d4f5324-1ced-429b-81f7-95bc48990f2d) |
 | [Witchfire](Witchfire) | ✔️ |  | DLSS, FSR2, XeSS |   | [1](https://github.com/user-attachments/assets/06b51c7e-a5e1-48a4-9d92-5fcc87809f48) [2](https://github.com/user-attachments/assets/9abbe95e-9c59-42dd-a79b-7e7b44bbade2) [3](https://github.com/user-attachments/assets/8960782d-225f-4f8e-8338-621d941a4f18) |
 | Wo Long: Fallen Dynasty | ✔️ | ✅ | DLSS, XeSS  | | [1](https://github.com/user-attachments/assets/3ea4f2fa-04e8-41f8-8e9e-9629f3017298) <br>🐧[1](https://github.com/user-attachments/assets/de32bf22-4af1-4645-a281-d64979b09051) | 
 | Wolfenstein: Youngblood | ❌ |  | DLSS | Vulkan – Optiscaler Nvidia GPU spoofing can’t expose ray tracing option on AMD/Intel – game uses early draft Nvidia Vulkan RT extensions |  |
