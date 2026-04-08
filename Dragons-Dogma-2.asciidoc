@@ -13,10 +13,7 @@
 |Radeon RX 7900 XTX, 9070XT
 
 |**Upscaler Inputs**
-|DLSS 3.5, FSR 3.0
-
-|**Settings**
-|`Dxgi=false`
+|DLSS 3.5 + DLSS-FG, FSR 3.0
 
 |**FG-Settings**
 a|
@@ -25,8 +22,6 @@ a|
 
 |**Known Issues**
 a|
-* If using DLSS inputs keeps crashing, try enabling `RestoreComputeSignature=true` or `RestoreGraphicSignature=true` in **Optiscaler.ini** (or `Restore Compute/Graphic Root Signature` under Root Signatures menu in Opti Overlay)  
-** To fix GUI with DLSS inputs (with/without FG), user reported `RestoreComputeSignature=true` was enough (or `Restore Compute Root Signature` under Root Signatures menu in Opti Overlay)
 * DLSS preset scaling seems to be completely random - DD2 Ultra Performance in-game is Performance, Performance is Ultra Quality, Balanced is Quality, Quality is Balanced (e.g. _if you want Quality as 1.5 scaling, you need to select Balanced in-game - verifiable through Opti overlay in the bottom left_)
 ** FSR 3.0 presets are completely fine
 
@@ -38,7 +33,7 @@ a|
 
 ---
 
-* *Install method*
+* *INSTALL METHOD*
 ** Download **REFramework**  
 ** Extract *REFramework* and *OptiScaler files* to the game folder
 ** Keep *REFramework* as default `dinput8.dll`
@@ -50,7 +45,6 @@ a|
 
 ---
 
-* If you want to use Nukem's DLSS-to-FSRG, you'll need both `fakenvapi` and `dlss_to_fsr3_amd_is_better.dll` files within the root folder
 * Guide for setting it up on Linux if no menus - https://github.com/optiscaler/OptiScaler/issues/606#issuecomment-3263399290[Linux guide]  
 
 |**Reported By**
