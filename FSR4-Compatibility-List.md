@@ -125,12 +125,12 @@
 >  ### This is `NOT` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **574**  
+> **Working** :muscle: – **576**  
 > **Not working** :skull: – **5**  
 > 
 > _**ATM the only FSR4 games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 06 April 2026_
+> _Last updated – 09 April 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -458,6 +458,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Monster Hunter Rise](Monster-Hunter-Rise) | ✔️ |  | DLSS | Read the [compatibility entry](https://github.com/optiscaler/OptiScaler/wiki/Monster-Hunter-Rise). | [1](https://github.com/user-attachments/assets/438842fa-c1f3-4ced-bfa5-c03514ebd04a) [2](https://github.com/user-attachments/assets/95e0eb92-6f3a-44eb-8e0b-ec464bb10344)|
 | [Monster Hunter Stories 3: Twisted Reflection](Monster-Hunter-Stories-3-Twisted-Reflection) | ✔️ |  | DLSS, FSR3.1 | Read the [compatibility entry](https://github.com/optiscaler/OptiScaler/wiki/Monster-Hunter-Stories-3-Twisted-Reflection). | [1](https://github.com/user-attachments/assets/243a0b17-6fab-4d4a-ab65-372cd6b02d88) [2](https://github.com/user-attachments/assets/028ed5d4-d6da-459c-a030-8b76d3c8a4eb)|
 | [Monster Hunter Wilds](Monster-Hunter-Wilds) | ✔️ | ✅ | DLSS, FSR, XeSS | **Officially supported game**. Requires REFramework, set `Dxgi=false` in the OptiScaler.ini to avoid crashes. | [1](https://github.com/user-attachments/assets/6b8ecf92-78b7-4c3c-bac4-77347f8407ec) |
+| Morbid Metal | ✔️ |  | DLSS | Might require restarting the game after selecting DLSS for the first time in game settings | [1](https://github.com/user-attachments/assets/734e2ee0-98eb-47a4-a4f4-93ab0ff09c9e) |
 | Moroi | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/73ec4125-41be-4b7d-9bb1-246c9c499b9d)|
 | Mortal Kombat 1 | ✔️ | | DLSS, FSR2, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/cec90bdd-a864-41a3-9855-c6c2de755fe1) [2](https://github.com/user-attachments/assets/4aaf78b5-4044-4e4f-b5b1-3e6a6fe32318) [3](https://github.com/user-attachments/assets/f3b0172d-e5b8-4030-ac4f-e6d4a26c6707) [4](https://github.com/user-attachments/assets/903eb6c7-7858-4558-95be-c964df67cb09) |
 | Mortal Shell | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/05f80568-4d9f-40d8-a527-ec56373b63d6) [2](https://github.com/user-attachments/assets/93d17df9-8892-4976-b0c2-da0604e12cc4) |   
@@ -544,6 +545,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Sackboy: A Big Adventure](Sackboy-‐-A-Big-Adventure) | ✔️ | ✅ |  DLSS |  | [1](https://github.com/user-attachments/assets/d0cb23bd-9d29-4cfc-86d9-f24509891106) [2](https://github.com/user-attachments/assets/f02d48fc-97d0-442b-97b6-6b618c40cabb) |
 | Sagas of Lumin | ✔️ | | DLSS, FSR3.1 | | [1](https://github.com/user-attachments/assets/93b4fe3e-954f-4233-a490-5281ca4335c6) [2](https://github.com/user-attachments/assets/9b0e845a-de03-4cba-ac84-da6359131766) |
 | Saints Row | ✔️ |  | FSR2 | Use Dx12, need to enable [Non-Linear sRGB Input](#Image-Quality). Works but not worth it because of bad image quality (ghosting). | [1](https://github.com/user-attachments/assets/5857a5e6-dc47-4bf8-9135-0256738295df) |  
+| Samson | ✔️ |  | DLSS, FSR3.1 |  | [1](https://github.com/user-attachments/assets/a9addd49-9433-47e4-8ec4-1ca0db9185b7) [2](https://github.com/user-attachments/assets/768e4e08-9192-4372-b6f8-06debc400353) |
 | Sands of Aura | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/edafadf5-f805-4b46-9975-d5e299c35ae7) |
 | Satisfactory | ✔️ | ✅ | FSR3, DLSS, XeSS | Use Dx12 and install to `Satisfactory/Engine/Binaries/Win64` rather than `Satisfactory/FactoryGame/Binaries/Win64`. | [1](https://github.com/user-attachments/assets/1052fc10-54fa-4106-a897-4eafb94070ad) [2](https://github.com/user-attachments/assets/658e63cf-85ab-4274-94fb-d94426324f40) <br>🐧[1](https://github.com/user-attachments/assets/93cffe3c-61b6-4937-83b6-acce739d50bd) [2](https://github.com/user-attachments/assets/d2c576a2-c76a-4515-9042-4d8f2c65454c) [3](https://github.com/user-attachments/assets/ac7335d5-e903-43c5-ab1f-b79e755e7c60) |
 | Scathe | ✔️ |  | DLSS | Create shortcut with `-dx12` launch parameter. FSR input causes crash. | [1](https://github.com/user-attachments/assets/d9d57bae-6802-4107-822e-16efd3e02733)|
