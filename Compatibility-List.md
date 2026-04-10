@@ -396,7 +396,7 @@ TEMPLATE FOR NEW ENTRIES
 | Pizzapocalypse | ✔️ | | DLSS |  | [1](https://github.com/user-attachments/assets/ac592156-cf50-416b-b3ca-ce8cda344ccb) |
 | Planet Coaster 2 | ✔️ |  | DLSS | FSR3 inputs don't work, use DLSS. | [1](https://github.com/user-attachments/assets/35faca8b-d833-4204-a876-b72dea8c6a40) |
 | [POOLS](POOLS) | ✔️ | | DLSS |  | [1](https://github.com/user-attachments/assets/c76d4c88-7ec8-4100-86e7-fc046176911a) |
-| [Portal: Prelude RTX](Portal-Prelude-RTX) | ✔️ | DLSS, XeSS |  |  |
+| [Portal: Prelude RTX](Portal-Prelude-RTX) | ✔️ |  | DLSS, XeSS |  |  |
 | [POSTAL 4: No Regerts](POSTAL-4-No-Regerts) | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/0ed21fca-fca3-4402-a8c8-7530c8e598b0) |
 | PRAGMATA Demo | ✔️ |  | DLSS, FSR3.1 | SL Spoof already unlocks everything DLSS/DLSSG related, FFX inputs may require `EnableHotswapping=false`  | [1](https://github.com/user-attachments/assets/fbf29e93-7187-42ed-98e2-f63a5045ed68) [2](https://github.com/user-attachments/assets/8a9131f6-a19f-4efe-abee-9ef50a08ff3d) |
 | [Prey (2017)](Prey-Luma-Remastered-mod) | ✔️ | | DLSS | Requires Prey Luma Remastered mod and carefully reading the [compatibility entry](Prey-Luma-Remastered-mod) | [1](https://github.com/user-attachments/assets/b23c6598-44bd-4810-862d-424c73694e5b)|
