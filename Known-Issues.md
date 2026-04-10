@@ -62,9 +62,11 @@ We've identified some apps which seem to inject in all processes, conflicting wi
 > * MacType
 
 > [!NOTE]
-> **FIX**
-> * Either **disable the afformentioned problematic apps**, or add crashing games to the **app's Exclusion List**
-> * _Probably easier just to turn off the apps_
+> **FIX**  
+>  
+> **Starting from OptiScaler 0.9-final, Opti already automatically blocks these apps from hooking into games!**  
+> * ~~Either **disable the afformentioned problematic apps**, or add crashing games to the **app's Exclusion List**~~
+> * ~~_Probably easier just to turn off the apps_~~
   
 ## Steam Input and Overlays Disabled
 > [!NOTE]
