@@ -125,7 +125,7 @@
 >  ### This is `NOT` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **577**  
+> **Working** :muscle: – **579**  
 > **Not working** :skull: – **5**  
 > 
 > _**ATM the only FSR4 games not working are Anti-Cheat enabled, with some exceptions.**_  
@@ -262,6 +262,7 @@ TEMPLATE FOR NEW ENTRIES
 | Deep Rock Galactic | ✔️ | ✅ | DLSS, FSR2 | On Windows 10 needs [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10) | [1](https://github.com/user-attachments/assets/2704548d-8986-4992-b037-32765b9ca714) <br>🐧[1](https://github.com/user-attachments/assets/478f42e2-0ce4-4e5f-b549-565d0de82ba1) [2](https://github.com/user-attachments/assets/0187e472-0539-4221-a21a-8a6ec33d4a19) |
 | Deliver Us Mars | ✔️ | | FSR3, DLSS | Use Dx12 mode, check [FSR3 UE Tweaks](Unreal-Engine-Tweaks#when-using-fsr3-inputs-and-the-game-is-crashing) if FSR3 inputs crashing | [1](https://github.com/user-attachments/assets/2d714874-e9eb-430d-83d8-475ac5bf51ef) [2](https://github.com/user-attachments/assets/2eb29dc3-9cee-41f9-a860-7426053e0217)|
 | Deliver Us the Moon | ✔️ | ✅ | DLSS | Use DX12 | [1](https://github.com/user-attachments/assets/cc8f629a-35bf-4c72-b6d8-6a1feb38f581) |
+| Demonologist | ✔️ |  | DLSS, FSR3.1/4 |  | [1](https://github.com/user-attachments/assets/642cf36e-6dca-4928-8fd7-9a65e839c99f) |
 | Demon Tides | ✔️ | | DLSS | Unity **DX11** (demo) | [1](https://github.com/user-attachments/assets/75dae2ce-608b-4081-88da-c0e5e69fc264) |
 | Desordre | ✔️ | | DLSS | FSR is not detected | [1](https://github.com/user-attachments/assets/454fbfec-17f5-4b16-88c4-4e025bd7e789)|
 | Destroy All Humans! 2 – Reprobed | ✔️ | | DLSS, FSR2 | Use Dx12 | [1](https://github.com/user-attachments/assets/39dfb564-d239-4397-b0b8-cb892906227f) [2](https://github.com/user-attachments/assets/b80a5c33-7e62-40a3-a38e-79f7f9ee20cb) |
@@ -497,6 +498,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Path of Exile 2](Path-of-Exile-2) |  ✔️  |  | DLSS  |  | [1](https://github.com/user-attachments/assets/c43620f1-c960-4031-8841-3b0b9a2ba12a) |
 | Pax Autocratica: Prologue | ✔️ |  | DLSS | FSR inputs don't work. | [1](https://github.com/user-attachments/assets/447b1038-7ffb-48fc-b2ba-6ce827e2cfb9) |
 | PC Building Simulator 2 | ✔️ | | DLSS | Unity Dx11 Game, Use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/840f998b-ddfd-4508-979c-4fd5d13f8876) [2](https://github.com/user-attachments/assets/eee30251-87fa-4c2d-8c1c-9501f0d914b2)|
+| Perceptum Playtest | ✔️ |  | DLSS, FSR3.1/4 |  | [1](https://github.com/user-attachments/assets/810de291-e79e-4bac-9c5f-4c2a7ca73d3b) |
 | Pizzapocalypse | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/ac592156-cf50-416b-b3ca-ce8cda344ccb)|
 | [POOLS](POOLS) | ✔️ | | DLSS | **Dx11 Game**, Use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/c76d4c88-7ec8-4100-86e7-fc046176911a) |
 | [Portal: Prelude RTX](Portal-Prelude-RTX) | ✔️ | DLSS, XeSS |  |  |
