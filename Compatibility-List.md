@@ -19,7 +19,7 @@
 * _Create a new page and hyperlink it to the game in the table below_
 
 > [!TIP]  
-> **Working** :muscle: – **579**  
+> **Working** :muscle: – **580**  
 > **Not working** :skull: – **5**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
@@ -394,6 +394,7 @@ TEMPLATE FOR NEW ENTRIES
 | PC Building Simulator 2 | ✔️ | | DLSS |  | [1](https://github.com/user-attachments/assets/840f998b-ddfd-4508-979c-4fd5d13f8876) [2](https://github.com/user-attachments/assets/eee30251-87fa-4c2d-8c1c-9501f0d914b2)|
 | Perceptum Playtest | ✔️ |  | DLSS, FSR3.1/4 |  | [1](https://github.com/user-attachments/assets/810de291-e79e-4bac-9c5f-4c2a7ca73d3b) |
 | Pizzapocalypse | ✔️ | | DLSS |  | [1](https://github.com/user-attachments/assets/ac592156-cf50-416b-b3ca-ce8cda344ccb) |
+| Planet Coaster 2 | ✔️ |  | DLSS | FSR3 inputs don't work, use DLSS. | [1](https://github.com/user-attachments/assets/35faca8b-d833-4204-a876-b72dea8c6a40) |
 | [POOLS](POOLS) | ✔️ | | DLSS |  | [1](https://github.com/user-attachments/assets/c76d4c88-7ec8-4100-86e7-fc046176911a) |
 | [Portal: Prelude RTX](Portal-Prelude-RTX) | ✔️ | DLSS, XeSS |  |  |
 | [POSTAL 4: No Regerts](POSTAL-4-No-Regerts) | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/0ed21fca-fca3-4402-a8c8-7530c8e598b0) |
