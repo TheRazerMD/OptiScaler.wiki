@@ -6,7 +6,6 @@
 > _**Click the game entry to open it!**_
 
 > [!NOTE]
-> For compatibility of **Nukem's dlssg-to-fsr3**, check [this wiki](https://github.com/Nukem9/dlssg-to-fsr3/wiki)  
 > For **Luma UE**, check [Luma Unreal Engine - Luma UE](Luma-Unreal-Engine-Luma-UE)
 
 ## Editing the Compatibility list 
