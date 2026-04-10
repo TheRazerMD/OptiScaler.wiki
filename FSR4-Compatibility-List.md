@@ -125,12 +125,12 @@
 >  ### This is `NOT` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **576**  
+> **Working** :muscle: – **577**  
 > **Not working** :skull: – **5**  
 > 
 > _**ATM the only FSR4 games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 09 April 2026_
+> _Last updated – 10 April 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -242,6 +242,7 @@ TEMPLATE FOR NEW ENTRIES
 | Daemon x Machina Titanic Scion | ✔️ | | DLSS | Use [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker if present | [1](https://github.com/user-attachments/assets/9398300e-5059-4820-baa8-57f3c3139ffe) [2](https://github.com/user-attachments/assets/be17aa1f-47e7-4c2d-84f7-2ce4e28550c1) |
 | Dakar Desert Rally | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/bea14cc6-6766-4587-b8f3-8c442cf32517) |
 | Darkwatch | ✔️ | | DLSS, FSR3.1, XESS | | [1](https://github.com/user-attachments/assets/98f7da32-d7ef-470d-b024-6db03bdfe856)|
+| Dawn Break Demo | ✔️ |  | DLSS | Force DX12 with launch option `-dx12`. Disable motion blur and enable `non-linear PQ input` to fix flickering. | [1](https://github.com/user-attachments/assets/85d0ee04-b4b8-4cb3-be00-da4e53d48d7f)
 | Daydream: Forgotten Sorrow | ✔️ | |  DLSS | | [1](https://github.com/user-attachments/assets/fa45b692-3264-47ec-ba19-c10fa692066c)|
 | Daymare - 1994 Sandcastle | ✔️ | | DLSS, XeSS | | [1](https://github.com/user-attachments/assets/f1928ce9-0e74-42a1-a47c-9bc2a8ddf391) [2](https://github.com/user-attachments/assets/82765d0f-1195-4b05-b809-a9d1691ab2b8)|
 | DCS World | ✔️ |  |  DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12, install into `bin` folder, not `bin-mt` folder; if FSR4 is crashing, delete `fakenvapi.dll` | [1](https://github.com/user-attachments/assets/3f00b18f-baaf-4671-8673-54b33d2c9794) [2](https://github.com/user-attachments/assets/caf32493-aaf4-429b-b109-9d8ab1a64788) |
