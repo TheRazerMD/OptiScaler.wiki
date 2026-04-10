@@ -1,3 +1,5 @@
+IMPORTANT NOTE: * The FSR4 compatibility list has now been merged into the [General Compatibility List](Compatibility-List)
+
 ## GPUs
 * FSR4 is <ins>**officially**</ins> supported only on AMD Radeon RX 9000 GPUs and higher.
 
