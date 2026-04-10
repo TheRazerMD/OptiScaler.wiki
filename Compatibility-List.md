@@ -9,16 +9,15 @@
 > For compatibility of **Nukem's dlssg-to-fsr3**, check [this wiki](https://github.com/Nukem9/dlssg-to-fsr3/wiki)  
 > For **Luma UE**, check [Luma Unreal Engine - Luma UE](Luma-Unreal-Engine-Luma-UE)
 
+## Editing the Compatibility list 
+* When adding a game – please add _**game name**_, working or not working _**checkmark**_, _**inputs used**_, any _**note**_ regarding what you used, and a _**game screenshot**_ with the open Opti overlay (convert to jpeg to save bandwidth)  
+* ${{\color{orangered}\{\textsf{Before saving the page, please add a message for the changelog at the bottom if adding a new game or screenshot. \}}}}\$
+
 > [!WARNING]
 > _Avoid using `: or ™` and similar in names for new game pages!_
 
-**[Template](CL-Template) for detailed compatibility entries (create a new page and hyperlink it to the game in the table below)**
-
-> [!IMPORTANT]
->
->### Editing the Compatibility list 
-> When adding a game – please add _**game name**_, working or not working _**checkmark**_, _**inputs used**_, any _**note**_ regarding what you used, and a _**game screenshot**_ with the open Opti overlay (convert to jpeg to save bandwidth)  
-> ${{\color{orangered}\{\textsf{Before saving the page, please add a message for the changelog at the bottom if adding a new game or screenshot. \}}}}\$
+### [Template](CL-Template) for detailed compatibility entries
+* _Create a new page and hyperlink it to the game in the table below_
 
 > [!TIP]  
 > **Working** :muscle: – **579**  
