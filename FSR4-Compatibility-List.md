@@ -13,7 +13,7 @@
 ## Issues
 * For **already documented fixes and workarounds**, check the [general compatibility list](Compatibility-List) first (game titles are hyperlinked if existing).  
 * For **Luma Unreal Engine**, check [Luma UE](Compatibility-List#luma-unreal-engine).  
-* For **Linux specific** information, check [FSR4 Linux Setup](#fsr4-linux-setup).
+* For **Linux specific** information, check [FSR4 Linux Setup](#linux-setup).
 
 ### Table of Contents
 * [FSR4 on Windows 10](fsr4-on-windows-10)
