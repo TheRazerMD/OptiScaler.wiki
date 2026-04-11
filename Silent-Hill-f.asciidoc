@@ -7,25 +7,26 @@
 |`dxgi.dll`, `version.dll`
 
 |**OS**
-|Windows 11 24H2
+|W11 24H2
 
 |**GPU**
-|AMD Radeon RX 9070 XT
+|RX 9070 XT
 
 |**Upscaler Inputs**
-|FSR3.1, DLSS
+|DLSS, FSR3.1
 
-|**Settings**
-|`Dxgi=false` if you want FSR inputs only
-
-|**FG-Settings**
-|OptiFG (Upscaler) -> XeFG seems to work well. If crashing on startup, change screen mode borderless -> fullscreen -> borderless.
+|**FG Inputs**
+|OptiFG
 
 |**Known Issues**
-a|* Spoofing for DLSS inputs (`Dxgi=auto`) causes a ~9% performance penalty. Use different inputs or see the notes section for a workaround.
+a|
+* To avoid *crashes on startup*, change screen mode from Borderless to Fullscreen and back to Borderless.
+* Turn off spoofing by setting `Dxgi=false` in `OptiScaler.ini` as it *causes a heavy performance penalty*. Use FSR3.1 inputs instead.
+* DLSS inputs tend to *flicker* with FSR4 on the balanced preset. Use FSR3.1 inputs or change presets.
 
 |**Notes**
-a|* DLSS inputs without the performance penalty require https://github.com/optiscaler/OptiPatcher[OptiPatcher].
+a|
+* Use https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS inputs without spoofing.
 
 |**Reported By**
 |san9, TheRazerMD
