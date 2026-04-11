@@ -19,12 +19,12 @@
 * _Create a new page and hyperlink it to the game in the table below_
 
 > [!TIP]  
-> **Working** :muscle: – **580**  
-> **Not working** :skull: – **5**  
+> **Working** :muscle: – **581**  
+> **Not working** :skull: – **4**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 10 April 2026_
+> _Last updated – 11 April 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
