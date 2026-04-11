@@ -181,4 +181,5 @@ r.NGX.DLSS.DilateMotionVectors=0
 * Bright Memory Infinite
 
 > [!CAUTION]
-> _**It's not possible to update SL1 games to SL2!!!**_
+> * _**It's not possible to update SL1 games to SL2!!!**_  
+> * **These games will only work with Nukems**, since DLSSG via SL doesn't support SL1
