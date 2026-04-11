@@ -18,9 +18,6 @@
 |**FG Inputs**
 |DLSSG via Streamline
 
-|**Settings**
-|-
-
 |**Known Issues**
 a|
 * If game is crashing during startup, try disabling the *Epic Games Store overlay* by:
