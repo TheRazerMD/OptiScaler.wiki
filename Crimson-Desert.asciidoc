@@ -20,7 +20,7 @@
 
 |**Known Issues**
 a|
-* DLSSG via Streamline inputs don't provide a HUDless resource, resulting in HUD ghosting. Best to use XeFG/FSR 4 FG/DLSS-FG to minimize it or use other inputs like FSR 3.1 FG (recommended for AMD) or OptiFG (recommended for Nvidia/Intel) to completely skip interpolating the HUD.
+* DLSSG via Streamline inputs don't provide a HUDless resource, resulting in HUD ghosting. Best to use XeFG/FSR 4 FG output to minimize it or use other inputs like FSR 3.1 FG (recommended for AMD) or OptiFG (recommended for Nvidia/Intel) to completely skip interpolating the HUD.
 
 ---
 
