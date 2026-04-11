@@ -19,7 +19,8 @@
 | Suggest disabling AA/TXAA in the game settings.
 
 |**FG-Settings**
-| Nukems
+a|
+* Nukems since SL1 game
 
 |**Known Issues**
 a|
