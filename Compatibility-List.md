@@ -1,12 +1,15 @@
 > [!IMPORTANT]
-> **This is `not` a complete list of games supported by OptiScaler.**  
+> **This is `NOT` a complete list of games supported by OptiScaler.**  
 >
 > OptiScaler is compatible with most games that support `DLSS 2+`, `FSR 2+` or `XeSS`.   
 > The list below includes tested games, configuration options and reported issues with possible workarounds shared by our community members.  
-> _**Click the game entry to open it!**_
+>  
+> _**Click the game name to open its compatibility entry!**_
 
 > [!NOTE]
-> For **Luma UE**, check [Luma Unreal Engine - Luma UE](Luma-Unreal-Engine-Luma-UE)
+> For **Luma UE**, check [Luma Unreal Engine - Luma UE](Luma-Unreal-Engine-Luma-UE) 
+>   
+> For **general FSR4 info**, check [FSR4 Compatibility List](FSR4-Compatibility-List)  
 
 ## Editing the Compatibility list 
 * When adding a game – please add _**game name**_, working or not working _**checkmark**_, _**inputs used**_, any _**note**_ regarding what you used, and a _**game screenshot**_ with the open Opti overlay (convert to jpeg to save bandwidth)  
@@ -16,22 +19,22 @@
 > _Avoid using `: or ™` and similar in names for new game pages!_
 
 ### [Template](CL-Template) for detailed compatibility entries
-* _Create a new page and hyperlink it to the game in the table below_
+* _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> **Working** :muscle: – **581**  
-> **Not working** :skull: – **4**  
+> **Working** :muscle: – **580**  
+> **Not working** :skull: – **5**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 11 April 2026_
+> _Last updated – 12 April 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
 | GAME NAME           | ✔️/❌ | ✅/⛔ | DLSS/FSR3.1/XeSS | Notes go here                | [#](url) |
 -->
 
-| Game | Win | Linux | Inputs | Notes   | Images | 
+| Game name | FSR4 <br>Windows | FSR4 <br>Linux | Upscaler <br>Inputs | General FSR4 Notes | FSR4 <br>Images | 
 | ---- | :-: | :---: | :----: | ------- | :----: |
 | [171](171) | ✔️ |  | DLSS, FSR3 |  |  |
 | [7 Days To Die](7-Days-to-Die) | ✔️ | ✅ | DLSS | Make sure **EAC** is disabled. | [1](https://github.com/user-attachments/assets/da4e6e92-cb3b-47cb-b6fd-ffd0748ee0f5), [2](https://github.com/user-attachments/assets/c3e6435d-2aa0-4295-abe6-e376618a467c), [3](https://github.com/user-attachments/assets/15136419-14f1-4b1f-8d14-09b55e63380f) <br>🐧[1](https://github.com/user-attachments/assets/40f725dc-81e2-472b-96ae-821fc7c32384) |
@@ -234,7 +237,7 @@ TEMPLATE FOR NEW ENTRIES
 | Funko Fusion | ✔️ | | FSR3, DLSS, XeSS | Use FSR input for best result. Enable [Non-Linear sRGB Input](#Image-Quality) if screen flickers with DLSS Balanced. | [1](https://github.com/user-attachments/assets/35a6dbe8-0d8a-4de6-ad02-106393aa1a2c)|
 | Gaming Cafe Simulator | ✔️ | | FSR3.1 | | [1](https://github.com/user-attachments/assets/75b59e2f-eeca-4a33-9a01-771738b01d11) [2](https://github.com/user-attachments/assets/ea3ce703-8208-4ed3-b2f7-19b42e2b7258)|
 | Gangs of Sherwood | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter, online co-op, no anticheat | [1](https://github.com/user-attachments/assets/8190667d-6f4a-47fe-9407-58b625b50dc9) [2](https://github.com/user-attachments/assets/64b72ed5-8bbc-418b-b13d-09fb72ab6080) |
-| Gears of War: Reloaded |  ❌  | | | EAC. Game has FSR3.1, but no FSR dll. | |  
+| Gears of War: Reloaded | ❌ | | | EAC. Game has FSR3.1, but no FSR dll. | |  
 | Ghostbusters : Spirits Unleashed | ✔️ | | DLSS, XeSS | online co-op, no anticheat | [1](https://github.com/user-attachments/assets/4e71db7f-4c91-4785-a27a-507e8697a20e) [2](https://github.com/user-attachments/assets/d67c0eeb-e96e-4acb-817d-d485e94216bc)|
 | [Ghost of Tsushima DIRECTOR'S CUT](Ghost-of-Tsushima-DIRECTORS-CUT) |  ✔️  | |  FSR3, DLSS, XeSS | | [1](https://github.com/user-attachments/assets/a7575128-2bc3-4016-933d-3946bace222e) [2](https://github.com/user-attachments/assets/1f646192-4a56-4390-91ae-a0f032271294) [3](https://github.com/user-attachments/assets/539b63ba-b566-408b-9d01-057155d742f5) |  
 | [Ghostrunner](Ghostrunner) |  ✔️  | ✅ |  DLSS  | Game must run in Dx12 (`-dx12`) | [1](https://github.com/user-attachments/assets/82c68aa0-4586-4612-a9fe-3b33f6886f58) |  
@@ -422,7 +425,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Resident Evil 3 (2020)](Resident-Evil-3-(2020)) | ✔️ |  | DLSS, XeSS | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-3-(2020))  |  | 
 | [Resident Evil 4 (2023)](Resident-Evil-4-(2023)) | ✔️ |  | DLSS, XeSS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-4-(2023))  | [1](https://github.com/user-attachments/assets/4dcdb34e-d85d-4eed-90c1-434a4e4a06e1) [2](https://github.com/user-attachments/assets/bc2f0109-7f5a-4b0e-8a15-7845c3ace7d5) |
 | [Resident Evil 7 Biohazard](Resident-Evil-7-Biohazard) | ✔️ |  | DLSS, XeSS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-7-Biohazard)  | [1](https://github.com/user-attachments/assets/534e9f9f-209d-4e60-bc10-9298df0c8757) |
-| [Resident Evil 8 Village](Resident-Evil-8-Village) | ✔️ | ✅ | DLSS, XeSS | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-8-Village). FSR4 is unusable on Windows (black screen). |
+| [Resident Evil 8 Village](Resident-Evil-8-Village) | ❌ | ✅ | DLSS, XeSS | FSR4 is unusable on Windows (black screen), but other upscalers work. Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-8-Village).  |
 | [Resident Evil 9 Requiem](Resident-Evil-9-Requiem) | ✔️ |  | DLSS, FSR3.1/4 | Requires REFramework, check [Wiki](Resident-Evil-9-Requiem) | [1](https://github.com/user-attachments/assets/93e38e3b-a83b-4dbb-8919-f2c8d432a9c8) [2](https://github.com/user-attachments/assets/ae93bfb7-635f-4e09-8ae4-817390530a40) |
 | [Returnal](Returnal) | ✔️ | |  XeSS, DLSS  | Non-Linear sRGB Input seems to work best for FSR4. | [1](https://github.com/user-attachments/assets/1e98d7f9-f181-4e26-b4ba-5dab62591533) |
 | [Revenge of the Savage Planet](Revenge-of-the-Savage-Planet) | ✔️ | | DLSS, XeSS, FSR3.1 | FSR Inputs require [FSR3.1 inputs crash fix](Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) | [1](https://github.com/user-attachments/assets/fc816f64-856d-463f-8316-ee31cfd38790) [2](https://github.com/user-attachments/assets/34bda421-0cc6-455a-92da-c6807a45d33a) [3](https://github.com/user-attachments/assets/21793c66-0479-472f-8e6a-aa26c87c9823) [4](https://github.com/user-attachments/assets/ffe8ba67-4f0a-42cc-b82e-020ec9e2f84c) |
