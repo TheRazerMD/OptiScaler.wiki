@@ -1,7 +1,8 @@
 > [!IMPORTANT]
 > **This is `NOT` a complete list of games supported by OptiScaler.**  
 >
-> OptiScaler is compatible with most games that support `DLSS 2+`, `FSR 2+` or `XeSS`.   
+> OptiScaler is compatible with most games that support `DLSS 2+`, `FSR 2+` or `XeSS`.                                                              
+> `FSR4 injection is working unless stated otherwise.`                                                                                        
 > The list below includes tested games, configuration options and reported issues with possible workarounds shared by our community members.  
 >  
 > _**Click the game name to open its compatibility entry!**_
