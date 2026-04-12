@@ -22,8 +22,8 @@
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> **Working** :muscle: – **580**  
-> **Not working** :skull: – **5**  
+> **Working** :muscle: – **581**  
+> **Not working** :skull: – **4**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
@@ -34,7 +34,7 @@ TEMPLATE FOR NEW ENTRIES
 | GAME NAME           | ✔️/❌ | ✅/⛔ | DLSS/FSR3.1/XeSS | Notes go here                | [#](url) |
 -->
 
-| Game name | FSR4 <br>Windows | FSR4 <br>Linux | Upscaler <br>Inputs | General FSR4 Notes | FSR4 <br>Images | 
+| Game | Windows | Linux | Upscaler <br>Inputs | Notes | Images | 
 | ---- | :-: | :---: | :----: | ------- | :----: |
 | [171](171) | ✔️ |  | DLSS, FSR3 |  |  |
 | [7 Days To Die](7-Days-to-Die) | ✔️ | ✅ | DLSS | Make sure **EAC** is disabled. | [1](https://github.com/user-attachments/assets/da4e6e92-cb3b-47cb-b6fd-ffd0748ee0f5), [2](https://github.com/user-attachments/assets/c3e6435d-2aa0-4295-abe6-e376618a467c), [3](https://github.com/user-attachments/assets/15136419-14f1-4b1f-8d14-09b55e63380f) <br>🐧[1](https://github.com/user-attachments/assets/40f725dc-81e2-472b-96ae-821fc7c32384) |
@@ -425,7 +425,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Resident Evil 3 (2020)](Resident-Evil-3-(2020)) | ✔️ |  | DLSS, XeSS | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-3-(2020))  |  | 
 | [Resident Evil 4 (2023)](Resident-Evil-4-(2023)) | ✔️ |  | DLSS, XeSS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-4-(2023))  | [1](https://github.com/user-attachments/assets/4dcdb34e-d85d-4eed-90c1-434a4e4a06e1) [2](https://github.com/user-attachments/assets/bc2f0109-7f5a-4b0e-8a15-7845c3ace7d5) |
 | [Resident Evil 7 Biohazard](Resident-Evil-7-Biohazard) | ✔️ |  | DLSS, XeSS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-7-Biohazard)  | [1](https://github.com/user-attachments/assets/534e9f9f-209d-4e60-bc10-9298df0c8757) |
-| [Resident Evil 8 Village](Resident-Evil-8-Village) | ❌ | ✅ | DLSS, XeSS | FSR4 is unusable on Windows (black screen), but other upscalers work. Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-8-Village).  |
+| [Resident Evil 8 Village](Resident-Evil-8-Village) | ✔️ | ✅ | DLSS, XeSS | FSR4 is unusable on Windows (black screen), but other upscalers work. Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-8-Village).  |
 | [Resident Evil 9 Requiem](Resident-Evil-9-Requiem) | ✔️ |  | DLSS, FSR3.1/4 | Requires REFramework, check [Wiki](Resident-Evil-9-Requiem) | [1](https://github.com/user-attachments/assets/93e38e3b-a83b-4dbb-8919-f2c8d432a9c8) [2](https://github.com/user-attachments/assets/ae93bfb7-635f-4e09-8ae4-817390530a40) |
 | [Returnal](Returnal) | ✔️ | |  XeSS, DLSS  | Non-Linear sRGB Input seems to work best for FSR4. | [1](https://github.com/user-attachments/assets/1e98d7f9-f181-4e26-b4ba-5dab62591533) |
 | [Revenge of the Savage Planet](Revenge-of-the-Savage-Planet) | ✔️ | | DLSS, XeSS, FSR3.1 | FSR Inputs require [FSR3.1 inputs crash fix](Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) | [1](https://github.com/user-attachments/assets/fc816f64-856d-463f-8316-ee31cfd38790) [2](https://github.com/user-attachments/assets/34bda421-0cc6-455a-92da-c6807a45d33a) [3](https://github.com/user-attachments/assets/21793c66-0479-472f-8e6a-aa26c87c9823) [4](https://github.com/user-attachments/assets/ffe8ba67-4f0a-42cc-b82e-020ec9e2f84c) |
