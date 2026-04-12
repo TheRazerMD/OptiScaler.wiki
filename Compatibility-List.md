@@ -7,7 +7,7 @@
 > _**Click the game name to open its compatibility entry!**_
 
 > [!NOTE]
-> For **Luma UE**, check [Luma Unreal Engine - Luma UE](Luma-Unreal-Engine-Luma-UE) 
+> For **Luma UE**, check [Luma Unreal Engine](#luma-unreal-engine) 
 >   
 > For **general FSR4 info**, check [FSR4 Compatibility List](FSR4-Compatibility-List)  
 
@@ -618,7 +618,10 @@ TEMPLATE FOR NEW ENTRIES
 
 ## Luma Unreal Engine
 
-Separate compatibility table for the pretty cool **Luma Framework** _generic mod that replaces default UE4 TAA implementation with DLSS (DLAA) or FSR3, at the moment it requires DX11 (and might work in UE5 games too)._
+Separate compatibility table for the pretty cool **Luma Framework** _generic mod that replaces default UE4/UE5 TAA implementation with DLSS (DLAA) or FSR3.  
+At the moment it requires **DX11**._
+
+_**Click the game name to open the Compatibility Entry and how to set up Luma UE with Opti!**_  
 
 * Luma Framework's Github page - [Luma UE](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#unreal-engine)
 * **It's important to check their UE compatibility list as it mentions additional requirements per every tested game** - _adding commands to Engine.ini, requiring specific in-game AA settings etc._
