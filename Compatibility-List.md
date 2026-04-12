@@ -612,7 +612,7 @@ TEMPLATE FOR NEW ENTRIES
 | [WUCHANG: Fallen Feathers](WUCHANG-Fallen-Feathers) | ✔️ |  | FSR3.1, DLSS | | [1](https://github.com/user-attachments/assets/a483808e-253b-4dad-beea-a21d3ed8ec0f) [2](https://github.com/user-attachments/assets/3c41e795-5959-424d-abf3-dae58882f501) |
 | [Wuthering Waves](Wuthering-Waves) | ✔️ |  | DLSS, FSR3.1 |  **Online game, use at your own risk!** Works with `dxgi.dll ` or `winmm.dll ` in latest game update, launch game from `Client-Win64-Shipping.exe`. | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
 | Xuan-Yuan Sword VII | ✔️ | | DLSS | Use DX12 mode |[1](https://github.com/user-attachments/assets/98b47db6-47fc-4b96-92c9-c7f3cea29f98) |
-| [Zenless Zone Zero](Zenless-Zone-Zero) | ✔️ | | DLSS | **Online game, use at your own risk!** Use DX12 mode and enable Non-Linear sRGB input to fix the black screen output with FSR4. |[1](https://github.com/user-attachments/assets/57ab4580-4a31-47d8-bef8-ccb929d64608)
+| [Zenless Zone Zero](Zenless-Zone-Zero) | ✔️ | | DLSS | **Online game, use at your own risk!** DX12 mode (and subsequently, DLSS) was removed, so OptiScaler cannot be used until a game patch adds it back. |[1](https://github.com/user-attachments/assets/57ab4580-4a31-47d8-bef8-ccb929d64608)
 | Zombieville USA 3D | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/7846e98d-3aec-4709-87e5-dccb0928e30e) |
 | Zoochosis | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/6d1c9ade-c178-4879-979f-28c10cbffd60) |
 
