@@ -18,12 +18,9 @@
 |**FG Inputs**
 |OptiFG
 
-|**Settings**
-| -
-
 |**Known Issues**
 a|
-* Game cannot be launched in DX12 as of patch 2.6, rendering DLSS inputs and OptiScaler unusable.
+* *Game cannot be launched in DX12 as of patch 2.6, rendering DLSS inputs and OptiScaler unusable.*
 * Hard-coded upscale ratio of 1.4, regardless of preset.
 * When using FSR4, enable `non-linear sRGB` to fix the black screen output.
 
