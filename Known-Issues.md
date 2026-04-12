@@ -24,6 +24,7 @@
 
 * [**In-Game Menu**](#in-game-menu)  
 * [**All Games crashing**](#all-games-crashing)  
+* [**EGS games crashing with FG**](#egs-games-crashing-with-fg)
 * [**Steam Input and Overlays Disabled**](#steam-input-and-overlays-disabled)  
 * [**Output Scaling greyed out**](#output-scaling-greyed-out)  
 * [**Upscale Ratio Override issues**](#upscale-ratio-override-issues)  
@@ -67,7 +68,16 @@ We've identified some apps which seem to inject in all processes, conflicting wi
 > **Starting from OptiScaler 0.9-final, Opti already automatically blocks these apps from hooking into games!**  
 > * ~~Either **disable the afformentioned problematic apps**, or add crashing games to the **app's Exclusion List**~~
 > * ~~_Probably easier just to turn off the apps_~~
+
+## EGS games crashing with FG
+
+EGS/EOS Overlay has been identified to cause crashes when using Frame Generation options through OptiScaler.  
   
+_Solution was to either set `DisableOverlays=true` in OptiScaler.ini or manually rename the EOS DLLs._
+
+> [!NOTE]
+> **Starting from Opti 0.9, we're automatically blocking EGS/EOS Overlay when FG Inputs/Outputs are selected in OptiScaler.**
+
 ## Steam Input and Overlays Disabled
 > [!NOTE]
 > **IMPORTANT NOTES**
