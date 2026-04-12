@@ -23,7 +23,7 @@
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> **Working** :muscle: – **581**  
+> **Working** :muscle: – **582**  
 > **Not working** :skull: – **4**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
@@ -163,6 +163,7 @@ TEMPLATE FOR NEW ENTRIES
 | Demonologist | ✔️ |  | DLSS, FSR3.1/4 |  | [1](https://github.com/user-attachments/assets/642cf36e-6dca-4928-8fd7-9a65e839c99f) |
 | Demon Tides | ✔️ | | DLSS | Unity **DX11** (demo) | [1](https://github.com/user-attachments/assets/75dae2ce-608b-4081-88da-c0e5e69fc264) |
 | Desordre | ✔️ | | DLSS | FSR is not detected | [1](https://github.com/user-attachments/assets/454fbfec-17f5-4b16-88c4-4e025bd7e789)|
+| Descenders Next | ✔️ |  | DLSS | FSR3 inputs don't work. DX12 can't be forced. | [1](https://github.com/user-attachments/assets/796097e1-ad8e-4b32-bf74-40e76f29dbbe) |
 | Destroy All Humans! 2 – Reprobed | ✔️ | | DLSS, FSR2 | Use Dx12 | [1](https://github.com/user-attachments/assets/39dfb564-d239-4397-b0b8-cb892906227f) [2](https://github.com/user-attachments/assets/b80a5c33-7e62-40a3-a38e-79f7f9ee20cb) |
 | [Devil May Cry 5](Devil-May-Cry-5) | ✔️ |  | DLSS | Requires REFramework PDUpscaler branch + PDPerfPlugin mod and carefully reading the [compatibility entry](https://github.com/optiscaler/OptiScaler/wiki/Devil-May-Cry-5) | [1](https://github.com/user-attachments/assets/c34be097-db8b-4dc8-bf3f-bc4e9fd57359) |
 | [Diablo II: Resurrected](Diablo-II-Resurrected) | ✔️ | | DLSS | Signed Opti builds seem to work fine as `winmm.dll`  | [1](https://github.com/user-attachments/assets/01efa428-8f2f-45cc-8062-bf4211a8b94a) [2](https://github.com/user-attachments/assets/5c9f43a9-4bf3-4022-ac01-52af8854fd2e) |
