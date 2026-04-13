@@ -81,8 +81,8 @@ For more info, please check [Readme - How it works?](https://github.com/optiscal
 > ### OptiScaler supports these filenames:
 > * dxgi.dll 
 > * winmm.dll
-> * d3d12.dll _(from 0.7.7 nightlies)_  
-> * dbghelp.dll _(from 0.7.7 nightlies)_  
+> * d3d12.dll  
+> * dbghelp.dll  
 > * version.dll
 > * wininet.dll
 > * winhttp.dll
@@ -102,7 +102,7 @@ For more info, please check [Readme - How it works?](https://github.com/optiscal
 ---
 ---
 
-### ARCHIVE
+## ARCHIVE
 
 > [!IMPORTANT]
 > * **From 0.7.8**, selecting **Yes** to **DLSS Inputs** (as AMD/Intel) no longer creates a `nvngx.dll`, since FakeMichau managed to workaround that. One less step required now if you were doing it manually.   
@@ -115,6 +115,9 @@ For more info, please check [Readme - How it works?](https://github.com/optiscal
 > ### If you need **Nukem** or **Fakenvapi**, now check their respective pages:
 > * [**NukemFG mod**](https://github.com/optiscaler/OptiScaler/wiki/Nukem's-dlssg%E2%80%90to%E2%80%90fsr3)
 > * [**Fakenvapi**](https://github.com/optiscaler/OptiScaler/wiki/Fakenvapi)
+
+> * d3d12.dll _(from 0.7.7 nightlies)_  
+> * dbghelp.dll _(from 0.7.7 nightlies)_  
 
 ~_For **AMD/Intel**, it usually fails at locating the `nvngx_dlss.dll` (devs put it in an unexpected place). In that case, it's enough to follow **Step 3** from Manual install._~  
 
