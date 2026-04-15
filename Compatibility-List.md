@@ -23,7 +23,7 @@
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> **Working** :muscle: – **596**  
+> **Working** :muscle: – **597**  
 > **Not working** :skull: – **4**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
@@ -195,9 +195,10 @@ TEMPLATE FOR NEW ENTRIES
 | [Elden Ring](Elden-Ring-(ERSS‐FG)) | ✔️ | | FSR3.1, XeSS | Use ERSS-FG mod as basis for Upscaling and FG. | [1](https://github.com/user-attachments/assets/deaab6a1-376f-4655-af10-9a111e3afd4e) |
 | Emissary Zero | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/81fce4e9-9248-4833-9bb0-4e4a7cd86d9b)|
 | Empire of the Ants|  ✔️  | |   DLSS |  Copy files into<br>`.\Empire of the Ants\Empire\Binaries\Win64\` | [1](https://github.com/user-attachments/assets/9204d23d-c9a1-4b1a-a9f7-53d4350f08e9) |
-| Empyreal | ✔️ | | FSR3, XeSS | | [1](https://github.com/user-attachments/assets/2ded9213-b865-484b-b7f2-7df797f2991f)|
-| [Enshrouded](Enshrouded)  |  ✔️  | |  DLSS  | Shimmering grass and fog with FSR2/3. | [1](https://github.com/user-attachments/assets/bf955c34-7afd-4157-aea9-ff63bd279b73) |
-| Enotria: The Last Song | ✔️ | |  DLSS, FSR3, XeSS | Run game with `-dx12` launch parameter. | [1](https://github.com/user-attachments/assets/ad70015d-da59-4873-b77b-e366b88f54cb)|
+| Empyreal | ✔️ |  | FSR3, XeSS |  | [1](https://github.com/user-attachments/assets/2ded9213-b865-484b-b7f2-7df797f2991f)|
+| [Enshrouded](Enshrouded)  | ✔️ |  | DLSS | Shimmering grass and fog with FSR2/3. | [1](https://github.com/user-attachments/assets/bf955c34-7afd-4157-aea9-ff63bd279b73) |
+| Enotria: The Last Song | ✔️ |  |  DLSS, FSR3, XeSS | Run game with `-dx12` launch parameter. | [1](https://github.com/user-attachments/assets/ad70015d-da59-4873-b77b-e366b88f54cb)|
+| Entity: The Black Day | ✔️ |  | DLSS, XeSS | FSR3 inputs don't work. | [1](https://github.com/user-attachments/assets/409d9dd0-a8df-4da6-b731-d2fbfcbe0d97) |
 | [Epic Mickey: Rebrushed](Epic-Mickey-Rebrushed) | ✔️ | | XeSS | | [1](https://github.com/user-attachments/assets/7520e435-0dcc-416b-90f6-a4ea99e7c8d6) [2](https://github.com/user-attachments/assets/2af55237-bfb4-4f62-a07a-7dfa9fc7d41b) [3](https://github.com/user-attachments/assets/b042bbbf-9b8b-45ae-8a55-9c08659a816d)|
 | Ereban: Shadow Legacy | ✔️ | | DLSS | Unity game, Dx11 only. | [1](https://github.com/user-attachments/assets/4e055654-6362-4c2a-ae07-35e044dd04e1) |
 | Ertugrul of Ulukayin | ✔️ | | DLSS, XeSS, FSR3.1 | FSR3.1 crashes without [Unreal Engine Tweaks](Unreal-Engine-Tweaks). Engine.ini must be created and also made read-only | [1](https://github.com/user-attachments/assets/ac444025-6ca2-4364-92b3-38294457004d) |
