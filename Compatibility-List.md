@@ -23,7 +23,7 @@
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> **Working** :muscle: – **597**  
+> **Working** :muscle: – **598**  
 > **Not working** :skull: – **4**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
@@ -422,6 +422,7 @@ TEMPLATE FOR NEW ENTRIES
 | Raji: An Ancient Epic | ✔️ | | DLSS | Use DLSS, FSR input isn’t detected. | [1](https://github.com/user-attachments/assets/34f4278f-8a82-454d-9cfe-ee59d4bb72b6) |
 | [Ratchet & Clank: Rift Apart](Ratchet-&-Clank-Rift-Apart) | ✔️ | | FSR3.1, XeSS |  | [1](https://github.com/user-attachments/assets/6bbf136a-9323-4b0e-8d49-399de2f0b0c6) [2](https://github.com/user-attachments/assets/d0f648d5-e022-4848-ac54-df2aecda177a)|
 | [Ready or Not](Ready-or-Not) | ✔️ |  | DLSS, FSR3 | Use the resolution scale slider to change input resolution. | [1](https://github.com/user-attachments/assets/78782d7b-859e-430e-b0bb-c76fbeb074c9)  |
+| RealmWalker | ✔️ |  | DLSS | Requires enabling both TAA and DLSS in-game. | [1](https://github.com/user-attachments/assets/4aa83fe8-7c87-40db-96ce-23ce5b768cfd) |
 | [REANIMAL](REANIMAL) | ✔️ |  | FSR3.1 |    | [1](https://github.com/user-attachments/assets/18c3d102-14bf-4ea9-9b58-d9aa768ec6be)  |
 | [Red Dead Redemption](Red-Dead-Redemption) | ✔️ | ✅ | DLSS  | | [1](https://github.com/user-attachments/assets/fdec99dc-5341-4174-9006-f210ac1a4c15) <br>🐧[1](https://github.com/user-attachments/assets/202dc8e7-7033-453f-9a36-e796a6f1c5ac) |
 | [Red Dead Redemption 2](Red-Dead-Redemption-II) | ✔️ | ✅  | DLSS, FSR2 | Recommended turning off NV Reflex as it causes stutters.<br>Linux: use Proton, latest vkd3d-proton-git & Dx12 ingame API. | [1](https://github.com/user-attachments/assets/2175d656-29fd-4263-b235-eb96145414b3) <br>🐧[1](https://github.com/user-attachments/assets/60e2a3f9-0e09-4446-ab23-98f2d23772fe) |
