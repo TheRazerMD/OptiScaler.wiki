@@ -23,7 +23,7 @@
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> **Working** :muscle: – **594**  
+> **Working** :muscle: – **596**  
 > **Not working** :skull: – **4**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
@@ -398,6 +398,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Palworld](Palworld) | ✔️ | ✅ | DLSS | Dx12 must be forced to prevent jitter artifacts. Linux requires Dx12, otherwise it crashes on the intro screen. | [1](https://github.com/user-attachments/assets/28812f00-a1e2-4b8f-a438-a90f0c246eaf) <br>🐧[1](https://github.com/user-attachments/assets/d36bf709-065c-4dae-811b-aace2408991e) |
 | Panicore | ✔️ | | DLSS, FSR2.1, XeSS | | [1](https://github.com/user-attachments/assets/0f6bb504-9719-43c0-8567-1a31372e9148)|
 | Paradise Killer | ✔️ | | DLSS | Create a shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/065ae020-1377-4745-baa0-5bc752759301)|
+| Paresis II Demo | ✔️ |  | DLSS | FSR3.1 inputs don't work. | [1](https://github.com/user-attachments/assets/75697538-85ac-4da6-a84b-e2b3e2f295ce) |
 | Party Animals |  ✔️  | ✅ | DLSS  |   | [1](https://github.com/user-attachments/assets/befe066b-fb69-4b14-a1d1-bb227003ef5c) <br>🐧[1](https://github.com/user-attachments/assets/4ad74da9-8901-4557-93dc-8f9af10b6779)  |
 | [Path of Exile 2](Path-of-Exile-2) |  ✔️  |  | DLSS  |  | [1](https://github.com/user-attachments/assets/c43620f1-c960-4031-8841-3b0b9a2ba12a) |
 | Pax Autocratica: Prologue | ✔️ |  | DLSS | FSR inputs don't work. | [1](https://github.com/user-attachments/assets/447b1038-7ffb-48fc-b2ba-6ce827e2cfb9) |
@@ -608,7 +609,8 @@ TEMPLATE FOR NEW ENTRIES
 | Welcome to ParadiZe | ✔️ |  | FSR2 |  | [1](https://github.com/user-attachments/assets/08fd6925-1a9c-4f2b-ab37-cefffdfd1a44) |
 | Welcome to the Game III Demo | ✔️ |  | DLSS | DX11 only. | [1](https://github.com/user-attachments/assets/4a37935f-5f15-4b45-bf45-77d590639eb8) |
 | Werewolf: The Inner Beast | ✔️ |  | DLSS, FSR3.1 | Requires [these UE tweaks](Unreal-Engine-Tweaks#enable-dlss--streamline--dlss-g) for DLSSG inputs. | [1](https://github.com/user-attachments/assets/c8408021-7aec-4005-8c80-a03f48ed93b8) |
-| Where Winds Meet| ✔️ | | DLSS | **Online game, use at your own risk!** | [1](https://github.com/user-attachments/assets/4bafb46b-445b-4397-8a5f-2500015de247) |
+| We Were Here Tomorrow Demo | ✔️ |  | DLSS | DX12 can be forced but is unstable. | [1](https://github.com/user-attachments/assets/f6548391-bf3c-4481-bef1-1be56ef98912) |
+| Where Winds Meet | ✔️ | | DLSS | **Online game, use at your own risk!** | [1](https://github.com/user-attachments/assets/4bafb46b-445b-4397-8a5f-2500015de247) |
 | Whiskerwood | ✔️ | | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/864fa962-3bfe-46fc-a53a-03fb7e22e95c) [2](https://github.com/user-attachments/assets/99fae769-88f0-45c5-9e24-34880a0c761f)|
 | [Wild Hearts](Wild-Hearts) |  ✔️  | ✅ | DLSS | Works on Linux as `winmm.dll`| [1](https://github.com/user-attachments/assets/092dd1f1-68a4-4a73-afa5-60d479600e68) <br>🐧[1](https://github.com/user-attachments/assets/20e5cda4-d1f5-4919-89e3-4594f022704b) |
 | WILL: Follow the Light | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/9d4f5324-1ced-429b-81f7-95bc48990f2d) |
