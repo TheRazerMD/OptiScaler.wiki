@@ -23,12 +23,12 @@
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> **Working** :muscle: – **584**  
+> **Working** :muscle: – **594**  
 > **Not working** :skull: – **4**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 14 April 2026_
+> _Last updated – 15 April 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -50,6 +50,7 @@ TEMPLATE FOR NEW ENTRIES
 | Alan Wake Remastered | ✔️ | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/bbb496ec-fcee-494e-b9b9-68b053495696) |
 | [Alan Wake 2](Alan-Wake-II) |  ✔️ | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/a6072762-3068-4403-83f6-c8024f1324a4) [2](https://github.com/user-attachments/assets/bc844918-78a9-48f1-b6ad-fce85d61ca1c) <br>🐧[1](https://github.com/user-attachments/assets/13e609ff-6bbf-48c6-9039-c03b662880f6) |
 | [Alien: Rogue Incursion Evolved Edition](Alien-Rogue-Incursion-Evolved-Edition) | ✔️ |  | DLSS, FSR3.1 |  | [1](https://github.com/user-attachments/assets/fe4dcef1-33d5-4860-8358-37621aacc8c6)|
+| Alien Agent X | ✔️ |  | DLSS | Requires [these UE tweaks](Unreal-Engine-Tweaks#enable-dlss--streamline--dlss-g) for DLSSG inputs. | [1](https://github.com/user-attachments/assets/c95aa8da-33a8-4ac0-8304-26eaffe1b38a) |
 | Alone in the Dark (2024) | ✔️ |  | DLSS  | Launch executable with `-dx12` [launch option](https://github.com/user-attachments/assets/ac0dd6de-4f34-4f4b-bdf8-7e2a12eb347b), OptiScaler needs DLSS mode to be changed and applied in game settings. | [1](https://github.com/user-attachments/assets/5466b801-9c87-4894-857d-514d31c349de)|
 | Ambulance Life: A Paramedic Simulator | ✔️ | | DLSS, XeSS | | [1](https://github.com/user-attachments/assets/6353b20e-6362-4c16-93cd-eb361522e749) |
 | Amid Evil | ✔️ | ✅ | DLSS | Linux: use `dxgi.dll`, hudfix=true. | 🐧[1](https://github.com/user-attachments/assets/e24dd648-a7bd-4449-b488-95b8bd8b891c) |
@@ -95,6 +96,7 @@ TEMPLATE FOR NEW ENTRIES
 | Blind Fate: Edo no Yami | ✔️| | DLSS | | [1](https://github.com/user-attachments/assets/02207259-81f7-416a-8004-b89d8ce63a39)|
 | Bloodhound | ✔️ | | DLSS, FSR3 | Create a shortcut with `-dx12` launch parameter |[1](https://github.com/user-attachments/assets/93a83d27-5fb3-4563-a6f6-10c9a149bda1)|
 | Blue Protocol: Star Resonance | ✔️ | | DLSS | Shader compilation crashes if FSR4 is selected. Compile shaders first, then change upscaler. | [1](https://github.com/user-attachments/assets/89e75bb2-5416-4ff3-92cb-d5f9a867ed86) [2](https://github.com/user-attachments/assets/b9ca8e77-74c0-4333-baf3-d3b0564e4470) |
+| Boba Cafe Simulator | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/f7d9ac79-7d9a-48d8-a817-61e21ff76d57) |
 | [Borderlands 4](Borderlands-4) | ✔️ |  | DLSS, FSR3.1, XeSS | Spoofing causes a big performance overhead, so recommended to use FSR or XeSS inputs. Reflex works without spoof. | [1](https://github.com/user-attachments/assets/923526e7-bc57-4369-8b27-c7e759c02550) |
 | Bottle Pilgrim Redux | ✔️ | | DLSS | Create a shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/833a8688-2be5-4643-aeb4-bff7151ba961) |
 | Brawlers of the West | ✔️ |  | DLSS | Unity **DX11** game | [1](https://github.com/user-attachments/assets/bc20d8c7-507f-4a89-aa39-e91aeb757adc) |
@@ -109,6 +111,7 @@ TEMPLATE FOR NEW ENTRIES
 | Car Dealer Simulator | ✔️ | | FSR, DLSS | Create a shortcut and add a `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/5daaf8b5-a20e-4395-b8a3-91051984971d)|
 | [Caravan SandWitch](Caravan-Sandwitch) | ✔️ | ✅ | FSR3.1 | Crashes without FSR3.1 [Unreal Engine Tweaks](Unreal-Engine-Tweaks) | 🐧[1](https://github.com/user-attachments/assets/5228d065-4ce0-4772-a95c-6f2eb60d1031) |
 | Carmageddon: Rogue Shift | ✔️ | | DLSS, FSR3.1, XeSS |  | [1](https://github.com/user-attachments/assets/607e395a-908e-4e21-83b0-0d9fd15ea5b2) [2](https://github.com/user-attachments/assets/094aecaf-2098-4f83-a4b4-4fdafb3667fe) [3](https://github.com/user-attachments/assets/31ecaf9c-c67c-4aef-ac69-1c24d51ac7e5) |
+| Car Mechanic Simulator 2026 - Single Player Demo | ✔️ |  | DLSS | FSR3 inputs don't work. DX12 can be forced using `-force-d3d12`. | [1](https://github.com/user-attachments/assets/208fc9e8-a7f9-417a-801d-f0dbacb1a2e0) |
 | Celestial Empire | ✔️ | | DLSS, FSR3.1 | FSR crashes without [Unreal Engine Tweaks](Unreal-Engine-Tweaks). Engine.ini must be created in `AppData\Local\CelestialEmpire` `Saved\Config\Windows\` and made read-only| [1](https://github.com/user-attachments/assets/58d94c8f-d442-4ed5-811c-b6b9985c82fa) [2](https://github.com/user-attachments/assets/66650cae-3c49-4087-b7ea-3f7e9e5783a3)|
 | Chernobylite | ✔️ |  | DLSS | Run with `-dx12` launch option | [1](https://github.com/user-attachments/assets/a7c54e74-3f68-4280-87d6-0f9646490efc)|
 | Chernobylite 2: Exclusion Zone | ✔️ | | DLSS, FSR3.1, XeSS | Cinematic Reflections can cause sparkling artifacts on some surfaces, reduce to Ultra or lower setting | [1](https://github.com/user-attachments/assets/2b549a77-337c-4c96-978c-5faab88b72ac) [2](https://github.com/user-attachments/assets/fd69f319-b79d-4165-8ec1-5dc13405798c)|
@@ -158,6 +161,7 @@ TEMPLATE FOR NEW ENTRIES
 | [DEATH STRANDING 2: ON THE BEACH](DEATH-STRANDING-2-ON-THE-BEACH) | ✔️ | | DLSS, FSR3.1/4, XeSS | Use XeSS inputs as DLSS inputs cause shimmer. | [1](https://github.com/user-attachments/assets/6b222677-1031-494c-b6f6-3068e8f14832) [2](https://github.com/user-attachments/assets/b2301e53-d04f-408a-b497-27ef9edbdaa9) |
 | Deconstruction Simulator | ✔️ | | DLSS, XeSS | enable Non-Linear sRGB input to fix flashing graphics with FSR4. | [1](https://github.com/user-attachments/assets/18b41415-9760-4475-abee-2df9a9fe205e)|
 | Deep Rock Galactic | ✔️ | ✅ | DLSS, FSR2 |  | [1](https://github.com/user-attachments/assets/2704548d-8986-4992-b037-32765b9ca714) <br>🐧[1](https://github.com/user-attachments/assets/478f42e2-0ce4-4e5f-b549-565d0de82ba1) [2](https://github.com/user-attachments/assets/0187e472-0539-4221-a21a-8a6ec33d4a19) |
+| Deep Space 7 | ✔️ |  | DLSS, FSR3.1 | Requires [these UE tweaks](Unreal-Engine-Tweaks#enable-dlss--streamline--dlss-g) for DLSSG inputs. | [1](https://github.com/user-attachments/assets/3d84ac68-31bf-4ca6-8ad1-c23a23b2b6e5) |
 | Deliver Us Mars | ✔️ | | FSR3, DLSS | Use Dx12 mode, check [FSR3 UE Tweaks](Unreal-Engine-Tweaks#when-using-fsr3-inputs-and-the-game-is-crashing) if FSR3 inputs crashing | [1](https://github.com/user-attachments/assets/2d714874-e9eb-430d-83d8-475ac5bf51ef) [2](https://github.com/user-attachments/assets/2eb29dc3-9cee-41f9-a860-7426053e0217)|
 | Deliver Us the Moon | ✔️ | ✅ | DLSS | Use DX12 | [1](https://github.com/user-attachments/assets/cc8f629a-35bf-4c72-b6d8-6a1feb38f581) |
 | Demonologist | ✔️ |  | DLSS, FSR3.1/4 |  | [1](https://github.com/user-attachments/assets/642cf36e-6dca-4928-8fd7-9a65e839c99f) |
@@ -177,6 +181,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Dragon’s Dogma II](Dragons-Dogma-2) | ✔️ |  |  FSR3, DLSS  | Check Wiki entry for more info, DLSS input also „works“, but breaks GUI, to fix GUI try enabling options under Root Signatures tab (specifically `Restore Compute Root Signature`, reported by a user)  | [1](https://github.com/user-attachments/assets/f9df3dca-10d1-4471-a89e-65e3354a9c08) [2](https://github.com/user-attachments/assets/7b4145e6-2f97-4dc2-9631-546bde9bc50b) [3](https://github.com/user-attachments/assets/7e73ae9e-f2aa-4738-9e47-0e993259920f)  |
 | Dragonkin: The Banished | ✔️ | | DLSS, FSR3.1 | FSR crashes without [Unreal Engine Tweaks](Unreal-Engine-Tweaks). Engine.ini must be created and made read-only | [1](https://github.com/user-attachments/assets/9dbd7a26-0ba1-4f80-ac8d-c0898b1a8fec) [2](https://github.com/user-attachments/assets/876fc0d0-200c-49f0-8479-53e385b52881) |
 | Dream Cycle | ✔️ | | DLSS | Create a shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/d921de6d-7fff-4388-a7df-596d5064cfd1)|
+| Dream Eaters.exe | ✔️ |  | DLSS, FSR3.1 | DLSS inputs with FSR4 require enabling `Non-Linear Color Space`. OptiFG may crash. | [1](https://github.com/user-attachments/assets/ee7af3be-c461-4157-898f-434997979291) |
 | [Dying Light 2](Dying-Light-2)  |  ✔️  | ✅ |  DLSS, XeSS | | [1](https://github.com/user-attachments/assets/f6fbbba6-7917-4799-a141-c98fe0ee2112) <br>🐧[1](https://github.com/user-attachments/assets/91ac73ea-0e37-41c5-8192-1e4152e72c24) |
 | [Dying Light The Beast](Dying-Light-The-Beast)  |  ✔️  |  |  DLSS, XeSS, FSR | | [1](https://github.com/user-attachments/assets/ee1cc337-ecea-4690-8302-5988652af483) [2](https://github.com/user-attachments/assets/d9f996fa-3ff5-4d0e-a3ab-e7d122d478f8) [3](https://github.com/user-attachments/assets/da207f5e-6368-4fd8-beda-de6ef83ab2eb) |
 | [DYNASTY WARRIORS: ORIGINS](DYNASTY-WARRIORS-ORIGINS) | ✔️ | | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/da1badfb-5ba7-43c3-9d0b-847f2d5df6e1) [2](https://github.com/user-attachments/assets/c20fa435-831d-41bf-8df6-c09ac3f8b5dd) [3](https://github.com/user-attachments/assets/e95af4a0-b2c6-438a-9fb6-45db0cee4e2a)|
@@ -534,6 +539,7 @@ TEMPLATE FOR NEW ENTRIES
 | [The Elder Scrolls V: Skyrim Special Edition](Skyrim-SE) | ✔️ | ✅ | DLSS | | [1](https://github.com/user-attachments/assets/458ae20b-c674-419e-b6f2-5727ef88142b) [2](https://github.com/user-attachments/assets/2adf1c0f-1de4-4dd7-a5c3-e9dca572c551)
 | [The First Berserker: Khazan](The-First-Berserker-Khazan) |  ✔️  |  | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/d72a50f5-848c-467e-9857-232a0e72f3be) |
 | The Invincible | ✔️ | ✅ | FSR2, DLSS | For DLSS Inputs please refer to [UE Tweaks](Unreal-Engine-Tweaks) | [1](https://github.com/user-attachments/assets/e3389d1a-6fd2-4e9b-93fd-c20c7a7c3a80) [2](https://github.com/user-attachments/assets/9ca9c9cc-740e-4753-b7ed-0fd03b22d1dc) |
+| THE JOY OF CREATION | ✔️ |  | DLSS, FSR3.1 | Requires these [UE tweaks](Unreal-Engine-Tweaks#when-using-fsr31-inputs-and-the-game-is-crashing) to avoid crashing with FSR3.1 inputs. | [1](https://github.com/user-attachments/assets/055ea096-54f5-44f8-a8a6-e1c5d3a6c6fc) |
 | The Killing Antidote | ✔️ | | DLSS |  | [1](https://github.com/user-attachments/assets/1b55745b-ad69-43e1-a3f2-85ddd0cffb1c) |
 | The Last Caretaker | ✔️ | | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/45eb18d8-a1fa-4975-b5b7-58ae4833e848) [2](https://github.com/user-attachments/assets/e3c6fd4a-79ef-4a32-b138-5eb053a5f7b8) [3](https://github.com/user-attachments/assets/fd1ca388-634e-46d3-b035-308ae4f48075) |
 | [The Last of Us Part I](The-Last-of-Us-Part-I) | ✔️ |  | DLSS, FSR3.1 | | [1](https://github.com/user-attachments/assets/751828bf-fb95-4bdf-b451-bb59d560c1d2) [2](https://github.com/user-attachments/assets/0ad76971-9ece-4f54-878e-b79a5a306c18) |
@@ -582,6 +588,7 @@ TEMPLATE FOR NEW ENTRIES
 | Valkyrie Elysium | ✔️ | | DLSS |  | [1](https://github.com/user-attachments/assets/0bedfb79-15a1-4705-9311-6182f93b4d6f) |
 | Valor Mortis Playtest | ✔️ |  | DLSS, FSR 3.1, XeSS | | [1](https://github.com/user-attachments/assets/e8d71995-2f28-45b4-9901-46b7ee77d187) [2](https://github.com/user-attachments/assets/e9f5cb16-9ee4-43fd-8f0d-dd607d83cc66)|
 | Vampire: The Masquerade - Bloodlines 2 | ✔️ | | DLSS, FSR3.1 |     | [1](https://github.com/user-attachments/assets/b2210118-80d3-4453-8e01-4aeed9dadf3d) [2](https://github.com/user-attachments/assets/6444d5d8-5821-423b-9d66-cd5ba30c7f45) |
+| VEIN | ✔️ |  | DLSS, FSR3.1/4 | DLSS inputs require pasting the DLSS DLL file (`nvngx_dlss.dll`) into the game folder. Change the OptiScaler key to Home by setting `ShortcutKey=0x24` as game uses Insert for its console. | [1](https://github.com/user-attachments/assets/354decdc-e3d0-447b-b9c3-e5fbedeb57b1) |
 | Venus Vacation PRISM - DEAD OR ALIVE Xtreme | ✔️ | | DLSS, FSR2 | | [1](https://github.com/user-attachments/assets/6484ee6a-a052-4049-8073-9509513dee80) |
 | Vindictus: Defying Fate | ✔️ |  | DLSS | Choosing FSR in game will crash the game (Windows 11) |[1](https://github.com/user-attachments/assets/5c6193db-7c22-4672-b657-5b55008c3787) | 
 | Virtua Fighter 5 R.E.V.O. World Stage | ✔️ | | DLSS, XeSS |  | [1](https://github.com/user-attachments/assets/41a0b21c-39a7-41f6-ab12-cf59bc866b66) |
@@ -590,6 +597,7 @@ TEMPLATE FOR NEW ENTRIES
 | VOID/BREAKER | ✔️ | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/318fdee5-4ca3-4f7b-a234-763698da0ff2) <br>🐧[1](https://github.com/user-attachments/assets/a2d4de05-6d98-4342-823e-8317406350e9) |
 | Voidtrain | ✔️ |  | DLSS | Use DX12 mode in settings, DX11 mode requires [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11) | [1](https://github.com/user-attachments/assets/ac40bd3a-a7fa-443d-bb33-fd7e38795a7f) |
 | VOIN | ✔️ | | DLSS, XESS | Create shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/9a78ca81-44e5-49dd-8b26-8461403d8e30) [2](https://github.com/user-attachments/assets/c90b93e0-db13-44e3-9fa6-b5d9806b4e29)|
+| Voodoo Fishin' | ✔️ |  | DLSS | Set `Dxgi=false` as spoofing isn't required for DLSS inputs. DX12 cannot be forced. | [1](https://github.com/user-attachments/assets/a2aafa82-a430-4e7f-8ff5-b747eb28692e) |
 | Voyagers of Nera | ✔️ | ✅ | DLSS |  | 🐧[1](https://github.com/user-attachments/assets/8a006f64-bdd8-4e35-bd77-8c99a35be2e9) |
 | Wanted: Dead | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/9b7ba1a1-f3c8-41a5-8617-a909a78dac5b)|
 | Warhammer 40,000: Darktide | ✔️ |  | FSR3, DLSS, XeSS | | [1](https://github.com/user-attachments/assets/9425d082-4300-4873-9874-6e0945bfb1ed) [2](https://github.com/user-attachments/assets/f8891c18-37c2-4907-a97e-4b2721f0faa7) [3](https://github.com/user-attachments/assets/fd780d3a-8334-4efd-aba3-5faaa65c95b1) |
@@ -599,6 +607,7 @@ TEMPLATE FOR NEW ENTRIES
 | Wayfinder | ✔️ |  |  DLSS | | [1](https://github.com/user-attachments/assets/2f65e484-dccc-481f-9311-e0810984342e) |
 | Welcome to ParadiZe | ✔️ |  | FSR2 |  | [1](https://github.com/user-attachments/assets/08fd6925-1a9c-4f2b-ab37-cefffdfd1a44) |
 | Welcome to the Game III Demo | ✔️ |  | DLSS | DX11 only. | [1](https://github.com/user-attachments/assets/4a37935f-5f15-4b45-bf45-77d590639eb8) |
+| Werewolf: The Inner Beast | ✔️ |  | DLSS, FSR3.1 | Requires [these UE tweaks](Unreal-Engine-Tweaks#enable-dlss--streamline--dlss-g) for DLSSG inputs. | [1](https://github.com/user-attachments/assets/c8408021-7aec-4005-8c80-a03f48ed93b8) |
 | Where Winds Meet| ✔️ | | DLSS | **Online game, use at your own risk!** | [1](https://github.com/user-attachments/assets/4bafb46b-445b-4397-8a5f-2500015de247) |
 | Whiskerwood | ✔️ | | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/864fa962-3bfe-46fc-a53a-03fb7e22e95c) [2](https://github.com/user-attachments/assets/99fae769-88f0-45c5-9e24-34880a0c761f)|
 | [Wild Hearts](Wild-Hearts) |  ✔️  | ✅ | DLSS | Works on Linux as `winmm.dll`| [1](https://github.com/user-attachments/assets/092dd1f1-68a4-4a73-afa5-60d479600e68) <br>🐧[1](https://github.com/user-attachments/assets/20e5cda4-d1f5-4919-89e3-4594f022704b) |
@@ -614,6 +623,7 @@ TEMPLATE FOR NEW ENTRIES
 | [WUCHANG: Fallen Feathers](WUCHANG-Fallen-Feathers) | ✔️ |  | FSR3.1, DLSS | | [1](https://github.com/user-attachments/assets/a483808e-253b-4dad-beea-a21d3ed8ec0f) [2](https://github.com/user-attachments/assets/3c41e795-5959-424d-abf3-dae58882f501) |
 | [Wuthering Waves](Wuthering-Waves) | ✔️ |  | DLSS, FSR3.1 |  **Online game, use at your own risk!** Works with `dxgi.dll ` or `winmm.dll ` in latest game update, launch game from `Client-Win64-Shipping.exe`. | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
 | Xuan-Yuan Sword VII | ✔️ | | DLSS | Use DX12 mode |[1](https://github.com/user-attachments/assets/98b47db6-47fc-4b96-92c9-c7f3cea29f98) |
+| Yet Another Zombie Survivors | ✔️ |  | DLSS | Set `Dxgi=false` as spoofing isn't required for DLSS inputs. DX12 can be forced via launch option `force-d3d12`. Game has a fake FSR3.1 toggle that is also DLSS. | [1](https://github.com/user-attachments/assets/9d0454fb-451d-4bf1-9dbc-3176ec85346d) |
 | [Zenless Zone Zero](Zenless-Zone-Zero) | ✔️ | | DLSS | **Online game, use at your own risk!** DX12 mode (and subsequently, DLSS) was removed, so OptiScaler cannot be used until a game patch adds it back. |[1](https://github.com/user-attachments/assets/57ab4580-4a31-47d8-bef8-ccb929d64608)
 | Zombieville USA 3D | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/7846e98d-3aec-4709-87e5-dccb0928e30e) |
 | Zoochosis | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/6d1c9ade-c178-4879-979f-28c10cbffd60) |
