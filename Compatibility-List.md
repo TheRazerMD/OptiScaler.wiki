@@ -8,7 +8,7 @@
 > _**Click the game name to open its compatibility entry!**_
 
 > [!NOTE]
-> For **Luma UE**, check [Luma Unreal Engine](#luma-unreal-engine) 
+> For **Luma/Luma UE mods**, check [Luma Unreal Engine](#luma-unreal-engine) 
 >   
 > For **general FSR4 info**, check [FSR4 Compatibility List](FSR4-Compatibility-List)  
 
@@ -413,12 +413,12 @@ TEMPLATE FOR NEW ENTRIES
 | [Portal: Prelude RTX](Portal-Prelude-RTX) | ✔️ |  | DLSS, XeSS |  |  |
 | [POSTAL 4: No Regerts](POSTAL-4-No-Regerts) | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/0ed21fca-fca3-4402-a8c8-7530c8e598b0) |
 | PRAGMATA Demo | ✔️ |  | DLSS, FSR3.1 | SL Spoof already unlocks everything DLSS/DLSSG related, FFX inputs may require `EnableHotswapping=false`  | [1](https://github.com/user-attachments/assets/fbf29e93-7187-42ed-98e2-f63a5045ed68) [2](https://github.com/user-attachments/assets/8a9131f6-a19f-4efe-abee-9ef50a08ff3d) |
-| [Prey (2017)](Prey-Luma-Remastered-mod) | ✔️ | | DLSS | Requires Prey Luma Remastered mod and carefully reading the [compatibility entry](Prey-Luma-Remastered-mod) | [1](https://github.com/user-attachments/assets/b23c6598-44bd-4810-862d-424c73694e5b)|
-| Project Borealis: Prologue | ✔️ |  | DLSS, XeSS |   | [1](https://github.com/user-attachments/assets/56f0f846-8b06-4ef3-874a-ce85f7ecc4d6) |
+| [Prey (2017)](Prey-Luma-Remastered-mod) | ✔️ | | DLSS | Requires Prey Luma Remastered mod and carefully reading the [compatibility entry](Prey-Luma-Remastered-mod) | [1](https://github.com/user-attachments/assets/fdcff634-eca6-4152-80e9-0d80b1d0d48a) [2](https://github.com/user-attachments/assets/b23c6598-44bd-4810-862d-424c73694e5b)|
+| Project Borealis: Prologue | ✔️ |  | DLSS, XeSS |  | [1](https://github.com/user-attachments/assets/56f0f846-8b06-4ef3-874a-ce85f7ecc4d6) |
 | Project Songbird Teaser: Faceless | ✔️ |  | DLSS | Enable dynamic resolution scaling in-game for DLSS inputs. FSR inputs don't work. | [1](https://github.com/user-attachments/assets/d188576a-d224-4927-bf90-fd1bfd349290) |
 | Promise Mascot Agency | ✔️ | | DLSS, XeSS | | [1](https://github.com/user-attachments/assets/a24beb33-5887-4742-973d-a361cce2ea2b)|
 | Psycho Fear | ✔️ | | DLSS | Use Non-Linear sRGB Input to fix screen flicker with FSR4. | [1](https://github.com/user-attachments/assets/a4c50666-d12c-4bd7-80f5-9f04f6bc3784) |
-| Pumpkin Jack |  ✔️  |  | DLSS |   | [1](https://github.com/user-attachments/assets/e5bd1376-feac-4bea-b9da-165794efeaad) |
+| Pumpkin Jack |  ✔️  |  | DLSS |  | [1](https://github.com/user-attachments/assets/e5bd1376-feac-4bea-b9da-165794efeaad) |
 | Q.U.B.E. 10th Anniversary | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/4e467b99-7e4e-4f1d-8958-dc48196ceb80) |
 | [Quarantine Zone: The Last Check](Quarantine-Zone-The-Last-Check) | ✔️ | | DLSS, FSR3.1, XeSS | Use Non-Linear Color Space to fix sky effects like raining with FSR4. | [1](https://github.com/user-attachments/assets/cb597e81-c955-444c-8d86-3f58046fb097) [2](https://github.com/user-attachments/assets/04e844c6-ae0c-4d09-bcfe-08eeaf2eea69) [3](https://github.com/user-attachments/assets/0a765d9d-0756-4507-8844-25c06a2a4ae2) |
 | Raji: An Ancient Epic | ✔️ | | DLSS | Use DLSS, FSR input isn’t detected. | [1](https://github.com/user-attachments/assets/34f4278f-8a82-454d-9cfe-ee59d4bb72b6) |
@@ -640,12 +640,15 @@ TEMPLATE FOR NEW ENTRIES
 
 Separate compatibility table for the pretty cool **Luma Framework** _generic mod that replaces default UE4/UE5 TAA implementation with DLSS (DLAA) or FSR3.  
 At the moment it requires **DX11**._
-
-_**Click the game name to open the Compatibility Entry and how to set up Luma UE with Opti!**_  
-
-* Luma Framework's Github page - [Luma UE](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#unreal-engine)
+* [Github page](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#unreal-engine)
 * **It's important to check their UE compatibility list as it mentions additional requirements per every tested game** - _adding commands to Engine.ini, requiring specific in-game AA settings etc._
-* Already autoapplied in latest OptiScaler builds, but Luma required `DontUseNTShared=true`, otherwise it would crash on switching to w/Dx12 upscalers
+
+>[!NOTE]
+> _**RECOMMENDED install method**_ for Luma combo with OptiScaler - [Luma Compatibility Entry](Luma-Unreal-Engine-Luma-UE)  
+>  
+> _**Click the game name** to open the Compatibility Entry with info on how to set up Luma UE with Opti!_ 
+
+* _Already autoapplied since OptiScaler 0.9 builds, but Luma required `DontUseNTShared=true`, otherwise it would crash on switching to w/Dx12 upscalers_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
