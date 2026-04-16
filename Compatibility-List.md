@@ -23,7 +23,7 @@
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> **Working** :muscle: – **598**  
+> **Working** :muscle: – **600**  
 > **Not working** :skull: – **4**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
@@ -182,6 +182,7 @@ TEMPLATE FOR NEW ENTRIES
 | Dragonkin: The Banished | ✔️ | | DLSS, FSR3.1 | FSR crashes without [Unreal Engine Tweaks](Unreal-Engine-Tweaks). Engine.ini must be created and made read-only | [1](https://github.com/user-attachments/assets/9dbd7a26-0ba1-4f80-ac8d-c0898b1a8fec) [2](https://github.com/user-attachments/assets/876fc0d0-200c-49f0-8479-53e385b52881) |
 | Dream Cycle | ✔️ | | DLSS | Create a shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/d921de6d-7fff-4388-a7df-596d5064cfd1)|
 | Dream Eaters.exe | ✔️ |  | DLSS, FSR3.1 | DLSS inputs with FSR4 require enabling `Non-Linear Color Space`. OptiFG may crash. | [1](https://github.com/user-attachments/assets/ee7af3be-c461-4157-898f-434997979291) |
+| Dreams Far Away | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/01349392-318f-40ac-b51c-430f8d676b9b) |
 | [Dying Light 2](Dying-Light-2)  |  ✔️  | ✅ |  DLSS, XeSS | | [1](https://github.com/user-attachments/assets/f6fbbba6-7917-4799-a141-c98fe0ee2112) <br>🐧[1](https://github.com/user-attachments/assets/91ac73ea-0e37-41c5-8192-1e4152e72c24) |
 | [Dying Light The Beast](Dying-Light-The-Beast)  |  ✔️  |  |  DLSS, XeSS, FSR | | [1](https://github.com/user-attachments/assets/ee1cc337-ecea-4690-8302-5988652af483) [2](https://github.com/user-attachments/assets/d9f996fa-3ff5-4d0e-a3ab-e7d122d478f8) [3](https://github.com/user-attachments/assets/da207f5e-6368-4fd8-beda-de6ef83ab2eb) |
 | [DYNASTY WARRIORS: ORIGINS](DYNASTY-WARRIORS-ORIGINS) | ✔️ | | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/da1badfb-5ba7-43c3-9d0b-847f2d5df6e1) [2](https://github.com/user-attachments/assets/c20fa435-831d-41bf-8df6-c09ac3f8b5dd) [3](https://github.com/user-attachments/assets/e95af4a0-b2c6-438a-9fb6-45db0cee4e2a)|
@@ -289,6 +290,7 @@ TEMPLATE FOR NEW ENTRIES
 | HOT WHEELS UNLEASHED | ✔️ | | DLSS |   | [1](https://github.com/user-attachments/assets/e0159d5a-24ed-4e0a-9bf7-0323a34b615b) |
 | House Flipper 2 | ✔️ | | DLSS | Unity game, Create a shortcut with `-force-d3d12` launch parameter, but also works with default DX11  | [1](https://github.com/user-attachments/assets/975677db-e5dd-4d6d-a7ff-f4452d387f62) [2](https://github.com/user-attachments/assets/8c0039fa-7c22-4532-bb1f-05e979302857) |
 | Hydroneer | ✔️ | | DLSS |  | [1](https://github.com/user-attachments/assets/c52c30a1-c641-4cc0-88be-b7e793d7c1a3) |
+| I Am Jesus Christ | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/c16321b1-c21e-41a4-97c6-35073cb86d3f) |
 | ICARUS | ✔️ | | DLSS |  | [1](https://github.com/user-attachments/assets/0a70aaa0-1752-4ff4-9a7e-681d3bef7427) [2](https://github.com/user-attachments/assets/3ff4c803-ddb0-4f53-a034-f3894f3bd6a4) | 
 | Ikonei Island: An Earthlock Adventure | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/f1f76bda-b07f-4094-8d0f-f8ba862b21cb) | 
 | [Immortals of Aveum](Immortals-of-Aveum) | ✔️ | | DLSS, FSR3 | Install OptiScaler as `d3d12.dll` to bypass verification checks. Loaded upscaler is often reset when loading a new level and must be reselected. | [1](https://github.com/user-attachments/assets/09450374-df78-4f00-a0d2-2675a58f3463) [2](https://github.com/user-attachments/assets/45c2aec7-ef4c-4e2c-b3ca-2c3502a56fe9) [3](https://github.com/user-attachments/assets/1952909a-987a-428c-b7b0-aedb42b08721) |  
