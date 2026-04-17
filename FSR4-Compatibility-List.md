@@ -12,7 +12,7 @@
 ## Games
 * Since AMD's 25.9.1 drivers, FSR4 can be globally injected through the `AMD FSR Upscaling` toggle in Adrenalin, adding theoretical support for all FSR3.1 DX12 games that use signed DLLs.
   * To browse AMD's list of 200+ games with FSR4 support, click [here](https://www.amd.com/en/products/graphics/technologies/fidelityfx/supported-games.html).
-  * To browse OptiScaler's list of 550+ games with FSR4 support, click [here](Compatibility-List).
+  * To browse OptiScaler's list of 600+ games with FSR4 support, click [here](Compatibility-List).
 
 ## Issues
 * For **already documented fixes and workarounds**, check the [general compatibility list](Compatibility-List) first (game titles are hyperlinked if existing).  
@@ -25,7 +25,7 @@
 * [FSR4 on Windows 10](#fsr4-on-windows-10)
 * [Image Quality](#image-quality)
 * [Black artifacts with FSR4.0.1+ in some games](#black-artifacts-with-fsr401-in-some-games)
-* [FSR4 shimmering on Unreal Engine DX11](#fsr4-shimmering-on-ue-dx11)
+* [FSR4 shimmering on UE DX11](#fsr4-shimmering-on-ue-dx11)
 * [Linux Setup](#linux-setup)
 
 ---
@@ -58,7 +58,7 @@ or
 
 ---
 
-### FSR4 shimmering on UE DX11.
+### FSR4 shimmering on UE DX11
 * Shimmering seems to be related to dilated motion vectors when using DLSS inputs in a DX11 Unreal Engine game.
 * To disable dilated motion vectors, add the following lines into the game's `Engine.ini` file:
 ```ini
