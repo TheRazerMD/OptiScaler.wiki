@@ -18,19 +18,15 @@
 |**FG Inputs**
 |Nukem's DLSSG (Vulkan)
 
-|**Settings**
-|-
-
 |**Known Issues**
 a|
+* *Setting `UseNtdllHooks=false` might be required for upscaler inputs to be hooked.*
 * Enabling Reflex on AMD/Intel will crash the game.
-** Nukem's DLSSG requires setting `OverrideNvapiDll=false` to not crash in Vulkan _(automatic since 0.9)_.
-* Linux users may need to set `UseNtdllHooks=false` for upscaler inputs to be hooked.
 * Upscalers disengage when opening menus and re-engage when closing them, resulting in noticeable stutter.
 
-|**Notes**|
--
+|**Notes**
+|-
 
 |**Reported By**
-|Evergaol Bird, wujq
+|Evergaol Bird, wujq, andychencn
 |=== 
