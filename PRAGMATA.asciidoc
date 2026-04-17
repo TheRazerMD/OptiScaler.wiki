@@ -1,0 +1,34 @@
+[cols="1,1"]
+|===
+|**Last Tested Version**
+|0.9
+
+|**Filename**
+|`dxgi.dll`
+
+|**OS**
+|W11 25H2, W10 22H2
+
+|**GPU**
+|RX 9070 XT, RX 6700 XT
+
+|**Upscaler Inputs**
+|DLSS, FSR3.1
+
+|**FG Inputs**
+|DLSSG via Streamline
+
+|**Known Issues**
+a|
+* Set `Dxgi=false` in `OptiScaler.ini` to disable spoofing as it *causes rendering issues* and *isn't needed to unlock DLSS and DLSS-FG inputs*.
+* With spoofing disabled, *DLSS inputs crash* when selecting FSR 3.X/4. Use FSR3.1 inputs instead.
+
+|**Notes**
+a|
+* *Requires https://github.com/praydog/REFramework-nightly/releases/latest[REFramework] to work.*
+* DLSS and DLSS-FG are decoupled in this game, so you can use FSR3.1 upscaler inputs with DLSSG via Streamline FG inputs.
+* Ratio overrides only work with DLSS inputs.
+
+|**Reported By**
+|Flameancer, Bayu
+|=== 
