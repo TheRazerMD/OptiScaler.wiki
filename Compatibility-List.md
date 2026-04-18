@@ -28,7 +28,7 @@
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 17 April 2026_
+> _Last updated – 18 April 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -372,6 +372,7 @@ TEMPLATE FOR NEW ENTRIES
 | Mortal Kombat 1 | ✔️ | | DLSS, FSR2, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/cec90bdd-a864-41a3-9855-c6c2de755fe1) [2](https://github.com/user-attachments/assets/4aaf78b5-4044-4e4f-b5b1-3e6a6fe32318) [3](https://github.com/user-attachments/assets/f3b0172d-e5b8-4030-ac4f-e6d4a26c6707) [4](https://github.com/user-attachments/assets/903eb6c7-7858-4558-95be-c964df67cb09) |
 | Mortal Shell | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/05f80568-4d9f-40d8-a527-ec56373b63d6) [2](https://github.com/user-attachments/assets/93d17df9-8892-4976-b0c2-da0604e12cc4) |   
 | Mount & Blade II Bannerlord | ✔️ |   |  DLSS |  | [1](https://github.com/user-attachments/assets/aebbc2cf-a601-4aaa-b97b-60ecf5d4978d)  [2](https://github.com/user-attachments/assets/f8d6154b-f5dc-4971-8660-26cd481fcc39) |  
+| MOUSE: P.I. For Hire | ✔️ |  | DLSS | DLSS shows up with `Dxgi=false` | [1](https://github.com/user-attachments/assets/5bb3856f-eef8-47be-b1e4-7ebb8197a2b1) |
 | MYST | ✔️ |  | DLSS | Only DLSS inputs work | [1](https://github.com/user-attachments/assets/6ef365b0-7a08-4615-a278-3190dc618522) [2](https://github.com/user-attachments/assets/81d0be54-3ac8-49c8-a41f-eed8672059f7)|
 | [Need For Speed Unbound](Need-For-Speed-Unbound) | ✔️ | ✅ | DLSS, FSR2, XeSS  | On Linux set dll name to `d3d12.dll` | [1](https://github.com/user-attachments/assets/ffe052ca-8741-4f43-ad54-e5b1c06e5a8c) [2](https://github.com/user-attachments/assets/bb74052c-c198-498c-92aa-87ec60c17286) [3](https://github.com/user-attachments/assets/8ba2a264-5312-4eaf-bad1-db197909e3b4) <br>🐧[1](https://github.com/user-attachments/assets/f99969b9-f98f-42b4-8c65-f1e29bfdfffa) [2](https://github.com/user-attachments/assets/f63d6e8b-c401-4c6c-b435-f704d4161c33) [3](https://github.com/user-attachments/assets/4324b070-d0d6-495c-8f8c-7c777132445e) |
 | Necromunda: Hired Gun | ✔️ |  | DLSS | Necessary to force enable Nvidia GPU spoofing for DXGI to access games DLSS options | [1](https://github.com/user-attachments/assets/d4129cfd-0127-4d02-8009-bf3e18625d22) [2](https://github.com/user-attachments/assets/fcecf598-ac61-4a9a-81c2-df86684d939a)|
@@ -412,8 +413,7 @@ TEMPLATE FOR NEW ENTRIES
 | [POOLS](POOLS) | ✔️ | | DLSS |  | [1](https://github.com/user-attachments/assets/c76d4c88-7ec8-4100-86e7-fc046176911a) |
 | [Portal: Prelude RTX](Portal-Prelude-RTX) | ✔️ |  | DLSS, XeSS |  |  |
 | [POSTAL 4: No Regerts](POSTAL-4-No-Regerts) | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/0ed21fca-fca3-4402-a8c8-7530c8e598b0) |
-| [PRAGMATA](PRAGMATA) | ✔️ |  | DLSS, FSR3.1 | Requires [REFramework](https://github.com/praydog/REFramework-nightly/releases/latest) to work. Click on the game's name for the detailed entry. | [1](https://github.com/user-attachments/assets/ada9af32-774a-4400-b1ae-97c1da1bb90a) |
-| PRAGMATA SKETCHBOOK - DEMO | ✔️ |  | DLSS, FSR3.1 | SL Spoof already unlocks everything DLSS/DLSSG related, FFX inputs may require `EnableHotswapping=false`  | [1](https://github.com/user-attachments/assets/fbf29e93-7187-42ed-98e2-f63a5045ed68) [2](https://github.com/user-attachments/assets/8a9131f6-a19f-4efe-abee-9ef50a08ff3d) |
+| [PRAGMATA](PRAGMATA) | ✔️ |  | DLSS, FSR3.1 | Requires [REFramework](https://github.com/praydog/REFramework-nightly/releases/latest) to work. Click on the game's name for the detailed entry. SL Spoof already unlocks everything DLSS/DLSSG related | [1](https://github.com/user-attachments/assets/ada9af32-774a-4400-b1ae-97c1da1bb90a) |
 | [Prey (2017)](Prey-Luma-Remastered-mod) | ✔️ | | DLSS | Requires Prey Luma Remastered mod and carefully reading the [compatibility entry](Prey-Luma-Remastered-mod) | [1](https://github.com/user-attachments/assets/fdcff634-eca6-4152-80e9-0d80b1d0d48a) [2](https://github.com/user-attachments/assets/b23c6598-44bd-4810-862d-424c73694e5b)|
 | Project Borealis: Prologue | ✔️ |  | DLSS, XeSS |  | [1](https://github.com/user-attachments/assets/56f0f846-8b06-4ef3-874a-ce85f7ecc4d6) |
 | Project Songbird Teaser: Faceless | ✔️ |  | DLSS | Enable dynamic resolution scaling in-game for DLSS inputs. FSR inputs don't work. | [1](https://github.com/user-attachments/assets/d188576a-d224-4927-bf90-fd1bfd349290) |
