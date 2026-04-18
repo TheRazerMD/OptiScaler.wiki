@@ -15,10 +15,6 @@
 |**Upscaler Inputs**
 |DLSS with Luma Framework
 
-|**Settings**
-a|
-* `Dxgi=false` if on AMD/Intel + `DontUseNTShared=true`
-
 |**FG-Settings**
 |N/A
 
@@ -27,6 +23,7 @@ a|
 * *_Always check https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#unreal-engine[Luma UE] page if anything special is needed!_*
 * Might have to set *Vsync OFF* under Vsync Settings in Opti Overlay if there's a Vsync(-like) FPS cap 
 ** _Seems to be caused by Reshade/Luma_
+* If crashing or seeing the non-DX11 device error, *Linux* users and *Win 10 + FSR4* users might require setting `DontCreateD3D12DeviceForLuma=true` in *OptiScaler.ini*
 
 |**Notes**
 a|
@@ -41,7 +38,7 @@ a|
 ---
 
 * *METHOD 1 - loading Luma (ReShade) through OptiScaler*
-* _Most reliable approach for Luma UE_
+* **_Most reliable approach for Luma UE_**
 * _Useful if other methods crash on e.g. non-Steam versions, or try using Win 10 + FSR4 + AgilitySDK Update_
 ** Rename *Luma UE's* `dxgi.dll` to `*ReShade64.dll*`
 ** Either install *OptiScaler* as `*dxgi.dll*` or manually rename `OptiScaler.dll` to `*dxgi.dll*`
