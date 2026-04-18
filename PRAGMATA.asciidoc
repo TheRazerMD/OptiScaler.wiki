@@ -29,7 +29,7 @@ a|
 ** Quality becomes Ultra Quality (1.3)
 ** Balanced becomes Quality (1.5)
 ** Performance becomes Balanced (1.7)
-** Ultra Performance became Performance (2.0)
+** Ultra Performance becomes Performance (2.0)
 
 |**Notes**
 a|
