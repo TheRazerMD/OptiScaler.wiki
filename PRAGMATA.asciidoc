@@ -22,12 +22,14 @@
 a|
 * Set `Dxgi=false` in `OptiScaler.ini` to disable spoofing as it *causes rendering issues* and *isn't needed to unlock DLSS and DLSS-FG inputs*.
 * With spoofing disabled, *DLSS inputs crash* when selecting FSR 3.X/4. Use FSR3.1 inputs instead.
+* RCAS and Output Scaling *crash the game*.
 
 |**Notes**
 a|
 * *Requires https://github.com/praydog/REFramework-nightly/releases/latest[REFramework] to work.*
 * DLSS and DLSS-FG are decoupled in this game, so you can use FSR3.1 upscaler inputs with DLSSG via Streamline FG inputs.
 * Ratio overrides only work with DLSS inputs.
+* Game has XeSS & XeFG files but do not actually support them.
 
 |**Reported By**
 |Flameancer, Bayu
