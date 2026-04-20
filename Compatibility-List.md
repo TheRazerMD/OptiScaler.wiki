@@ -23,12 +23,12 @@
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> **Working** :muscle: – **601**  
+> **Working** :muscle: – **602**  
 > **Not working** :skull: – **4**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 18 April 2026_
+> _Last updated – 20 April 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -544,6 +544,7 @@ TEMPLATE FOR NEW ENTRIES
 | [The Elder Scrolls IV: Oblivion Remastered](The-Elder-Scrolls-IV-Oblivion-Remastered) | ✔️ | ✅ | DLSS, FSR3, XeSS | FSR3.1 inputs might require setting `StreamlineSpoofing=false` if crashing | [1](https://github.com/user-attachments/assets/910eba1e-451d-410a-9dd5-3295684747b6) [2](https://github.com/user-attachments/assets/54469105-b56c-4f32-b193-5b1976e2d6b0) <br>🐧[1](https://github.com/user-attachments/assets/e68b5965-a459-4215-bd3a-877b636123be) [2](https://github.com/user-attachments/assets/c3d0cafb-6804-4139-be79-3b0bbd18bdb7) [3](https://github.com/user-attachments/assets/a262eae7-d999-434c-878b-64558c515f48) |
 | [The Elder Scrolls V: Skyrim Special Edition](Skyrim-SE) | ✔️ | ✅ | DLSS | | [1](https://github.com/user-attachments/assets/458ae20b-c674-419e-b6f2-5727ef88142b) [2](https://github.com/user-attachments/assets/2adf1c0f-1de4-4dd7-a5c3-e9dca572c551)
 | [The First Berserker: Khazan](The-First-Berserker-Khazan) |  ✔️  |  | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/d72a50f5-848c-467e-9857-232a0e72f3be) |
+| The Hollow Complex Demo | ✔️ |  | DLSS | FSR3 inputs don't work. | [1](https://github.com/user-attachments/assets/adec8df7-f3f4-4b0c-84af-3ee8a736a6ce) |
 | The Invincible | ✔️ | ✅ | FSR2, DLSS | For DLSS Inputs please refer to [UE Tweaks](Unreal-Engine-Tweaks) | [1](https://github.com/user-attachments/assets/e3389d1a-6fd2-4e9b-93fd-c20c7a7c3a80) [2](https://github.com/user-attachments/assets/9ca9c9cc-740e-4753-b7ed-0fd03b22d1dc) |
 | THE JOY OF CREATION | ✔️ |  | DLSS, FSR3.1 | Requires these [UE tweaks](Unreal-Engine-Tweaks#when-using-fsr31-inputs-and-the-game-is-crashing) to avoid crashing with FSR3.1 inputs. | [1](https://github.com/user-attachments/assets/055ea096-54f5-44f8-a8a6-e1c5d3a6c6fc) |
 | The Killing Antidote | ✔️ | | DLSS |  | [1](https://github.com/user-attachments/assets/1b55745b-ad69-43e1-a3f2-85ddd0cffb1c) |
