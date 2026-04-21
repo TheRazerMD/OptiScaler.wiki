@@ -18,11 +18,9 @@
 |**FG Inputs**
 |FSR 3.1 FG
 
-|**Settings**
-|`Dxgi=false`
-
 |**Known Issues**
-|-
+a|
+* Game has a reflection grain effect (that's not caused by OptiScaler) which can be alleviated through the https://www.nexusmods.com/liesofp/mods/128[Raytracing - Optimized Clarity] mod.
 
 |**Notes**
 a|
@@ -34,5 +32,5 @@ or
 ** Using https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS inputs without spoofing.
 
 |**Reported By**
-|TheRazerMD, san9
+|TheRazerMD, san9, Profetorum
 |=== 
