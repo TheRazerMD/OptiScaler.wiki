@@ -394,7 +394,7 @@ TEMPLATE FOR NEW ENTRIES
 | Once Alive | ✔️ | | DLSS, FSR3 | | [1](https://github.com/user-attachments/assets/3cd14a63-1da6-49c3-ad0c-6e9f381df326)|
 | Orbit.Industries | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/5bad06d7-7b2d-448a-be3e-4decb29fcd3a) |
 | Otherskin | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/672720b7-5df4-467f-a7a4-8b8ab943df52) |
-|Outcast: A New Beginning |  ✔️ |  | DLSS | Run game with `-dx12` launch option, copy files into<br>`.\Outcast - A New Beginning\` `O2\Binaries\Win64\`. | [1](https://github.com/user-attachments/assets/8e448366-8977-47a5-8452-5acba09978c1)|
+|Outcast: A New Beginning |  ✔️ |  | DLSS | Run game with `-dx12` launch option, and set `UseNtDllHooks=false` in `OptiScaler.ini` after copying files into<br>`.\Outcast - A New Beginning\` `O2\Binaries\Win64\`. | [1](https://github.com/user-attachments/assets/8e448366-8977-47a5-8452-5acba09978c1)|
 | Outriders |  ✔️  |  | DLSS | Dx12 | [1](https://github.com/user-attachments/assets/dba6e9f4-bd0d-4e23-b2c0-f28bba5651a6)|
 | Outpost: Infinity Siege |  ✔️  |  | DLSS, FSR3, XeSS |  | [1](https://github.com/user-attachments/assets/71cbbfe3-9beb-4ab6-9fad-b4fac49b80e2) |
 | Pacific Drive |  ✔️  | ✅ | DLSS |  | 🐧[1](https://github.com/user-attachments/assets/4f0e228d-6477-4455-9514-49aa1bd5d7d7)
