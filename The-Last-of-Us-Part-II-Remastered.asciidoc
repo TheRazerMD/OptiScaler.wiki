@@ -7,36 +7,34 @@
 |`dxgi.dll`
 
 |**OS**
-|Win 11 24H2
+|W11 24H2
 
 |**GPU**
-|RX 9070XT
+|RX 9070 XT
 
 |**Upscaler Inputs**
-|DLSS, FSR 3.1, XeSS
+|DLSS, FSR3.1, XeSS
 
-|**Settings**
-a|
-* `Dxgi = false` for Intel/AMD as Spoofing is unnecessary. 
-** DLSS-FG is unlocked without Dxgi spoofing.
-** DLSS is locked without spoofing, but FSR/XeSS upscaling inputs work just fine, use them instead.
-
-|**FG-Settings**
-a|
-* FG Input: DLSSG via Streamline or FSR3.1 FG
-* Brightness set 0 in game settings, otherwise UI may not be detected properly
+|**FG Inputs**
+|DLSSG via Streamline, FSR 3.1 FG
 
 |**Known Issues**
-|-
+a|
+* Brightness must be set to 0 in-game to properly detect UI.
 
 |**Notes**
 a|
-* _Below commands might be useful for other Nixxes games too_
-* *Reflex* can be unlocked with the following launch commands
-** `-unlockReflexOptions` or `-unlockreflexoptions`
-* *DLSS-FG* can be unlocked with the following launch commands
-** `-disallowDLSSGOffInMenu` or `-disallowdlssgoffinmenu`
-** *_Not needed since SL Spoof already unlocks it_*
+* DLSS-FG is unlocked without spoofing.
+** DLSS remains locked, but FSR3.1/XeSS inputs work, so use them instead.
+
+---
+*Useful Nixxes games launch commands:*
+
+* `-unlockreflexoptions` +
+Unlocks Reflex (recommended for AMD/Intel).
+* `-disallowdlssgoffinmenu` +
+Unlocks DLSS-FG.
+** *Unnecessary for this game since DLSS-FG is already unlocked.*
 
 |**Reported By**
 |TheRazerMD, reimner
