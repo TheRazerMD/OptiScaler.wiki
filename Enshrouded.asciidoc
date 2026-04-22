@@ -7,27 +7,25 @@
 |`winmm.dll`
 
 |**OS**
-|Win 11 24H2
+|W11 24H2
 
 |**GPU**
-|RX 9070XT
+|RX 9070 XT
 
 |**Upscaler Inputs**
-|DLSS, XeSS (only for Arc?), FSR3 (not supported)
+|DLSS, XeSS (Intel only)
 
-|**Settings**
-|-
-
-|**FG-Settings**
-|-
+|**FG Inputs**
+|None
 
 |**Known Issues**
 a|
-* FSR 3.1 shimmers a lot - Velocity Texture Format unsupported
+* FSR3.1 output shimmers a lot due to not supporting Velocity Texture Format.
+* FSR3 inputs don't work.
 
 |**Notes**
 a|
-* Game runs on Vulkan
+* Game runs on Vulkan.
 
 |**Reported By**
 |-
