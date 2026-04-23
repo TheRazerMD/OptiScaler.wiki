@@ -23,7 +23,7 @@
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> **Working** :muscle: – **605**  
+> **Working** :muscle: – **606**  
 > **Not working** :skull: – **4**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
@@ -312,12 +312,13 @@ TEMPLATE FOR NEW ENTRIES
 | Jurassic World Evolution 2 | ✔️ |  |  DLSS | | [1](https://github.com/user-attachments/assets/6f002b67-474d-49b0-8f14-e19d02d8b917) |
 | Jurassic World Evolution 3 | ✔️ |  |  DLSS | Launch game once, exit, set `Dxgi=false` in `OptiScaler.ini` and launch it again to use DLSS without spoofing. Spoofing causes foliage rendering issues. | [1](https://github.com/user-attachments/assets/ca1e11ce-3698-44ea-8508-602be3608668) |
 | Jusant | ✔️ | |  DLSS  | May requiring [Non-Linear sRGB Input](#Image-Quality) to fix flicker with FSR4 if present. | [1](https://github.com/user-attachments/assets/f3b6c41b-f11a-4435-b7b3-1f94c4652f4b) |
-| KARMA: The Dark World | ✔️ | ✅ |  FSR3, DLSS, XeSS |  | [1](https://github.com/user-attachments/assets/4e50ebd2-a7ea-4dd1-aca2-d8fe3694311b)  <br>🐧[1](https://github.com/user-attachments/assets/16afad44-40d8-4f60-883c-a19ddd4ff3c2) |
-| [Keeper](Keeper) | ✔️ | |  DLSS, FSR3.1, XeSS  | If you want FSR3.1 inputs, check the [Wiki entry](Keeper) | [1](https://github.com/user-attachments/assets/6df34cef-31d1-47ff-8a75-2adcd57a59c6) |
+| KARMA: The Dark World | ✔️ | ✅ |  DLSS, FSR3, XeSS |  | [1](https://github.com/user-attachments/assets/4e50ebd2-a7ea-4dd1-aca2-d8fe3694311b)  <br>🐧[1](https://github.com/user-attachments/assets/16afad44-40d8-4f60-883c-a19ddd4ff3c2) |
+| [Keeper](Keeper) | ✔️ |  | DLSS, FSR3.1, XeSS | If you want FSR3.1 inputs, check the [Wiki entry](Keeper) | [1](https://github.com/user-attachments/assets/6df34cef-31d1-47ff-8a75-2adcd57a59c6) |
 | [Kena: Bridge of Spirits](Kena-Bridge-of-Spirits) | ✔️ | ✅ | DLSS |   | [1](https://github.com/user-attachments/assets/ed7c7de4-8281-4279-9198-51f3b47163a2) |
-| Kiborg | ✔️ | |  DLSS | Enable [Non-Linear sRGB Input](#Image-Quality) to fix flicker with FSR4. | [1](https://github.com/user-attachments/assets/75cfe7df-8d03-4b82-8e0e-8ee1c959576e)|
+| Kiborg | ✔️ |  | DLSS | Enable [Non-Linear sRGB Input](#Image-Quality) to fix flicker with FSR4. | [1](https://github.com/user-attachments/assets/75cfe7df-8d03-4b82-8e0e-8ee1c959576e)|
+| Kiln | ✔️ |  | DLSS, FSR3.1 | For Xbox, use `winmm.dll`. Reflex is unlocked without spoofing, so set `Dxgi=false` to disable spoofing. Use the in-game `Temporal Upscaling` slider to change your upscaler preset. | [1](https://github.com/user-attachments/assets/920870e2-c969-4d9a-9e8a-2b96988025af) |
 | Kingdom Come: Deliverance II | ✔️ |  | DLSS, FSR3 | |  |
-| Kitten Burst | ✔️ | | DLSS | DLSS always enabled no option in game menu | [1](https://github.com/user-attachments/assets/4fa95d5d-76c5-4e64-946d-cf64301ac574)|
+| Kitten Burst | ✔️ |  | DLSS | DLSS always enabled no option in game menu | [1](https://github.com/user-attachments/assets/4fa95d5d-76c5-4e64-946d-cf64301ac574)|
 | Kunitsu-Gami: Path of the Goddess | ✔️ | | DLSS | Enable Restore Compute Root Signature to fix graphics corruption (Under Advanced Settings > Root Signatures), FSR3 input is not detected. | [1](https://github.com/user-attachments/assets/3f2a0f91-de63-4741-9689-9d8c59e50911) |
 | Land of the Vikings | ✔️ | | DLSS| Create a shortcut with `-dx12` launch parameter, use Model 5 to reduce shimmering trees. | [1](https://github.com/user-attachments/assets/f6a18948-5fe5-4912-83fd-5b6977167ac2)|
 | LANESPLIT (Demo) | | ✅ | DLSS |  | 🐧[1](https://github.com/user-attachments/assets/6a640ef3-6efe-4406-8776-cd0cb0a7ee2b) |
