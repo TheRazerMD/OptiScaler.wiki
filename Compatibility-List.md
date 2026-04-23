@@ -23,12 +23,12 @@
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> **Working** :muscle: – **602**  
+> **Working** :muscle: – **605**  
 > **Not working** :skull: – **4**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 20 April 2026_
+> _Last updated – 23 April 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -373,6 +373,7 @@ TEMPLATE FOR NEW ENTRIES
 | Mortal Shell | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/05f80568-4d9f-40d8-a527-ec56373b63d6) [2](https://github.com/user-attachments/assets/93d17df9-8892-4976-b0c2-da0604e12cc4) |   
 | Mount & Blade II Bannerlord | ✔️ |   |  DLSS |  | [1](https://github.com/user-attachments/assets/aebbc2cf-a601-4aaa-b97b-60ecf5d4978d)  [2](https://github.com/user-attachments/assets/f8d6154b-f5dc-4971-8660-26cd481fcc39) |  
 | MOUSE: P.I. For Hire | ✔️ |  | DLSS | DLSS shows up with `Dxgi=false` | [1](https://github.com/user-attachments/assets/5bb3856f-eef8-47be-b1e4-7ebb8197a2b1) |
+| Mr. Photographer - Into The Light | ✔️ |  | DLSS | Force DX11 with `-dx11` launch command to avoid crashes. XeSS inputs don't exist in DX11 mode. | [1](https://github.com/user-attachments/assets/dff4b03f-a1c3-492d-90b7-51b315b06a04) |
 | MYST | ✔️ |  | DLSS | Only DLSS inputs work | [1](https://github.com/user-attachments/assets/6ef365b0-7a08-4615-a278-3190dc618522) [2](https://github.com/user-attachments/assets/81d0be54-3ac8-49c8-a41f-eed8672059f7)|
 | [Need For Speed Unbound](Need-For-Speed-Unbound) | ✔️ | ✅ | DLSS, FSR2, XeSS  | On Linux set dll name to `d3d12.dll` | [1](https://github.com/user-attachments/assets/ffe052ca-8741-4f43-ad54-e5b1c06e5a8c) [2](https://github.com/user-attachments/assets/bb74052c-c198-498c-92aa-87ec60c17286) [3](https://github.com/user-attachments/assets/8ba2a264-5312-4eaf-bad1-db197909e3b4) <br>🐧[1](https://github.com/user-attachments/assets/f99969b9-f98f-42b4-8c65-f1e29bfdfffa) [2](https://github.com/user-attachments/assets/f63d6e8b-c401-4c6c-b435-f704d4161c33) [3](https://github.com/user-attachments/assets/4324b070-d0d6-495c-8f8c-7c777132445e) |
 | Necromunda: Hired Gun | ✔️ |  | DLSS | Necessary to force enable Nvidia GPU spoofing for DXGI to access games DLSS options | [1](https://github.com/user-attachments/assets/d4129cfd-0127-4d02-8009-bf3e18625d22) [2](https://github.com/user-attachments/assets/fcecf598-ac61-4a9a-81c2-df86684d939a)|
@@ -406,6 +407,7 @@ TEMPLATE FOR NEW ENTRIES
 | Party Animals |  ✔️  | ✅ | DLSS  |   | [1](https://github.com/user-attachments/assets/befe066b-fb69-4b14-a1d1-bb227003ef5c) <br>🐧[1](https://github.com/user-attachments/assets/4ad74da9-8901-4557-93dc-8f9af10b6779)  |
 | [Path of Exile 2](Path-of-Exile-2) |  ✔️  |  | DLSS  |  | [1](https://github.com/user-attachments/assets/c43620f1-c960-4031-8841-3b0b9a2ba12a) |
 | Pax Autocratica: Prologue | ✔️ |  | DLSS | FSR inputs don't work. | [1](https://github.com/user-attachments/assets/447b1038-7ffb-48fc-b2ba-6ce827e2cfb9) |
+| [PAYDAY 3](PAYDAY-3) | ✔️ |  | DLSS, XeSS, FSR3 | FSR3 inputs crash by default, click on the game's name for the solution and other details. | [1](https://github.com/user-attachments/assets/82238864-43c9-4c89-8cc7-0e4d3690d210) |
 | PC Building Simulator 2 | ✔️ | | DLSS |  | [1](https://github.com/user-attachments/assets/840f998b-ddfd-4508-979c-4fd5d13f8876) [2](https://github.com/user-attachments/assets/eee30251-87fa-4c2d-8c1c-9501f0d914b2)|
 | Perceptum Playtest | ✔️ |  | DLSS, FSR3.1/4 |  | [1](https://github.com/user-attachments/assets/810de291-e79e-4bac-9c5f-4c2a7ca73d3b) |
 | Pizzapocalypse | ✔️ | | DLSS |  | [1](https://github.com/user-attachments/assets/ac592156-cf50-416b-b3ca-ce8cda344ccb) |
@@ -529,6 +531,7 @@ TEMPLATE FOR NEW ENTRIES
 | Tales of Kenzera: ZAU | ✔️ | | DLSS, FSR2, XeSS | | [1](https://github.com/user-attachments/assets/bdde0aaf-9873-479b-842b-e89fd72d38d1) [2](https://github.com/user-attachments/assets/572589a7-2741-4b44-af8a-84558b649f2b) |
 | Tankhead | ✔️ | | DLSS, FSR3, XeSS | | [1](https://github.com/user-attachments/assets/7c1260b7-f5e2-4b61-b662-1a693336fd50)|
 | Tchia | ✔️ |  | DLSS | Use DLSS. XeSS has severe graphical corruption| [1](https://github.com/user-attachments/assets/4864e75f-43ec-48b0-b340-f7d97290885b)|
+| Technofumer | ✔️ |  | DLSS, FSR2 |  | [1](https://github.com/user-attachments/assets/18688622-a9cb-4d82-bb85-58a680d630e7) |
 | TEKKEN 8 | ✔️ | ✅ | DLSS, FSR2, XeSS | Hair is terrible on certain characters, the stage DESCENT INTO SUBCONSCIOUS shows severe graphical artifacts on using Optiscaler FSR4 on the second floor (seems to be either game or FSR4 specific). | [1](https://github.com/user-attachments/assets/02401cb5-2587-433b-94bb-f8c3c85317d2) [2](https://github.com/user-attachments/assets/e4cac364-caaa-449e-a3ce-7bf5d389516b) <br>🐧[1](https://github.com/user-attachments/assets/cf749c64-6104-422f-88b8-79a391f97953) [2](https://github.com/user-attachments/assets/585afd1b-14ce-423a-bdb9-839b28ff971c) [3](https://github.com/user-attachments/assets/60aada13-0641-4b8b-9406-78a8d21feda7) |
 | Tempest Rising | ✔️ |  | FSR3, DLSS | Enable Non-Linear sRGB Input if the screen flashes with FSR4. |[1](https://github.com/user-attachments/assets/25ed12a2-253a-4e89-b6ce-516cbe5b7df8) [2](https://github.com/user-attachments/assets/345e2f7c-0da4-4329-a3b6-dfa6f93d5715) |
 | Test Drive Unlimited Solar Crown | ✔️ |  | DLSS |  |[1](https://github.com/user-attachments/assets/c53f249b-93b6-4f93-8f6f-b5108b5a25de)|
