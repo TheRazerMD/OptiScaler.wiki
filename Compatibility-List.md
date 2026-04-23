@@ -216,7 +216,7 @@ TEMPLATE FOR NEW ENTRIES
 | F1 22 |  | ✅ | DLSS | Keep DLSS at Quality as trying to switch crashes game, use optis upscale ratio override instead (works in real time) | 🐧[1](https://github.com/user-attachments/assets/238f1c4c-207f-4e4d-98bc-4ec2e5d68575) |
 | F1 24 | ✔️ | | FSR3.1, XeSS | **Offline mode ONLY!** Spoofing for DLSS inputs doesn't work, set `Dxgi=false`. | [1](https://github.com/user-attachments/assets/7a7d1614-f0f9-45c5-b328-909ca8e2fd82) |
 | F1 25 | ✔️ | | FSR3.1, XeSS | Use OptiScaler in **offline mode ONLY!** Spoofing for DLSS inputs doesn't work, set `Dxgi=false`. | [1](https://github.com/user-attachments/assets/b27c6cb6-0e8b-481f-a1d1-f7bed3ab0c14) |
-| [F1® Manager 2024](F1-Manager-2024) | ✔️ | |  DLSS |   |  |
+| F1 Manager 2024 | ✔️ |  | DLSS | FSR2 inputs don't work. Use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) to unlock DLSS without spoofing. |  |
 | Fairy Tail 2 | ✔️ | | XeSS | | [1](https://github.com/user-attachments/assets/8de919dd-b582-4fb0-ba9e-c3bab581f16c) [2](https://github.com/user-attachments/assets/a5602d24-2308-40ec-9bee-e654cb138019)|
 | Faraday Protocol | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/9dc404a9-ca4f-4018-9ada-58eeb07164c4)|
 | Far Far West (demo) | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/c9180957-96e8-4be4-9cf7-5c6aa8f8b4b7) |
