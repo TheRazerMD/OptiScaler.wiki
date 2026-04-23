@@ -16,20 +16,15 @@
 |DLSS, FSR3.1 (AMD only), XeSS (Intel only)
 
 |**FG Inputs**
-a|
-* Nukems
-* DLSSG via Streamline -> XeFG
-
-|**Settings**
-|-
+|DLSSG via Streamline, Nukem's DLSSG, OptiFG
 
 |**Known Issues**
 a|
-* *DLSSG via SL -> FSR-FG* seems to crash - no fix yet
-
+* FSR FG output crashes with DLSSG via Streamline inputs.
+** Use Nukem's DLSSG inputs to use FSR 3.1 FG, and use OptiFG inputs for FSR 4 FG.
 * To unlock DLSS and DLSS-FG inputs (locked by the game to specific cards), paste this at `Wuthering Waves\Wuthering Waves Game\Client\Content\Config\Windows\DeviceProfiles.ini`:
-** _This wasn't required for 9070XT when testing the Steam version_
-** *Older Nvidia* cards also might require setting `Dxgi=true` in *OptiScaler.ini*
+** *_Might not be needed for the Steam version._*
+** RTX 30 series and below Nvidia cards might also require setting `Dxgi=true` in `OptiScaler.ini`.
 
 ```ini
 [Windows_RTX_30XX_Laptop DeviceProfile]
@@ -126,8 +121,13 @@ endif::collapse[]
 
 |**Notes**
 a|
-* XeFG output has lower latency than FSR FG output when fps is uncapped.
+* Native XeSS and XeFG are vendor-locked to Intel cards.
+** Native XeFG can be used by spoofing as Intel.
+*** Set the following in `OptiScaler.ini`:
+1. `SpoofedVendorId=0x8086`
+2. `SpoofedDeviceId=0xe20b`
+3. `SpoofedGPUName=Intel(R) Arc(TM) B580 Graphics`
 
 |**Reported By**
-|ID9442
+|ID9442, TheRazerMD, Um
 |=== 
