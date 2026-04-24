@@ -23,7 +23,7 @@
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> **Working** :muscle: – **613**  
+> **Working** :muscle: – **614**  
 > **Not working** :skull: – **4**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
@@ -463,6 +463,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Rune Factory Guardians of Azuma](Rune-Factory-Guardians-of-Azuma) | ✔️ | | DLSS |   | `EnableFsr3Inputs=false` must be set in OptiScaler.ini to prevent a crash during startup. | [1](https://github.com/user-attachments/assets/ac38a779-bfd0-4505-b874-329010af8c54)
 | Runescape: Dragonwilds | ✔️ | | DLSS, FSR3.1 |   | Early Access game - online co-op or offline singleplayer  | [1](https://github.com/user-attachments/assets/ddd88bf9-298c-4217-94e2-0c5b9b463f16) [2](https://github.com/user-attachments/assets/23fa56d6-bd9e-498d-8864-e5b0f5b2127c)|
 | RV There Yet? | ✔️ |  | DLSS | 🩹 |  |  |
+| [REDACTED] | ✔️ |  | XeSS |  | Only FSR4 and XeSS are usable outputs due to the UE XeSS plugin not providing depth. |  |
 | [Sackboy: A Big Adventure](Sackboy-‐-A-Big-Adventure) | ✔️ | ✅ |  DLSS |   |  | [1](https://github.com/user-attachments/assets/d0cb23bd-9d29-4cfc-86d9-f24509891106) [2](https://github.com/user-attachments/assets/f02d48fc-97d0-442b-97b6-6b618c40cabb) |
 | Sagas of Lumin | ✔️ | | DLSS, FSR3.1 |   | | [1](https://github.com/user-attachments/assets/93b4fe3e-954f-4233-a490-5281ca4335c6) [2](https://github.com/user-attachments/assets/9b0e845a-de03-4cba-ac84-da6359131766) |
 | Saints Row | ✔️ |  | FSR2 |   | Use DX12, requires enabling Non-Linear sRGB Input for FSR4. Works but not worth it because of increased ghosting. | [1](https://github.com/user-attachments/assets/5857a5e6-dc47-4bf8-9135-0256738295df) |  
