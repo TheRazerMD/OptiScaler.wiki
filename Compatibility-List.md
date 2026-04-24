@@ -90,7 +90,7 @@ TEMPLATE FOR NEW ENTRIES
 | Beyond Hanwell | ✔️ |  | DLSS, FSR3.1, XeSS |  |  | [1](https://github.com/user-attachments/assets/1fc55ad4-7ff7-4823-a6cf-67affd8d9a02) [2](https://github.com/user-attachments/assets/ff5568e9-6a76-4674-8969-c4959034dc94) |
 | [Black Myth: Wukong](Black-Myth-Wukong) | ✔️ |  | DLSS, FSR3, FSR4, XeSS | 🩹 |  | [1](https://github.com/user-attachments/assets/a58eb7d6-c8f1-4d15-9692-43678715476a) [2](https://github.com/user-attachments/assets/834b3d00-0e06-40be-bea0-df924ead47c9) |
 | Black One: Blood Brothers | ✔️ |  | DLSS |  | Create a shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/98d134c8-0e35-4e5b-a852-6a1712d22211) [2](https://github.com/user-attachments/assets/7f1bfa8d-562b-49bb-8c04-b00b14ae0f75) |
-| Blacktail | ✔️ |  | DLSS | 🩹 | Run Dx12 version, requires a copy of nvngx_dlss.dll in<br>.\BLACKTAIL\BLACKTAIL\Binaries\Win64. | [1](https://github.com/user-attachments/assets/a3b0aee1-374d-4096-ad55-f0c10e8b7ca1) |
+| Blacktail | ✔️ |  | DLSS | 🩹 | Run Dx12 version, requires a copy of nvngx_dlss.dll in `BLACKTAIL\` `BLACKTAIL\` `Binaries\` `Win64\`. | [1](https://github.com/user-attachments/assets/a3b0aee1-374d-4096-ad55-f0c10e8b7ca1) |
 | Blades of Fire | ✔️ |  | DLSS |  | Use keyboard to navigate through Opti overlay, mouse doesn’t work. | [1](https://github.com/user-attachments/assets/b34f676a-b32b-40eb-8fb3-de8d148f258c) |
 | Bleak Faith: Forsaken | ✔️ |  | DLSS |  | Launch game with -dx12 parameter | [1](https://github.com/user-attachments/assets/84936a42-aa0a-4c32-a5df-f63a904b59fb) |
 | Bleak Haven | ✔️ |  | FSR3.1 |  |  | [1](https://github.com/user-attachments/assets/1dcbf9f2-aca1-4c3e-b385-fd9fa4a1787f) [2](https://github.com/user-attachments/assets/034bc511-025a-4d44-bd1a-957c60fa519b) |
@@ -107,7 +107,7 @@ TEMPLATE FOR NEW ENTRIES
 | Broken Pieces | ✔️ |  | DLSS |  | Create a shortcut and add a -dx12 launch parameter | [1](https://github.com/user-attachments/assets/8fe2f502-7041-4f20-8e1f-f3c3d2203d34) |
 | Brothers: A Tale of Two Sons Remake | ✔️ |  | DLSS | 🩹 | Use [Non-Linear sRGB Input](fsr4-compatibility-list#Image-Quality) to fix screen flicker with FSR4. | [1](https://github.com/user-attachments/assets/cc6978e6-57e9-4c6e-b792-363b7dc6ee4f) |
 | Burning Sword: Death | ✔️ |  | FSR3.1 |  |  | [1](https://github.com/user-attachments/assets/3ff6dab6-ddab-418e-8d5f-c1cdcaa4e848) |
-| Bus Simulator 21 | ✔️ |  | DLSS |  | Run Dx12 version, copy OptiScaler files and nvngx_dlss.dll into \Bus Simulator 21\BusSimulator21\Binaries\Win64 | [1](https://github.com/user-attachments/assets/95f1e56d-6fe8-446d-ae1f-f030517c826c) |
+| Bus Simulator 21 | ✔️ |  | DLSS |  | Run Dx12 version, copy OptiScaler files and nvngx_dlss.dll into `Bus Simulator 21\` `BusSimulator21\` `Binaries\` `Win64\` | [1](https://github.com/user-attachments/assets/95f1e56d-6fe8-446d-ae1f-f030517c826c) |
 | Capes | ✔️ |  | DLSS |  | Create a shortcut and add a -dx12 launch parameter | [1](https://github.com/user-attachments/assets/af1a8338-3772-435f-b0fd-66edf7906af9) |
 | Car Dealer Simulator | ✔️ |  | DLSS, FSR3.1 |  | Create a shortcut and add a -dx12 launch parameter | [1](https://github.com/user-attachments/assets/5daaf8b5-a20e-4395-b8a3-91051984971d) |
 | [Caravan SandWitch](Caravan-Sandwitch) | ✔️ | ✅ | FSR3.1 |  | Crashes without FSR3.1 [Unreal Engine Tweaks](Unreal-Engine-Tweaks) | 🐧[1](https://github.com/user-attachments/assets/5228d065-4ce0-4772-a95c-6f2eb60d1031) |
@@ -196,7 +196,7 @@ TEMPLATE FOR NEW ENTRIES
 | Edge of Eternity | ✔️ |  | DLSS |  |  | [1](https://github.com/user-attachments/assets/c0059e05-f134-46af-8b85-aa00234ca702) |
 | [Elden Ring](Elden-Ring-(ERSS‐FG)) | ✔️ |  | FSR3.1, XeSS |  | Use ERSS-FG mod as basis for Upscaling and FG. | [1](https://github.com/user-attachments/assets/deaab6a1-376f-4655-af10-9a111e3afd4e) |
 | Emissary Zero | ✔️ |  | DLSS |  |  | [1](https://github.com/user-attachments/assets/81fce4e9-9248-4833-9bb0-4e4a7cd86d9b) |
-| Empire of the Ants| ✔️ |  |  DLSS |  | Copy files into<br>.\Empire of the Ants\Empire\Binaries\Win64\ | [1](https://github.com/user-attachments/assets/9204d23d-c9a1-4b1a-a9f7-53d4350f08e9) |
+| Empire of the Ants| ✔️ |  |  DLSS |  | Copy files into `Empire of the Ants\` `Empire\` `Binaries\` `Win64\` | [1](https://github.com/user-attachments/assets/9204d23d-c9a1-4b1a-a9f7-53d4350f08e9) |
 | Empyreal | ✔️ |  | FSR3, XeSS |  |  | [1](https://github.com/user-attachments/assets/2ded9213-b865-484b-b7f2-7df797f2991f) |
 | [Enshrouded](Enshrouded) | ✔️ |  | DLSS |  | Shimmering grass and fog with FSR2/3. | [1](https://github.com/user-attachments/assets/bf955c34-7afd-4157-aea9-ff63bd279b73) |
 | Enotria: The Last Song | ✔️ |  | DLSS, FSR3, XeSS | 🩹 | Run game with -dx12 launch parameter. | [1](https://github.com/user-attachments/assets/ad70015d-da59-4873-b77b-e366b88f54cb) |
@@ -231,7 +231,7 @@ TEMPLATE FOR NEW ENTRIES
 | Finnish Cottage Simulator | ✔️ |  | DLSS, FSR3.1, XeSS |  | FSR3.1 crashes without [Unreal Engine Tweaks](Unreal-Engine-Tweaks). Engine.ini must be created and also made read-only. use Non-Linear sRGB to fix flashing gfx with FSR4. | [1](https://github.com/user-attachments/assets/536337a6-847e-45c3-ae7c-b742b6b5d120) |
 | Firefighting Simulator: Ignite | ✔️ |  | DLSS, FSR3 |  |  | [1](https://github.com/user-attachments/assets/05bc7b8e-36eb-4cfc-9779-070898eae9f8) |
 | Firmament | ✔️ |  | DLSS |  |  | [1](https://github.com/user-attachments/assets/65cd4842-84bb-4393-809f-28dadf40f182) |
-| F.I.S.T.: Forged In Shadow Torch | ✔️ |  | DLSS |  | Copy files to .\F.I.S.T. - Forged In Shadow Torch\ZingangGame\Binaries\Win64 | [1](https://github.com/user-attachments/assets/48c10f08-dd93-4886-8cc8-b4c924dfa4a0) |
+| F.I.S.T.: Forged In Shadow Torch | ✔️ |  | DLSS |  |  | [1](https://github.com/user-attachments/assets/48c10f08-dd93-4886-8cc8-b4c924dfa4a0) |
 | Fishing : North Atlantic Edition | ✔️ |  | DLSS |  |  | [1](https://github.com/user-attachments/assets/c913990b-4990-46ec-8710-7cc995681fda) [2](https://github.com/user-attachments/assets/80aa719d-30ef-4cd7-9116-daa33ed9b79d) |
 | Flipscapes | ✔️ |  | FSR3.1 |  | FSR setting must be changed for Optisclaer to detect it FSR3.1 input. DLSS input is only detected if games is restarted after choosing DLSS |  | [1](https://github.com/user-attachments/assets/498f01b9-072f-4604-ba20-2f8f9ad16158) |
 | [Flintlock: The Siege of Dawn](Flintlock-The-Siege-of-Dawn) | ✔️ |  | DLSS, XeSS | 🩹 | Please Refer To [UE Tweaks](Unreal-Engine-Tweaks) | [1](https://github.com/user-attachments/assets/9dd9a8b0-1d5f-4219-ac0a-a96b50705e9d) |
@@ -301,7 +301,7 @@ TEMPLATE FOR NEW ENTRIES
 | INDUSTRIA | ✔️ | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/995bffa5-c62b-4f98-a987-4ab9028cffe8) |
 | INDUSTRIA 2 Demo | ✔️ |  | DLSS, FSR3.1 | 🩹 |  | [1](https://github.com/user-attachments/assets/b8aea828-723a-49ae-ab5d-1c99186c5c25) |
 | Industry Giant 4 | ✔️ |  | DLSS |  |  | [1](https://github.com/user-attachments/assets/ee1eda42-29bb-48c0-a42f-00fb1de49776) |
-| Infinity Nikki | ✔️ |  | DLSS |  | May occasionally crash during intro videos. You can fix it by removing „Login...“ files from<br>.\Infinity Nikki\X6Game\Content\Movies\. | [1](https://github.com/user-attachments/assets/67e44d99-3305-4298-b04f-dc5d38020480) |
+| Infinity Nikki | ✔️ |  | DLSS |  | May occasionally crash during intro videos. You can fix it by removing Login_ files from `Infinity Nikki\` `X6Game\` `Content\` `Movies\`. | [1](https://github.com/user-attachments/assets/67e44d99-3305-4298-b04f-dc5d38020480) |
 | Influx Redux | ✔️ |  | DLSS, FSR3.1 |  | FSR3 Quality mode has flashing lights on water, use Balanced/Performance modes or DLSS. | [1](https://github.com/user-attachments/assets/9ec4242d-a4d0-475b-b329-b04b7faa3379) |
 | Into the Dead: Our Darkest Days | ✔️ |  | DLSS |  |  | [1](https://github.com/user-attachments/assets/53ca7450-fe94-4a8a-9da8-cba31e0e543d) |
 | inZOI | ✔️ |  | DLSS, FSR |  |  | [1](https://github.com/user-attachments/assets/cbef1271-b25b-41bd-910b-b5adec385247) | 
@@ -398,7 +398,7 @@ TEMPLATE FOR NEW ENTRIES
 | Once Alive | ✔️ |  | DLSS, FSR3 |  |  | [1](https://github.com/user-attachments/assets/3cd14a63-1da6-49c3-ad0c-6e9f381df326) |
 | Orbit.Industries | ✔️ |  | DLSS |  |  | [1](https://github.com/user-attachments/assets/5bad06d7-7b2d-448a-be3e-4decb29fcd3a) |
 | Otherskin | ✔️ |  | DLSS | 🩹 |  | [1](https://github.com/user-attachments/assets/672720b7-5df4-467f-a7a4-8b8ab943df52) |
-|Outcast: A New Beginning | ✔️ |  | DLSS |  | Run game with -dx12 launch option, and set UseNtDllHooks=false in OptiScaler.ini after copying files into<br>.\Outcast - A New Beginning\ O2\Binaries\Win64\. | [1](https://github.com/user-attachments/assets/8e448366-8977-47a5-8452-5acba09978c1) |
+|Outcast: A New Beginning | ✔️ |  | DLSS |  | Run game with -dx12 launch option, and set UseNtDllHooks=false in OptiScaler.ini. | [1](https://github.com/user-attachments/assets/8e448366-8977-47a5-8452-5acba09978c1) |
 | Outriders | ✔️ |  | DLSS |  | Dx12 | [1](https://github.com/user-attachments/assets/dba6e9f4-bd0d-4e23-b2c0-f28bba5651a6) |
 | Outpost: Infinity Siege | ✔️ |  | DLSS, FSR3, XeSS |  |  | [1](https://github.com/user-attachments/assets/71cbbfe3-9beb-4ab6-9fad-b4fac49b80e2) |
 | Pacific Drive | ✔️ | ✅ | DLSS | 🩹 |  | 🐧[1](https://github.com/user-attachments/assets/4f0e228d-6477-4455-9514-49aa1bd5d7d7)
