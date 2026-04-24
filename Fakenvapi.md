@@ -4,7 +4,7 @@
 
 **1.** Download the mod - [**Fakenvapi**](https://github.com/FakeMichau/fakenvapi/releases/latest)  
 
-**2.** Extract the files and transfer `nvapi64.dll` and `fakenvapi.ini` to the same folder as Optiscaler (by the main game exe)   
+**2.** Extract the files and transfer `fakenvapi.dll` and `fakenvapi.ini` to the same folder as Optiscaler (by the main game exe)   
 
 ***
 
