@@ -18,22 +18,21 @@
 |**FG Inputs**
 a|
 * DLSSG via SL -> XeFG/FSR-FG
-** Devs are currently feeding trash inputs into the DLSS-FG HUDless, so only XeFG and FSR4-FG are useable
 * FSR3.1-FG -> XeFG/FSR-FG
-** HUDless here isn't perfect, but is a lot better than the DLSSG one
 
 |**Settings**
 |-
 
 |**Known Issues**
 a|
-* DLSS-FG HUDless is currently broken, so only XeFG and FSR4-FG are useable, FSR3-FG won't work properly
-** `Disable HUDless` option under *Advanced FG Options* will help with smoothness, but HUD will ghost on FSR3-FG
-* If DLSS inputs are causing noticeable shimmer, then use XeSS inputs instead.
+* +++<s>DLSS-FG HUDless is currently broken, so only XeFG and FSR4-FG are useable, FSR3-FG won't work properly</s>+++
+** +++<s>`Disable HUDless` option under *Advanced FG Options* will help with smoothness, but HUD will ghost on FSR3-FG</s>+++
+** *_Seems to be solved since Update 1.4/1.5_*
+* If DLSS inputs are causing noticeable shimmer, then use FSR/XeSS inputs instead.
 
 |**Notes**
 a|
-* -
+* Since *Update 1.4*, Vignetting seems to be properly accounted for FG, so native FSR-FG and XeFG should be working as expected now
 
 |**Reported By**
 |TheRazerMD, Bayu
