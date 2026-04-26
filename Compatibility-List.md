@@ -635,7 +635,7 @@ TEMPLATE FOR NEW ENTRIES
 | Whiskerwood | ✅ | DLSS, FSR3.1, XeSS |  |  | [1](https://github.com/user-attachments/assets/864fa962-3bfe-46fc-a53a-03fb7e22e95c) [2](https://github.com/user-attachments/assets/99fae769-88f0-45c5-9e24-34880a0c761f) |
 | [Wild Hearts](Wild-Hearts) | ✅ | DLSS |  | Works on Linux as `winmm.dll`| [1](https://github.com/user-attachments/assets/092dd1f1-68a4-4a73-afa5-60d479600e68) <br>🐧[1](https://github.com/user-attachments/assets/20e5cda4-d1f5-4919-89e3-4594f022704b) |
 | WILL: Follow the Light | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/9d4f5324-1ced-429b-81f7-95bc48990f2d) |
-| Windrose | ✅ | DLSS, FSR3.1/4 | ✨ |  |  |
+| Windrose | ✅ | DLSS, FSR3.1/4 | ✨ |  | [1](https://github.com/user-attachments/assets/70832a6c-530a-48cf-9c5f-c16a22940a19) |
 | [Witchfire](Witchfire) | ✅ | DLSS, FSR2, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/06b51c7e-a5e1-48a4-9d92-5fcc87809f48) [2](https://github.com/user-attachments/assets/9abbe95e-9c59-42dd-a79b-7e7b44bbade2) [3](https://github.com/user-attachments/assets/8960782d-225f-4f8e-8338-621d941a4f18) |
 | Wo Long: Fallen Dynasty | ✅ | DLSS, XeSS |  |  | [1](https://github.com/user-attachments/assets/3ea4f2fa-04e8-41f8-8e9e-9629f3017298) <br>🐧[1](https://github.com/user-attachments/assets/de32bf22-4af1-4645-a281-d64979b09051) | 
 | Wolfenstein: Youngblood | ➖ | DLSS |  | Linux: ✅. Incompatible with AMD/Intel on Windows as DLSS and RT options cannot be exposed, Nvidia should be fine. |  |
