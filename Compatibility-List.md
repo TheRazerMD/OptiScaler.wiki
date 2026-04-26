@@ -25,6 +25,8 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > [!TIP]  
 > :muscle: **Working** — **619**  
 > * :boom: **Working on a single OS** — **2**  
+>
+> **OptiPatcher Supported** — **171**
 > 
 > :skull: **Not working** — **3**  
 > 
