@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.7.8
+|0.9
 
 |**Filename**
 |`dxgi.dll`, `winmm.dll`
@@ -28,7 +28,6 @@ a|
 |**Notes**
 a|
 * If `dxgi.dll` isn't working, try using OptiScaler as `winmm.dll`
-* Nukems mod worked last time it was tested
 
 |**Reported By**
 |-
