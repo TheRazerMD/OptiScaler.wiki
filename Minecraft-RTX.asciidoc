@@ -1,40 +1,36 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|Latest
+|0.9
 
 |**Filename**
 |`dxgi.dll`, `d3d12.dll`
 
 |**OS**
-|Win 11 24H2
+|W11 24H2
 
 |**GPU**
-|RX 6950XT
+|RX 6950 XT, RTX 3080
 
 |**Upscaler Inputs**
 |DLSS
 
-|**Settings**
-|-
-
-|**FG-Settings**
-|-
+|**FG Inputs**
+|OptiFG
 
 |**Known Issues**
 a| 
-* Requires using a 3rd party launcher (like https://github.com/MCMrARM/mc-w10-version-launcher/releases[MCLauncher] or https://bedrocklauncher.github.io[Bedrock Launcher]) and using Opti as `dxgi.dll` or `d3d12.dll`
-* FSR 3.1 and XeSS 2.0.1 DP4a are flickerfests, FSR 2.1 looks the best maybe
-* Optiscaler Overlay now invokes properly, but mouse input only works in pause menu, while keyboard input always (arrow keys, Tab and Space)
-* Game seems to force DLSS Quality preset by default (only a toggle, no presets), but `UpscaleRatioOverrideEnabled=true` and setting the value `UpscaleRatioOverrideValue=` work (or use the Upscale Ratio Override in the overlay then press Save INI), albeit hit and miss - on 1080p, 1.5, 1.7., 2.0 and 3.0 worked, even random 2.5, but 1.0, 1.2 and 1.3 resulted in black bars and artifacts.
-* Opti can't create the log file (missing permissions)
-* **Old method** - use Opti as `nvngx.dll` and run `EnableSignatureOverride.reg`, use XeSS 1.1
+* Mouse input on the OptiScaler overlay only works in the pause menu, while keyboard input (arrow keys, Tab and Space) always works.
+* Use the Upscale Ratio Override in OptiScaler to increase the upscale ratio from the forced default Quality preset (1.5). Setting the ratio to less than 1.5 results in black bars and artifacts.
+* Log files cannot be created due to missing permissions.
 
 |**Notes**
 a|
-* Tested with MCLauncher
-* https://github.com/user-attachments/assets/559bb8fd-bee4-49bc-b6f7-f3675054527e[GameFolder], https://github.com/user-attachments/assets/f2628e98-0939-4093-93dd-2a4b038b3785[Screenshot 1], https://github.com/user-attachments/assets/4d3c6b6f-c697-4038-a14f-c1666ec54d3c[Screenshot 2]
+* FSR3.1 and XeSS 2.0.1 DP4a are flickerfests, FSR2.1 is better.
+* Tested with MCLauncher.
+** Game folder: https://github.com/user-attachments/assets/559bb8fd-bee4-49bc-b6f7-f3675054527e[1].
+** Game screenshots: https://github.com/user-attachments/assets/f2628e98-0939-4093-93dd-2a4b038b3785[1], https://github.com/user-attachments/assets/4d3c6b6f-c697-4038-a14f-c1666ec54d3c[2].
 
 |**Reported By**
-|TheRazerMD
+|TheRazerMD, Yuchen
 |=== 
