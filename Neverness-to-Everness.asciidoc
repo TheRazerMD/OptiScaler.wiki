@@ -4,7 +4,7 @@
 |0.9.1
 
 |**Filename**
-|`version.dll`, `winhttp.dll`
+|`version.dll`, `winhttp.dll`, `winmm.dll`
 
 |**OS**
 |W11 25H2, CachyOS
@@ -28,7 +28,7 @@ r.FidelityFX.FSR3.UseRHI=0
 ```
 
 * **Set `UseNtDllHooks=false` to hook DLSS inputs (not required for FSR 3.1 inputs).**
-* Presets are hard-coded, so Upscale Ratio Override *doesn't work*.
+* DLSS inputs have hard-coded presets, so Upscale Ratio Override only works on FSR3.1 inputs.
 * DLSSG via Streamline inputs *crash the first time*.
 * DLSS inputs *flicker* on Balanced preset using FSR4. Enable `Non-Linear sRGB Input` in the OptiScaler overlay to fix it at the cost of increased ghosting.
 * OptiFG results in a *white screen*.
@@ -42,5 +42,5 @@ a|
 * FSR3.1 is still used after selecting FSR3 in-game.
 
 |**Reported By**
-|biri, Powder, Asty, azunyan, onehoon, Um
+|biri, Powder, Asty, azunyan, onehoon, Um, Snow
 |=== 
