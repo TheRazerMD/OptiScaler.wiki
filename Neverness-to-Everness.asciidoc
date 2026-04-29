@@ -27,7 +27,7 @@ r.FidelityFX.FSR3.UseNativeDX12=1
 r.FidelityFX.FSR3.UseRHI=0
 ```
 
-* **Set `UseNtDllHooks=false` to hook DLSS inputs (not required for FSR 3.1 inputs).**
+* **Set `UseNtDllHooks=false` to hook DLSS inputs (not required for FSR3.1 inputs).**
 * DLSS inputs have hard-coded presets, so Upscale Ratio Override only works on FSR3.1 inputs.
 * DLSSG via Streamline inputs *crash the first time*.
 * DLSS inputs *flicker* on Balanced preset using FSR4. Enable `Non-Linear sRGB Input` in the OptiScaler overlay to fix it at the cost of increased ghosting.
@@ -37,7 +37,7 @@ r.FidelityFX.FSR3.UseRHI=0
 a|
 * The game's `Engine.ini` file is encrypted, but you don't need to decrypt it.
 * Linux users need to use https://dawn.wine/dawn-winery/dwproton[dwproton].
-* Reflex is unlocked without spoofing.
+* Reflex is unlocked without spoofing by setting `UseNtDllHooks=false`.
 * RT can be used on non-supported cards after enabling spoofing (`Dxgi=true`), turning on RT, then disabling spoofing again (`Dxgi=false`).
 * FSR3.1 is still used after selecting FSR3 in-game.
 
