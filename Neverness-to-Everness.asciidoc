@@ -20,7 +20,7 @@
 
 |**Known Issues**
 a|
-* **FSR3.1 inputs crash by default. Fix it by removing all text from the game's `Engine.ini`, then pasting the following lines:**
+* **FSR3.1 inputs crash by default. Fix it by removing all text from '%LOCALAPPDATA%\HT\Saved_Global\Config\Windows\Engine.ini`, pasting the following lines and making it read-only:**
 ```ini
 [SystemSettings]
 r.FidelityFX.FSR3.UseNativeDX12=1
