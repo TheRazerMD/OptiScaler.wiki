@@ -26,11 +26,12 @@ a|
 * Presets are hard-coded, so Upscale Ratio Override *doesn't work*.
 * DLSSG via Streamline inputs *crash the first time*.
 * DLSS inputs *flicker* on Balanced preset using FSR4. Enable `Non-Linear sRGB Input` in the OptiScaler overlay to fix it at the cost of increased ghosting.
+* OptiFG results in a *white screen*.
 
 |**Notes**
 a|
 * The game's `Engine.ini` file is encrypted and cannot be edited.
 
 |**Reported By**
-|biri, Powder
+|biri, Powder, Asty, azunyan
 |=== 
