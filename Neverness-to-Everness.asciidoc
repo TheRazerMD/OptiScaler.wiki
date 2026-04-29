@@ -21,8 +21,8 @@
 |**Known Issues**
 a|
 * **Set `Dxgi=auto` to expose DLSS inputs as FSR3 inputs crash and FSR3.1 inputs don't work.**
-** Intel GPU users on Windows need to install OptiScaler as `version.dll'
-** Linux users need to use https://dawn.wine/dawn-winery/dwproton[dwproton], install OptiScaler as `d3d12.dll`, and create a `dxvk.conf` file in the game folder with https://github.com/optiscaler/OptiScaler/raw/refs/heads/master/dxvk.conf[these options].
+** Intel GPU users on Windows need to install OptiScaler as `version.dll'.
+** Linux users need to use https://dawn.wine/dawn-winery/dwproton[dwproton] and install OptiScaler as `version.dll`.
 * **Set `UseNtDllHooks=false` or DLSS inputs won't be hooked.**
 * Presets are hard-coded, so Upscale Ratio Override *doesn't work*.
 * DLSSG via Streamline inputs *crash the first time*.
