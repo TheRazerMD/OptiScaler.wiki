@@ -3,7 +3,7 @@
 * [**FG Output**](#fg-output---what-you-select-in-optiscaler-and-want-to-use)  
 * [**Example use cases**](#example-use-cases) 
 * [**XeFG requirements**](#xefg-requirements)  
-* [**List of SL1 games**](#list-of-sl1-games)
+* [**List of SL1 games**](#list-of-streamline-1-sl1-games)
 
 ---
 
