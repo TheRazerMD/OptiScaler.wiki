@@ -1,0 +1,36 @@
+[cols="1,1"]
+|===
+|**Last Tested Version**
+|0.9.1
+
+|**Filename**
+|`d3d12.dll`, `version.dll`, `winhttp.dll`
+
+|**OS**
+|W11 25H2, CachyOS
+
+|**GPU**
+|RX 9070 XT, RTX 3090
+
+|**Upscaler Inputs**
+|DLSS
+
+|**FG Inputs**
+|DLSSG via Streamline
+
+|**Known Issues**
+a|
+* **Set `Dxgi=auto` to expose DLSS inputs as FSR3 inputs crash and FSR3.1 inputs don't work.**
+** Linux users need to use https://dawn.wine/dawn-winery/dwproton[dwproton], install OptiScaler as `d3d12.dll`, and create a `dxvk.conf` file in the game folder with https://github.com/optiscaler/OptiScaler/raw/refs/heads/master/dxvk.conf[these options].
+* **Set `UseNtDllHooks=false` or DLSS inputs won't be hooked.**
+* Presets are hard-coded, so Upscale Ratio Override *doesn't work*.
+* DLSSG via Streamline inputs *crash the first time*.
+* DLSS inputs *flicker* on Balanced preset using FSR4. Enable `Non-Linear sRGB Input` in the OptiScaler overlay to fix it at the cost of increased ghosting.
+
+|**Notes**
+a|
+* The game's `Engine.ini` file is encrypted and cannot be edited.
+
+|**Reported By**
+|biri, Powder
+|=== 
