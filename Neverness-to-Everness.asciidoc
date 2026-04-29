@@ -10,7 +10,7 @@
 |W11 25H2, CachyOS
 
 |**GPU**
-|RX 9070 XT, RTX 3090
+|RX 9070 XT, RTX 3090, Intel Arc 140V
 
 |**Upscaler Inputs**
 |DLSS
@@ -21,7 +21,7 @@
 |**Known Issues**
 a|
 * **Set `Dxgi=auto` to expose DLSS inputs as FSR3 inputs crash and FSR3.1 inputs don't work.**
-** Intel users on Windows need to install OptiScaler as `version.dll'
+** Intel GPU users on Windows need to install OptiScaler as `version.dll'
 ** Linux users need to use https://dawn.wine/dawn-winery/dwproton[dwproton], install OptiScaler as `d3d12.dll`, and create a `dxvk.conf` file in the game folder with https://github.com/optiscaler/OptiScaler/raw/refs/heads/master/dxvk.conf[these options].
 * **Set `UseNtDllHooks=false` or DLSS inputs won't be hooked.**
 * Presets are hard-coded, so Upscale Ratio Override *doesn't work*.
@@ -34,5 +34,5 @@ a|
 * The game's `Engine.ini` file is encrypted and cannot be edited.
 
 |**Reported By**
-|biri, Powder, Asty, azunyan
+|biri, Powder, Asty, azunyan, onehoon
 |=== 
