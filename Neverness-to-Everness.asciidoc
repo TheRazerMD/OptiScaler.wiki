@@ -4,7 +4,7 @@
 |0.9.1
 
 |**Filename**
-|`d3d12.dll`, `version.dll`, `winhttp.dll`
+|`version.dll`, `winhttp.dll`
 
 |**OS**
 |W11 25H2, CachyOS
@@ -13,17 +13,21 @@
 |RX 9070 XT, RTX 3090, Intel Arc 140V
 
 |**Upscaler Inputs**
-|DLSS
+|DLSS, FSR3.1
 
 |**FG Inputs**
-|DLSSG via Streamline
+|DLSSG via Streamline, FSR 3.1 FG
 
 |**Known Issues**
 a|
-* **Set `Dxgi=auto` to expose DLSS inputs as FSR3 inputs crash and FSR3.1 inputs don't work.**
-** Intel GPU users on Windows need to install OptiScaler as `version.dll'.
-** Linux users need to use https://dawn.wine/dawn-winery/dwproton[dwproton] and install OptiScaler as `version.dll`.
-* **Set `UseNtDllHooks=false` or DLSS inputs won't be hooked.**
+* **FSR3.1 inputs crash by default. Fix it by removing all text from the game's `Engine.ini`, then pasting the following lines:**
+```ini
+[SystemSettings]
+r.FidelityFX.FSR3.UseNativeDX12=1
+r.FidelityFX.FSR3.UseRHI=0
+```
+
+* **Set `UseNtDllHooks=false` to hook DLSS inputs (not required for FSR 3.1 inputs).**
 * Presets are hard-coded, so Upscale Ratio Override *doesn't work*.
 * DLSSG via Streamline inputs *crash the first time*.
 * DLSS inputs *flicker* on Balanced preset using FSR4. Enable `Non-Linear sRGB Input` in the OptiScaler overlay to fix it at the cost of increased ghosting.
@@ -31,8 +35,12 @@ a|
 
 |**Notes**
 a|
-* The game's `Engine.ini` file is encrypted and cannot be edited.
+* The game's `Engine.ini` file is encrypted, but you don't need to decrypt it.
+* Linux users need to use https://dawn.wine/dawn-winery/dwproton[dwproton].
+* Reflex is unlocked without spoofing.
+* RT can be used on non-supported cards after enabling spoofing (`Dxgi=true`), turning on RT, then disabling spoofing again (`Dxgi=false`).
+* FSR3.1 is still used after selecting FSR3 in-game.
 
 |**Reported By**
-|biri, Powder, Asty, azunyan, onehoon
+|biri, Powder, Asty, azunyan, onehoon, Um
 |=== 
