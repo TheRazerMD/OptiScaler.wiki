@@ -4,7 +4,7 @@
 |0.9.1
 
 |**Filename**
-|`version.dll`, `winhttp.dll`, `winmm.dll`
+|`version.dll`, `winhttp.dll`, `winmm.dll`, `d3d12.dll` (read notes)
 
 |**OS**
 |W11 25H2, CachyOS
@@ -20,23 +20,28 @@
 
 |**Known Issues**
 a|
-* **FSR3.1 inputs crash by default. Fix it by removing all text from '%LOCALAPPDATA%\HT\Saved_Global\Config\Windows\Engine.ini`, pasting the following lines and making it read-only:**
+* **FSR3.1 inputs crash by default. Fix it by removing all text from `%LOCALAPPDATA%\HT\Saved_Global\Config\Windows\Engine.ini`, pasting the following lines and making it read-only:**
 ```ini
 [SystemSettings]
 r.FidelityFX.FSR3.UseNativeDX12=1
 r.FidelityFX.FSR3.UseRHI=0
 ```
 
-* **Set `UseNtDllHooks=false` to hook DLSS inputs (not required for FSR3.1 inputs).**
+* **Set `UseNtDllHooks=false` in `OptiScaler.ini` to hook DLSS inputs (not required for FSR3.1 inputs).**
 * DLSS inputs have hard-coded presets, so Upscale Ratio Override only works on FSR3.1 inputs.
 * DLSSG via Streamline inputs *crash the first time*.
 * DLSS inputs *flicker* on Balanced preset using FSR4. Enable `Non-Linear sRGB Input` in the OptiScaler overlay to fix it at the cost of increased ghosting.
 * OptiFG results in a *white screen*.
 
+* **To install on Linux:**
+1. Use https://dawn.wine/dawn-winery/dwproton[dwproton].
+2. Install OptiScaler as `d3d12.dll` (or `version.dll`)
+3. (optional if using `version.dll` or don't want to spoof) Create a `dxvk.conf` file in the game folder with https://github.com/optiscaler/OptiScaler/raw/refs/heads/master/dxvk.conf[these options].
+
 |**Notes**
 a|
+* `d3d12.dll` doesn't enable spoofing using OptiScaler.
 * The game's `Engine.ini` file is encrypted, but you don't need to decrypt it.
-* Linux users need to use https://dawn.wine/dawn-winery/dwproton[dwproton].
 * Reflex is unlocked without spoofing by setting `UseNtDllHooks=false`.
 * RT can be used on non-supported cards after enabling spoofing (`Dxgi=true`), turning on RT, then disabling spoofing again (`Dxgi=false`).
 * FSR3.1 is still used after selecting FSR3 in-game.
