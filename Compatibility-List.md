@@ -23,7 +23,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **619**  
+> :muscle: **Working** — **620**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > **OptiPatcher Supported** — **171**
@@ -32,7 +32,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 25 April 2026_
+> _Last updated – 30 April 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -59,6 +59,7 @@ TEMPLATE FOR NEW ENTRIES
 | Ambulance Life: A Paramedic Simulator | ✅ | DLSS, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/6353b20e-6362-4c16-93cd-eb361522e749) |
 | Amid Evil | ✅ | DLSS |  | Linux: use `dxgi.dll`, hudfix=true. | 🐧[1](https://github.com/user-attachments/assets/e24dd648-a7bd-4449-b488-95b8bd8b891c) |
 | Anchor Quest for Atlantis | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/d4c0761c-5247-4e19-ac0c-4b4e0551f407) [2](https://github.com/user-attachments/assets/c1ad44b0-5e6b-4978-90ce-7abf2a26e8d5) |
+| Aphelion | ✅ | DLSS, FSR3.1 |  | Install as `winmm.dll` for Xbox version. | [1](https://github.com/user-attachments/assets/da03c210-c05f-466f-9e4d-bb55db2956ad) |
 | [A Plague Tale: Requiem](A-Plague-Tale-Requiem) | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/83c3ee2d-0879-46a3-be14-d4e54b55c307) |
 | Apocalypse 2.0 | ✅ | DLSS |  | Disable Display Res.MV to fix shimmer issues| [1](https://github.com/user-attachments/assets/42efc3aa-d0eb-445d-860f-8c6114b1f995) |
 | A Quiet Place: The Road Ahead | ✅ | DLSS |  | Use OptiScaler as `winmm.dll`. | [1](https://github.com/user-attachments/assets/565ba961-fbf5-4542-8787-76b8b0e9823b) <br>🐧[1](https://github.com/user-attachments/assets/d26b051b-aaac-48ea-a91c-f08d63ac90c2) |
