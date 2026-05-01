@@ -23,23 +23,23 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **620**  
+> :muscle: **Working** — **621**  
 > * :boom: **Working on a single OS** — **2**  
 >
-> **OptiPatcher Supported** — **171**
+> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **171**  
 > 
 > :skull: **Not working** — **3**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 30 April 2026_
+> _Last updated – 1 May 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
 | GAME NAME | ✅/❌/➖ | DLSS/FSR3.1/XeSS | ✨ (if OptiPatcher supported, otherwise empty) | Notes go here | [#](url) |
 -->
 
-| Game | Compatibility | Upscaler <br>Inputs | [OptiPatcher](https://github.com/optiscaler/OptiPatcher) <br>Support | Notes | Images | 
+| Game | Compatibility | Upscaler <br>Inputs | OptiPatcher <br>Support | Notes | Images | 
 | ---- | :-----------: | :-----------------: | :------------------------------------------------------------------: | ----- | :----: |
 | [171](171) | ✅ | DLSS, FSR3 | ✨ |  |  |
 | [7 Days To Die](7-Days-to-Die) | ✅ | DLSS |  | Make sure **EAC** is disabled. | [1](https://github.com/user-attachments/assets/da4e6e92-cb3b-47cb-b6fd-ffd0748ee0f5), [2](https://github.com/user-attachments/assets/c3e6435d-2aa0-4295-abe6-e376618a467c), [3](https://github.com/user-attachments/assets/15136419-14f1-4b1f-8d14-09b55e63380f) <br>🐧[1](https://github.com/user-attachments/assets/40f725dc-81e2-472b-96ae-821fc7c32384) |
@@ -545,6 +545,7 @@ TEMPLATE FOR NEW ENTRIES
 | Technofumer | ✅ | DLSS, FSR2 |  |  | [1](https://github.com/user-attachments/assets/18688622-a9cb-4d82-bb85-58a680d630e7) |
 | TEKKEN 8 | ✅ | DLSS, FSR2, XeSS | ✨ | Hair is terrible on certain characters, the stage DESCENT INTO SUBCONSCIOUS shows severe graphical artifacts on using Optiscaler FSR4 on the second floor (seems to be either game or FSR4 specific). | [1](https://github.com/user-attachments/assets/02401cb5-2587-433b-94bb-f8c3c85317d2) [2](https://github.com/user-attachments/assets/e4cac364-caaa-449e-a3ce-7bf5d389516b) <br>🐧[1](https://github.com/user-attachments/assets/cf749c64-6104-422f-88b8-79a391f97953) [2](https://github.com/user-attachments/assets/585afd1b-14ce-423a-bdb9-839b28ff971c) [3](https://github.com/user-attachments/assets/60aada13-0641-4b8b-9406-78a8d21feda7) |
 | Tempest Rising | ✅ | DLSS, FSR3 | ✨ | Enable Non-Linear sRGB Input if the screen flashes with FSR4. |[1](https://github.com/user-attachments/assets/25ed12a2-253a-4e89-b6ce-516cbe5b7df8) [2](https://github.com/user-attachments/assets/345e2f7c-0da4-4329-a3b6-dfa6f93d5715) |
+| TerraTech Legion | ✅ | DLSS |  | FSR3.1 inputs don't work. Enable Non-Linear Color Space to fix FSR4 black screen and visual artifacts with DLSS inputs. Game supports DX12 and Vulkan. | [1](https://github.com/user-attachments/assets/84aa416c-dc13-4c09-afdd-fcaf198f8f01) |
 | Test Drive Unlimited Solar Crown | ✅ | DLSS |  |  |[1](https://github.com/user-attachments/assets/c53f249b-93b6-4f93-8f6f-b5108b5a25de) |
 | Testament: The Order of High Human | ✅ | DLSS |  | Create shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/d42c35bd-809c-4da1-8af1-6693f2513f89) | 
 | The Alters| ✅ | DLSS | ✨ | Enabling FSR3 in-game not detected by OptiScaler. DLSS working. | [1](https://github.com/user-attachments/assets/59b05b0a-d791-40b3-b56c-901f9dd17ead) |
