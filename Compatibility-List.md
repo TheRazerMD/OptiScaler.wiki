@@ -225,7 +225,7 @@ TEMPLATE FOR NEW ENTRIES
 | F1 Manager 2024 | ✅ | DLSS | ✨ | FSR2 inputs don't work. Use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) to unlock DLSS without spoofing. |  |
 | Fairy Tail 2 | ✅ | XeSS |  |  | [1](https://github.com/user-attachments/assets/8de919dd-b582-4fb0-ba9e-c3bab581f16c) [2](https://github.com/user-attachments/assets/a5602d24-2308-40ec-9bee-e654cb138019) |
 | Faraday Protocol | ✅ | DLSS |  | Create shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/9dc404a9-ca4f-4018-9ada-58eeb07164c4) |
-| Far Far West Demo | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/c9180957-96e8-4be4-9cf7-5c6aa8f8b4b7) |
+| Far Far West | ✅ | DLSS, FSR3.1 | ✨ |  | [1](https://github.com/user-attachments/assets/a9b2a91c-22c8-4fde-aaf6-a6fd9b3d4367) |
 | Farming Simulator 22 | ✅ | DLSS, FSR3 |  |  | [1](https://github.com/user-attachments/assets/27d3be1b-b8ad-4b6f-a5f0-6addb904629c) <br>🐧[1](https://github.com/user-attachments/assets/c3cd6d07-3919-4443-bd30-1ab90c02338a) |
 | Farming Simulator 25 | ✅ | DLSS, FSR3, XeSS |  | Ensure Detours API Hooking is enabled in RTSS overlay | [1](https://github.com/user-attachments/assets/4921cc63-d5ec-4bea-9e7f-69b8dbdbba20) |
 | FATAL FRAME II: Crimson Butterfly REMAKE | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/ecf285b4-7179-458b-b6b0-307605421138) |
@@ -304,7 +304,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Indiana Jones and the Great Circle](Indiana-Jones-and-the-Great-Circle) | ✅ | DLSS, FSR3.1, XeSS |  | For Linux, FSR4 VK w/DX12 requires latest Proton 11 | [1](https://github.com/user-attachments/assets/95cba7c4-a474-43df-bdbf-c154ec6bb555) [2](https://github.com/user-attachments/assets/c7679ace-3521-4aef-ae51-ee40a3cc5fd8) [3](https://github.com/user-attachments/assets/9ed90e20-4753-46f4-a58b-c430ecc1b70a) <br>🐧[1](https://github.com/user-attachments/assets/10355e67-2c8b-4255-9c62-d63184f6b9af) |
 | Indika | ✅ | DLSS | ✨ |  |[1](https://github.com/user-attachments/assets/5158b129-3696-49b2-b0d1-e669d9d6e1e3) |
 | INDUSTRIA | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/995bffa5-c62b-4f98-a987-4ab9028cffe8) |
-| INDUSTRIA 2 Demo | ✅ | DLSS, FSR3.1 | ✨ |  | [1](https://github.com/user-attachments/assets/b8aea828-723a-49ae-ab5d-1c99186c5c25) |
+| INDUSTRIA 2 | ✅ | DLSS, FSR3.1 | ✨ |  | [1](https://github.com/user-attachments/assets/08cef7ec-9e77-4adf-96b7-c0febfdb0cf8) [2](https://github.com/user-attachments/assets/e38dba44-ca01-4c74-b1c2-e1d916bcc867) |
 | Industry Giant 4 | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/ee1eda42-29bb-48c0-a42f-00fb1de49776) |
 | Infinity Nikki | ✅ | DLSS |  | May occasionally crash during intro videos. You can fix it by removing Login_ files from `Infinity Nikki\` `X6Game\` `Content\` `Movies\`. | [1](https://github.com/user-attachments/assets/67e44d99-3305-4298-b04f-dc5d38020480) |
 | Influx Redux | ✅ | DLSS, FSR3.1 |  | FSR3 Quality mode has flashing lights on water, use Balanced/Performance modes or DLSS. | [1](https://github.com/user-attachments/assets/9ec4242d-a4d0-475b-b329-b04b7faa3379) |
