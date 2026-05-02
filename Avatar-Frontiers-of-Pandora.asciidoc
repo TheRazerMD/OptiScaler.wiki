@@ -23,14 +23,15 @@
 
 |**Known Issues**
 a|
-* Spoofing causes abnormally dark shadows.
+* Spoofing causes abnormally dark shadows and noticeable performance overhead - _disabled by default_
 * Preset ratios are hard-coded and cannot be overridden by OptiScaler; Ultra Quality is 1.2 ratio, scaling mode "Biased" seems to dynamically alter the ratio, and scaling mode "Off" forces DLAA/Native AA (1.0 scaling) for the upscaler.
 
 |**Notes**
 a|
-* XeSS inputs are locked to Intel cards using latest XeSS DLLS. Use FSR3.1 inputs on AMD.
+* XeSS inputs are locked to Intel cards using latest XeSS DLLs. Use FSR3.1 inputs on AMD.
 * The game's native XeFG implementation is broken.
-* Spoofing is off by default as AMD users can unlock DLSS-FG inputs without it. Intel users should use FSR 3.1 FG inputs.
+* Spoofing is off by default as AMD users can unlock and use DLSS-FG inputs without it (FGs are decoupled). Intel users should use FSR 3.1 FG inputs until Ubisoft fixes native XeFG.
+** DLSS inputs are locked, but not an issue since FSR inputs work fine
 
 |**Reported By**
 |TheRazerMD, Bayu, onehoon
