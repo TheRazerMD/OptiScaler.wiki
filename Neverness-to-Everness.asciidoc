@@ -43,7 +43,8 @@ a|
 * `d3d12.dll` doesn't enable spoofing using OptiScaler.
 * The game's `Engine.ini` file is encrypted, but you don't need to decrypt it.
 * Reflex is unlocked without spoofing by setting `UseNtDllHooks=false`.
-* RT can be used on non-supported cards after enabling spoofing (`Dxgi=true`), turning on RT, then disabling spoofing again (`Dxgi=false`).
+* To enable RT/PT on non-supported cards, set `Dxgi=true` and if your card has less than 12 GB of VRAM, also set `DxgiVRAM=12`.
+** Spoofing can be disabled after enabling RT/PT by setting `Dxgi=false`.
 * FSR3.1 is still used after selecting FSR3 in-game.
 
 |**Reported By**
