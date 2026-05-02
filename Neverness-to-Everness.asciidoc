@@ -28,7 +28,6 @@ r.FidelityFX.FSR3.UseRHI=0
 ```
 
 * **Set `UseNtDllHooks=false` in `OptiScaler.ini` to hook DLSS inputs (not required for FSR3.1 inputs).**
-* DLSS inputs have hard-coded presets, so Upscale Ratio Override only works on FSR3.1 inputs.
 * DLSSG via Streamline inputs *crash the first time*.
 * DLSS inputs *flicker* on Balanced preset using FSR4. Enable `Non-Linear sRGB Input` in the OptiScaler overlay to fix it at the cost of increased ghosting.
 * OptiFG results in a *white screen*.
