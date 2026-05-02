@@ -23,7 +23,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **622**  
+> :muscle: **Working** — **623**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **171**  
@@ -689,4 +689,5 @@ TEMPLATE FOR NEW ENTRIES
 | [RUINER](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/2ffece28-4af4-47fb-a077-825a8e69ff70) |
 | [Spyro Reignited Trilogy](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/6d570b8b-7b7f-4885-8251-a46915658479) |
 | [STAR WARS Jedi: Fallen Order](STAR-WARS-Jedi-Fallen-Order) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/cc3f5b42-453c-45c8-a3c6-828b756331ac) [2](https://github.com/user-attachments/assets/82915fd2-8b3d-4503-ad31-1ba4e777bdfb) |
+| [Stray](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/f0e68ec3-22a7-474b-9bc1-8697a5abe380) |
 | [Styx: Shards of Darkness](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | **Requires extra Engine.ini commands**, check Luma UE link | [1](https://github.com/user-attachments/assets/9987e8f4-5459-464f-aa96-1ea8c6cbe101) | 
