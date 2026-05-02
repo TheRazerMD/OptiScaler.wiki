@@ -26,10 +26,9 @@ a|
 |**Known Issues**
 a|
 * _OptiScaler depends on REF bypassing Crapcom's anti-modding DRM, so expect crashes after new game updates until REF gets updated_
-* *Latest game update seems to cause some massive stuttering with REF + XeFG* - check below for solution
-* *XeFG* seems to disable the *REF overlay*
-* If it's similar to MH Wilds, *DLSSG via SL -> XeFG may crash on boot* - seems to depend on the vendor???
-** _Works on 9070XT and 5070 Ti_
+* *REF + XeFG currently cause heavy intermittent stuttering (seems to be a REF issue?)* - check below for solution
+** *Adding SpecialK* to the mix fixes the stuttering issue
+* *XeFG* also disables the *REF overlay*
 
 |**Notes**
 a|
@@ -47,10 +46,11 @@ a|
 ** Download https://github.com/SpecialKO/SpecialK/releases[SpecialK]
 ** Create `plugins` folder, transfer SpecialK64.dll inside
 ** Rename SpecialK64.dll to `dxgi.dll` to match Opti install
+*** _Tested working on 9070XT_
 
----
-
-* _Set `Dxgi=false` if on *AMD/Intel* as SL Spoof already unlocks everything DLSS related (autoapplied in 0.9)_
+* Another combo with SpecialK
+** OptiScaler as `d3d12.dll` + SK as `dxgi.dll` + REF as `dinput8.dll`
+*** _Tested working on 9070XT_
 
 |**Reported By**
 |TheRazerMD
