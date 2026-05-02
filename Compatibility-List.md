@@ -23,7 +23,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **621**  
+> :muscle: **Working** — **622**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **171**  
@@ -32,7 +32,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 1 May 2026_
+> _Last updated – 2 May 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -401,6 +401,7 @@ TEMPLATE FOR NEW ENTRIES
 | Oddsparks: An Automation Adventure | ✅ | DLSS |  | Enable Non-Linear sRGB Input to fix flicker with FSR4. | [1](https://github.com/user-attachments/assets/ed3e28a1-790a-48a3-bb36-91652588759b) |
 | Of Ash and Steel Demo | ✅ | DLSS, FSR2.1 | ✨ | Create a shortcut with -dx12 launch parameter to fix crashing when FSR is selected. | [1](https://github.com/user-attachments/assets/b99caabf-daf3-4285-846b-8fcc030bc9b1) [2](https://github.com/user-attachments/assets/bb3b7f81-565d-4bdf-860d-920ed3a1fe33) |
 | Once Alive | ✅ | DLSS, FSR3 |  |  | [1](https://github.com/user-attachments/assets/3cd14a63-1da6-49c3-ad0c-6e9f381df326) |
+| Only Climb: Better Together | ✅ | FSR3 |  | FSR 3 FG inputs are broken. Game supports DX12 and DX11. | [1](https://github.com/user-attachments/assets/c0a8fcb3-d47a-4f96-8d61-9e76140da31a) |
 | Orbit.Industries | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/5bad06d7-7b2d-448a-be3e-4decb29fcd3a) |
 | Otherskin | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/672720b7-5df4-467f-a7a4-8b8ab943df52) |
 |Outcast: A New Beginning | ✅ | DLSS |  | Run game with -dx12 launch option, and set UseNtDllHooks=false in OptiScaler.ini. | [1](https://github.com/user-attachments/assets/8e448366-8977-47a5-8452-5acba09978c1) |
