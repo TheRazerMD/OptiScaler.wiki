@@ -1,19 +1,19 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9
+|0.9.1
 
 |**Filename**
 |`dxgi.dll`, `winmm.dll`
 
 |**OS**
-|W11 24H2
+|W11 24H2, CachyOS
 
 |**GPU**
 |RX 6800 XT, RX 9070 XT, RTX 3080
 
 |**Upscaler Inputs**
-|DLSS, FSR3.1 (AMD only), XeSS (Intel only)
+|DLSS, FSR3.1 (AMD only), XeSS (read notes)
 
 |**FG Inputs**
 |DLSSG via Streamline, Nukem's DLSSG, OptiFG
