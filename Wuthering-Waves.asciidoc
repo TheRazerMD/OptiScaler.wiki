@@ -20,6 +20,7 @@
 
 |**Known Issues**
 a|
+* FSR inputs disable SSR, and XeSS inputs are blurry. DLSS inputs are recommended.
 * FSR FG output crashes with DLSSG via Streamline inputs.
 ** Use Nukem's DLSSG inputs to use FSR 3.1 FG, and use OptiFG inputs for FSR 4 FG.
 * On Linux, the upscaler doesn't get hooked using Proton-CachyOS 11. Use Proton-GE instead.
