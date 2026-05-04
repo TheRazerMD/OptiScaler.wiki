@@ -25,6 +25,12 @@
 a|
 * **Game has anticheat, so testing on your own responsibility!**
 
+---
+
+* *Game detects unsupported software and shuts down.*
+** Use signed OptiScaler builds such as 0.9+ or 0.7.8.
+** Unsigned FFX DLLs get detected and blocked _(meaning FSR4 INT8 won't work)_
+
 |**Notes**
 a|
 * If `dxgi.dll` isn't working, try using OptiScaler as `winmm.dll`
