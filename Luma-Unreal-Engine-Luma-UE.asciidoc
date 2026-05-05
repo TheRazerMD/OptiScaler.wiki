@@ -20,7 +20,7 @@
 
 |**Known Issues**
 a|
-* *_Always check https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#unreal-engine[Luma UE] page if anything special is needed!_*
+* *_Always check https://github.com/Filoppi/Luma-Framework/wiki#unreal-engine[Luma UE] page if anything special is needed!_*
 * Might have to set *Vsync OFF* under Vsync Settings in Opti Overlay if there's a Vsync(-like) FPS cap 
 ** _Seems to be caused by Reshade/Luma_
 * If crashing or seeing the non-DX11 device error, *Linux* users and *Win 10 + FSR4* users might require setting `DontCreateD3D12DeviceForLuma=true` in *OptiScaler.ini*
@@ -28,7 +28,7 @@ a|
 |**Notes**
 a|
 * *HOW TO GET OPTISCALER WORKING WITH LUMA*  
-* Download **Luma UE** - https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#unreal-engine[Luma Framework Unreal Engine]  
+* Download **Luma UE** - https://github.com/Filoppi/Luma-Framework/wiki#unreal-engine[Luma Framework Unreal Engine]  
 * Extract *Luma UE* and *OptiScaler files* to the game exe folder
 
 ---
