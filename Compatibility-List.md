@@ -23,7 +23,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **623**  
+> :muscle: **Working** — **629**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **171**  
@@ -32,7 +32,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 2 May 2026_
+> _Last updated – 5 May 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -661,7 +661,7 @@ TEMPLATE FOR NEW ENTRIES
 
 Separate compatibility table for the pretty cool **Luma Framework** _generic mod that replaces default UE4/UE5 TAA implementation with DLSS (DLAA) or FSR3.  
 At the moment it requires **DX11**._
-* [Github page](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#unreal-engine)
+* [Github page](https://github.com/Filoppi/Luma-Framework/wiki#unreal-engine)
 * **It's important to check their UE compatibility list as it mentions additional requirements per every tested game** - _adding commands to Engine.ini, requiring specific in-game AA settings etc._
 
 >[!NOTE]
@@ -678,16 +678,22 @@ TEMPLATE FOR NEW ENTRIES
 
 | Game | Compatibility | Upscaler <br>Inputs | Notes  | Images | 
 | ---- | :-----------: | :-----------------: | ------ | :----: |
-| [Darksiders III](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/f74dfd85-8d27-44e6-a260-8c267c334abb) [2](https://github.com/user-attachments/assets/1b15141c-ac65-43f7-b6a8-fdee55504dca) |
+| [Aliens: Fireteam Elite](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/f40f5b22-2bfc-4812-b8d1-eb10768a4ef1) |
+| [Bloodstained: Ritual of the Night](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | Disable `Frame Smoothing` in game settings to unlock FPS | [1](https://github.com/user-attachments/assets/978f8501-cbea-4a71-985a-816bb88702b5) |
+| [Breathedge](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/b7047753-61ac-4a82-a2d6-2b420d860bd0) |
+| [Crash Bandicoot 4: It’s About Time](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | In-game: at least Medium (2x) Antialiasing Quality | [1](https://github.com/user-attachments/assets/560c3b99-b168-473c-ab10-f4ddd53ad7b7) |
+| [Darksiders III](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | In-game: AA Epic | [1](https://github.com/user-attachments/assets/f74dfd85-8d27-44e6-a260-8c267c334abb) [2](https://github.com/user-attachments/assets/1b15141c-ac65-43f7-b6a8-fdee55504dca) |
 | [Little Nightmares](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/f9d31465-d0b6-4d48-89d0-d0166dcb6dba) |
 | [Little Nightmares II](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/089af40d-bae4-41d6-9894-8c8f6999b1cd) |
-| [MOTHERGUNSHIP](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | **Requires extra Engine.ini commands**, check Luma UE link | [1](https://github.com/user-attachments/assets/471b35a1-0d4e-4590-b4e3-519a15394034) |
-| [Psychonauts 2](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/f8a80f48-787d-47e4-8a35-801cb08342b7) |
+| [MOTHERGUNSHIP](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | **Requires extra Engine.ini commands**, check [Luma UE table](https://github.com/Filoppi/Luma-Framework/wiki#unreal-engine) | [1](https://github.com/user-attachments/assets/471b35a1-0d4e-4590-b4e3-519a15394034) |
+| [Psychonauts 2](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | Requires `-dx11` launch argument | [1](https://github.com/user-attachments/assets/f8a80f48-787d-47e4-8a35-801cb08342b7) |
 | [Redeemer Enhanced Edition](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/95b29b79-3ac2-44be-836c-8a182c3d3993) |
-| [Redout Enhanced Edition](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/ecd51629-9b3f-40ca-ac4e-48e8f9f11efb) |
-| [Remnant: From the Ashes](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | **Requires extra Engine.ini commands**, check Luma UE link | [1](https://github.com/user-attachments/assets/8175337c-792d-446b-9bac-ba915071d888) [2](https://github.com/user-attachments/assets/311db8a2-86ac-442f-858b-a2e91f3dc1e2) |
+| [Redout Enhanced Edition](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | Requires `-dx11` launch argument | [1](https://github.com/user-attachments/assets/ecd51629-9b3f-40ca-ac4e-48e8f9f11efb) |
+| [Remnant: From the Ashes](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | **Requires extra Engine.ini commands**, check [Luma UE table](https://github.com/Filoppi/Luma-Framework/wiki#unreal-engine) | [1](https://github.com/user-attachments/assets/8175337c-792d-446b-9bac-ba915071d888) [2](https://github.com/user-attachments/assets/311db8a2-86ac-442f-858b-a2e91f3dc1e2) |
 | [RUINER](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/2ffece28-4af4-47fb-a077-825a8e69ff70) |
-| [Spyro Reignited Trilogy](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/6d570b8b-7b7f-4885-8251-a46915658479) |
+| [Spyro Reignited Trilogy](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | In-game: High TAA | [1](https://github.com/user-attachments/assets/6d570b8b-7b7f-4885-8251-a46915658479) |
 | [STAR WARS Jedi: Fallen Order](STAR-WARS-Jedi-Fallen-Order) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/cc3f5b42-453c-45c8-a3c6-828b756331ac) [2](https://github.com/user-attachments/assets/82915fd2-8b3d-4503-ad31-1ba4e777bdfb) |
 | [Stray](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/f0e68ec3-22a7-474b-9bc1-8697a5abe380) |
-| [Styx: Shards of Darkness](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | **Requires extra Engine.ini commands**, check Luma UE link | [1](https://github.com/user-attachments/assets/9987e8f4-5459-464f-aa96-1ea8c6cbe101) | 
+| [Styx: Shards of Darkness](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | **Requires extra Engine.ini commands**, check [Luma UE table](https://github.com/Filoppi/Luma-Framework/wiki#unreal-engine) | [1](https://github.com/user-attachments/assets/9987e8f4-5459-464f-aa96-1ea8c6cbe101) |
+| [Trek to Yomi](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/b8d2f858-b5d5-47a1-b503-b3b1a7e047ff) |
+| [Vampyr](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | In-game: AA TXAA 6X, check [PCGW entry](https://www.pcgamingwiki.com/wiki/Vampyr) to remove 62fps cap | [1](https://github.com/user-attachments/assets/16756ddd-5a8d-4287-bcde-2dc0646b8c58) |
