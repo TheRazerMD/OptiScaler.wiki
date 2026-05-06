@@ -35,7 +35,7 @@ a|
 
 |**Notes**
 a|
-
+* When using DLSSG via SL make sure you actually enabled DLSSG in the game options as otherwise hudless will be missing
 
 |**Reported By**
 |TheRazerMD
