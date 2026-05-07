@@ -23,7 +23,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **629**  
+> :muscle: **Working** — **630**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **171**  
@@ -32,7 +32,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 5 May 2026_
+> _Last updated – 7 May 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -428,6 +428,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Prey (2017)](Prey-Luma-Remastered-mod) | ✅ | DLSS |  | Requires Prey Luma Remastered mod and carefully reading the [compatibility entry](Prey-Luma-Remastered-mod) | [1](https://github.com/user-attachments/assets/fdcff634-eca6-4152-80e9-0d80b1d0d48a) [2](https://github.com/user-attachments/assets/b23c6598-44bd-4810-862d-424c73694e5b) |
 | Project Borealis: Prologue | ✅ | DLSS, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/56f0f846-8b06-4ef3-874a-ce85f7ecc4d6) |
 | Project Songbird Teaser: Faceless | ✅ | DLSS |  | Enable dynamic resolution scaling in-game for DLSS inputs. FSR inputs don't work. | [1](https://github.com/user-attachments/assets/d188576a-d224-4927-bf90-fd1bfd349290) |
+| Project: Station Demo | ✅ | DLSS |  | Use `-force-d3d12` launch option. FSR3 inputs don't work. Enabling `Allow Async` using FSR FG output crashes the game, and XeFG output doesn't work. | [1](https://github.com/user-attachments/assets/92910c8a-43df-4207-afc6-1849ef763c4a) |
 | Promise Mascot Agency | ✅ | DLSS, XeSS |  |  | [1](https://github.com/user-attachments/assets/a24beb33-5887-4742-973d-a361cce2ea2b) |
 | Psycho Fear | ✅ | DLSS |  | Use Non-Linear sRGB Input to fix screen flicker with FSR4. | [1](https://github.com/user-attachments/assets/a4c50666-d12c-4bd7-80f5-9f04f6bc3784) |
 | Pumpkin Jack | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/e5bd1376-feac-4bea-b9da-165794efeaad) |
