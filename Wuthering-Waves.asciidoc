@@ -21,8 +21,11 @@
 |**Known Issues**
 a|
 * FSR inputs disable SSR, and XeSS inputs are blurry. DLSS inputs are recommended.
-* FSR FG output crashes with DLSSG via Streamline inputs.
-** Use Nukem's DLSSG inputs to use FSR 3.1 FG, and use OptiFG inputs for FSR 4 FG.
+* *FSR-FG output crashes* with DLSSG via Streamline inputs (probably also with OptiFG) - *_no solution_*
+** _Use Nukem's DLSSG inputs to use FSR 3.1 FG or DLSSG via SL -> XeFG_
+
+---
+
 * On Linux, the upscaler doesn't get hooked using Proton-CachyOS 11. Use Proton-GE instead.
 * To unlock DLSS and DLSS-FG inputs (locked by the game to specific cards), paste this at `Wuthering Waves\Wuthering Waves Game\Client\Content\Config\Windows\DeviceProfiles.ini`:
 ** *_Might not be needed for the Steam version._*
