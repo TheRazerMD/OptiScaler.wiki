@@ -28,6 +28,7 @@ a|
 a|
 * If you're trying to use OptiFG for XeFG, it requires using *default Gamma/Brightness*
 ** This means HUDfix probably won't work for HDR users
+* DLSS Upscaler Inputs might cause flickering, switch to XeSS in the game options
 
 |**Notes**
 a|* Run in DirectX 12 mode.
