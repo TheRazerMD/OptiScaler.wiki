@@ -23,7 +23,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **630**  
+> :muscle: **Working** — **632**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **171**  
@@ -32,7 +32,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 7 May 2026_
+> _Last updated – 10 May 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -84,6 +84,7 @@ TEMPLATE FOR NEW ENTRIES
 | Automation - The Car Company Tycoon Game | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/caf7c104-0be0-4d2a-8242-7b2e5dc1b777) |
 | [Avatar: Frontiers of Pandora](Avatar-Frontiers-of-Pandora) | ✅ | DLSS, FSR3.1, XeSS |  | Spoofing disabled by default since it seems to break interior ray tracing (too dark). | [1](https://github.com/user-attachments/assets/7f5468df-4ba7-4c36-a28d-100382997d17) [2](https://github.com/user-attachments/assets/8631587d-16ee-47df-97d4-2668747a35ec) |
 | [Avowed](Avowed) | ✅ | DLSS, FSR3 | ✨ | FSR4 requires **AutoExposure ON**, check the Compat entry | [1](https://github.com/user-attachments/assets/8fd1e3f0-ede0-4590-8a06-bbe261b0786a) [2](https://github.com/user-attachments/assets/602c15a8-3e9a-42ff-9779-fee10d6f6c7f) [3](https://github.com/user-attachments/assets/cd7f537c-c632-4ee5-b554-4e379911181b) |
+| Backrooms Lost Runners Demo | ✅ | DLSS |  | Requires [these UE tweaks](Unreal-Engine-Tweaks#enable-dlss--streamline--dlss-g) for DLSSG inputs. | [1](https://github.com/user-attachments/assets/da1dbfd7-c75e-4bfd-b0ee-cb0634851275) |
 | Baldur’s Gate 3 | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/a4d12eb9-b1d5-4cd0-be19-10ebd10d4e9d) <br>🐧[1](https://github.com/user-attachments/assets/02f349fa-f3ea-450b-80e4-a8605f5cad22) |
 | Ballads of Hongye | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/5d898149-0ab8-4464-9f4a-52eee5719a33) [2](https://github.com/user-attachments/assets/8d0d638f-8b16-409a-810d-59ebcad5804c) |
 | Ballex 2: The Hanging Gardens| ✅ | DLSS |  | Unity DX12 game | [1](https://github.com/user-attachments/assets/4e33bcbe-e327-49b6-a3c9-e1f2510afd18) |
@@ -135,6 +136,7 @@ TEMPLATE FOR NEW ENTRIES
 | Commandos: Origins | ✅ | DLSS, FSR3.1 | ✨ |  | [1](https://github.com/user-attachments/assets/1a1de561-5b97-4de8-9a27-958e96484661) [2](https://github.com/user-attachments/assets/ac2e13f9-ec7d-4ae0-9787-0576aa59e8dd) |
 | Company of Heroes 3 | ✅ | FSR2 |  |  | [1](https://github.com/user-attachments/assets/a98b1dd0-1792-47d1-949a-f53c593771cf) |
 | [Control Ultimate Edition](Control-Ultimate-Edition) | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/949e99eb-974b-4ee2-b2d8-f38381667bdb) [2](https://github.com/user-attachments/assets/6b5f0c32-e6a8-47f6-b47f-3c945cfed73e) <br>🐧[1](https://github.com/user-attachments/assets/88703be5-6f25-4527-9fb1-7804cd88d846) |
+| CoopRooms Demo | ✅ | FSR3.1/4 |  | DLSS inputs don't work. DLSS-FG inputs require selecting DLSS in-game. | [1](https://github.com/user-attachments/assets/8c3c1a2a-caf2-453a-9f59-dc92f919188a) |
 | Creatures of Ava | ✅ | DLSS, FSR3.1 |  |  | [1](https://github.com/user-attachments/assets/38bab100-3496-460d-9bbc-49cfc7b6215f) [2](https://github.com/user-attachments/assets/3e11e934-4029-4ad3-a3e1-f610c84214d1) [3](https://github.com/user-attachments/assets/17c69984-941c-49fa-9166-84bff691b31f) |
 | Crime Boss: Rockay City | ✅ | DLSS, XeSS |  | Online co-op game, does not use anticheat | [1](https://github.com/user-attachments/assets/4594e508-21d5-469d-b86c-039d1914e7b9) [2](https://github.com/user-attachments/assets/e1b81a4a-6fe3-453b-bdf4-a14f90516d64) |
 | [Crimson Desert](Crimson-Desert) | ✅ | DLSS, FSR3.1/4 |  |  | [1](https://github.com/user-attachments/assets/d51f66fc-e3e0-48cd-89f5-f1000149c5c1) [2](https://github.com/user-attachments/assets/c947447f-9f1d-450a-84c9-6837f9393547) |
