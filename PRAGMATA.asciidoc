@@ -52,9 +52,11 @@ a|
 ** Rename SpecialK64.dll to `dxgi.dll` to match Opti install
 *** _Tested working on 9070XT_
 
-* *Another combo with SpecialK*
+* Other possible combos with SpecialK
 ** OptiScaler as `d3d12.dll` + SK as `dxgi.dll` + REF as `dinput8.dll`
 *** _Tested working on 9070XT_
+** Opti as `d3d12.dll` + SK as `dxgi.dll` + REF as `ReShade64.dll`
+** Opti as `dxgi.dll` + SK as `dxgi.dll` in `plugins` + REF as `ReShade64.dll`
 
 |**Reported By**
 |Flameancer, Bayu, Cod
