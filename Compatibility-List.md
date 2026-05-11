@@ -10,6 +10,8 @@
 > [!NOTE]
 > For **Luma/Luma UE mods**, check [Luma Unreal Engine](#luma-unreal-engine) 
 >   
+> For **compatibility with other mods** (Reshade, SpecialK), check [this entry](https://github.com/optiscaler/OptiScaler/wiki/Compatibility-with-other-mods-(Reshade,-SpecialK))
+>  
 > For **general FSR4 info**, check [FSR4 Compatibility List](FSR4-Compatibility-List)  
 
 ## Editing the Compatibility list 
