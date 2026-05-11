@@ -5,7 +5,7 @@
 > FSR4 injection is working unless stated otherwise.                                                                                        
 > The list below includes tested games, configuration options and reported issues with possible workarounds shared by our community members.  
 >  
-> _**Click the game name to open its compatibility entry!**_
+> _**`Click the blue game name to open its compatibility entry!`**_
 
 > [!NOTE]
 > For **Luma/Luma UE mods**, check [Luma Unreal Engine](#luma-unreal-engine) 
@@ -23,7 +23,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **632**  
+> :muscle: **Working** — **633**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **171**  
@@ -32,7 +32,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 10 May 2026_
+> _Last updated – 11 May 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -233,6 +233,7 @@ TEMPLATE FOR NEW ENTRIES
 | FATAL FRAME II: Crimson Butterfly REMAKE | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/ecf285b4-7179-458b-b6b0-307605421138) |
 | Ferocious | ✅ | DLSS |  | Unity DX11 game | [1](https://github.com/user-attachments/assets/5e59c941-bf61-4dfa-840f-849ad12f02d0) [2](https://github.com/user-attachments/assets/d43b681b-5512-453b-ad09-ff4c3b23b519) |
 | [FINAL FANTASY VII REBIRTH](FINAL-FANTASY-VII-REBIRTH) | ✅ | DLSS | ✨ | Use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) for AMD/Intel to avoid any extra spoofing performance overhead or stutters | [1](https://github.com/user-attachments/assets/d4e0a57a-4f7d-48ba-ab07-5183006d8fea) [2](https://github.com/user-attachments/assets/6ee5e3f7-a3f5-47ab-b71f-d9b2e7a71756) |
+| [FINAL FANTASY VII REMAKE INTERGRADE](FINAL-FANTASY-VII-REMAKE-INTERGRADE) | ✅ | DLSS |  | Requires FF7 Remake Luma mod, requires running the game in DX11 mode - add `-dx11` launch command | [1](https://github.com/user-attachments/assets/3daaff9d-a3d5-4edb-ae65-dd215c0c459f) |
 | [FINAL FANTASY XIV: Dawntrail](Final-Fantasy-XIV-Dawntrail) | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/86f03747-3a4c-4660-a464-1b9d408034f8) [2](https://github.com/user-attachments/assets/cfb4f0cd-03aa-4bf1-b09c-4b4fd857b188) |
 | [FINAL FANTASY XVI](FINAL-FANTASY-XVI) | ✅ | DLSS, FSR3.1, XeSS |  | Might require enabling [Non-Linear PQ Input](#Image-Quality) for better image quality with FSR4. | [1](https://github.com/user-attachments/assets/63cac11e-8732-4266-a61f-882ce58cb0e0) [2](https://github.com/user-attachments/assets/49242536-5ac1-4fba-9496-99993d382e5b) [3](https://github.com/user-attachments/assets/7accee22-4603-4429-b2ed-3e2ce4395ce4) [4](https://github.com/user-attachments/assets/4530911f-7c29-4f10-9e0a-e4b79fe69325) |
 | Finnish Cottage Simulator | ✅ | DLSS, FSR3.1, XeSS |  | FSR3.1 crashes without [Unreal Engine Tweaks](Unreal-Engine-Tweaks). Engine.ini must be created and also made read-only. use Non-Linear sRGB to fix flashing gfx with FSR4. | [1](https://github.com/user-attachments/assets/536337a6-847e-45c3-ae7c-b742b6b5d120) |
