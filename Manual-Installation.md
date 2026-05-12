@@ -89,8 +89,8 @@ For more info, please check [Readme - How it works?](https://github.com/optiscal
 > ### OptiScaler supports these filenames:
 > * dxgi.dll 
 > * winmm.dll
-> * d3d12.dll _(from 0.7.7 nightlies)_  
-> * dbghelp.dll _(from 0.7.7 nightlies)_  
+> * d3d12.dll
+> * dbghelp.dll
 > * version.dll
 > * wininet.dll
 > * winhttp.dll
