@@ -25,7 +25,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **633**  
+> :muscle: **Working** — **634**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **171**  
@@ -34,7 +34,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 11 May 2026_
+> _Last updated – 13 May 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -182,6 +182,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Devil May Cry 5](Devil-May-Cry-5) | ✅ | DLSS |  | Requires REFramework PDUpscaler branch + PDPerfPlugin mod and carefully reading the [compatibility entry](https://github.com/optiscaler/OptiScaler/wiki/Devil-May-Cry-5) | [1](https://github.com/user-attachments/assets/c34be097-db8b-4dc8-bf3f-bc4e9fd57359) |
 | [Diablo II: Resurrected](Diablo-II-Resurrected) | ✅ | DLSS |  | Signed Opti builds seem to work fine as `winmm.dll` | [1](https://github.com/user-attachments/assets/01efa428-8f2f-45cc-8062-bf4211a8b94a) [2](https://github.com/user-attachments/assets/5c9f43a9-4bf3-4022-ac01-52af8854fd2e) |
 | [Diablo IV](Diablo-4) | ✅ | DLSS |  | Use DX12 |
+| Directive 8020 | ✅ | DLSS, FSR3.1, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/cfd49f4b-9041-425b-a28e-df84dc77023c) [2](https://github.com/user-attachments/assets/b3c9b1ae-c59c-43d0-bf93-d087fcdd0954) [3](https://github.com/user-attachments/assets/62875458-4702-41ef-bef9-2e6f0d0fbbc8) |
 | [Directorate Novitiate Demo](Directorate-Novitiate) | ✅ | DLSS, FSR3.1, XeSS |  |  | [1](https://github.com/user-attachments/assets/246d68e8-cef7-42f7-aeef-27d10b69a403)
 | [Dishonored 2](Dishonored-2) | ✅ | DLSS |  | Requires Luma Framework mod and carefully reading the [compatibility entry](https://github.com/optiscaler/OptiScaler/wiki/Dishonored-2) | [1](https://github.com/user-attachments/assets/5e362326-8b54-4bfb-b430-f10843a49778) |
 | Dolmen | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/4df9f4af-fbac-4d2f-b366-26314ac25945) |
