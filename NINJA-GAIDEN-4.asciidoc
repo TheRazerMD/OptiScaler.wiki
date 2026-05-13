@@ -1,7 +1,8 @@
 [cols="1,1"]
 |===
+
 |**Last Tested Version**
-|0.9
+|0.9.1
 
 |**Filename**
 |`dxgi.dll`
@@ -19,12 +20,18 @@
 |-
 
 |**FG-Settings**
-|-
+a|
+* OptiFG (Upscaler)
 
 |**Known Issues**
 a|
 * DLSS only has a Enabled/Disabled option and by default it's Quality preset (1.5 ratio) - can be modified by changing the `DLSSScalingFactor` option in `settings.ini`, located in `Config` subfolder - e.g. `C:\SteamLibrary\steamapps\common\NINJAGAIDEN4\Config\settings.ini`
 * RTSS conflicts with Opti - either *disable RTSS* or *enable MS Detours API hooking* in RTSS settings as per Wiki - https://github.com/optiscaler/OptiScaler/wiki/Known-Issues#in-game-menu[link]
+
+---
+
+* FFX 2.2 SDK FG dll causes the game to freeze when disabling FSR-FG (works fine when enabled otherwise). Seems to be a reported bug.
+** _Recommended to downgrade to FG dll from FFX 2.1 SDK (4.0.0.604), otherwise just use XeFG_
 
 |**Notes**
 a|
