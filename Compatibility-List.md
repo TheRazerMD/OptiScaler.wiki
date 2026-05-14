@@ -25,16 +25,16 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **634**  
+> :muscle: **Working** — **635**  
 > * :boom: **Working on a single OS** — **2**  
 >
-> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **171**  
+> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **175**  
 > 
 > :skull: **Not working** — **3**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 13 May 2026_
+> _Last updated – 14 May 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -538,6 +538,7 @@ TEMPLATE FOR NEW ENTRIES
 | Stygion: Outer Gods | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/6b9a6461-d95b-48ce-9afc-f32a8ffaa96e) |
 | Styx: Blades of Greed | ✅ | DLSS, FSR3.1/4 | ✨ | DLSS inputs require Non-Linear option with FSR4, otherwise flickering | [1](https://github.com/user-attachments/assets/5beb60ba-b3a2-434e-adee-19fc20d3f6b9) [2](https://github.com/user-attachments/assets/978ed070-25d5-4ad5-86b6-7546926df27f) |
 | Subliminal | ✅ | DLSS, FSR3.1, XeSS |  |  | [1](https://github.com/user-attachments/assets/0b3fc556-d149-4acd-abb5-006074102c07) |
+| Subnautica 2 | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/97ed223e-d08e-4be3-85a0-ee7ba1b3ce2d) |
 | [Suicide Squad: Kill the Justice League](Suicide-Squad-Kill-The-Justice-League) | ✅ | DLSS, FSR2 | ✨ | **EAC** active in both single player OFFLINE and multiplayer – works **ONLY** with EAC bypass |  |
 | Sumerian Six | ✅ | DLSS |  | Enable Non-Linear sRGB Input with FSR4; otherwise, screen will flash constantly. | [1](https://github.com/user-attachments/assets/08628021-7ebd-43f1-838d-03232e112171) |
 | [Super Meat Boy 3D](Super-Meat-Boy-3D) | ✅ | DLSS | ✨ | Check [Wiki entry](Super-Meat-Boy-3D) for more details | [1](https://github.com/user-attachments/assets/61a28289-7a8d-4d70-99fb-3abd2feee7b1) |
