@@ -25,7 +25,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **636**  
+> :muscle: **Working** — **637**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **176**  
