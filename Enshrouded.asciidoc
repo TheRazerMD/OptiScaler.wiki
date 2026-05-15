@@ -7,7 +7,7 @@
 |`winmm.dll`
 
 |**OS**
-|W11 24H2
+|W11 24H2, Linux
 
 |**GPU**
 |RX 9070 XT
@@ -22,11 +22,12 @@
 a|
 * FSR3.1 output shimmers a lot due to not supporting Velocity Texture Format.
 * FSR3 inputs don't work.
+* On Linux you may need to use https://github.com/aron-w/optiscaler-nvlowlatencyvk-proxy[nvlowlatencyvk-proxy] to load OptiScaler.dll 
 
 |**Notes**
 a|
 * Game runs on Vulkan.
 
 |**Reported By**
-|-
+| Velo, Willow, Lucen
 |=== 
