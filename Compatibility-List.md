@@ -25,7 +25,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **637**  
+> :muscle: **Working** — **641**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **176**  
@@ -34,7 +34,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 14 May 2026_
+> _Last updated – 16 May 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -429,6 +429,7 @@ TEMPLATE FOR NEW ENTRIES
 | Perceptum Playtest | ✅ | DLSS, FSR3.1/4 |  |  | [1](https://github.com/user-attachments/assets/810de291-e79e-4bac-9c5f-4c2a7ca73d3b) |
 | Pizzapocalypse | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/ac592156-cf50-416b-b3ca-ce8cda344ccb) |
 | Planet Coaster 2 | ✅ | DLSS |  | FSR3 inputs don't work, use DLSS. | [1](https://github.com/user-attachments/assets/35faca8b-d833-4204-a876-b72dea8c6a40) |
+| POLYARIS Demo | ✅ | FSR3.1/4 |  | DLSS and DLSSG inputs don't work. FSR 3.1 FG input crashes on 0.9.1, use a different version. | [1](https://github.com/user-attachments/assets/5693f2ea-48a9-45d8-a8cd-bf711f377da5) |
 | [POOLS](POOLS) | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/c76d4c88-7ec8-4100-86e7-fc046176911a) |
 | [Portal: Prelude RTX](Portal-Prelude-RTX) | ✅ | DLSS, XeSS |  |  |  |
 | [POSTAL 4: No Regerts](POSTAL-4-No-Regerts) | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/0ed21fca-fca3-4402-a8c8-7530c8e598b0) |
@@ -559,6 +560,7 @@ TEMPLATE FOR NEW ENTRIES
 | TerraTech Legion | ✅ | DLSS |  | FSR3.1 inputs don't work. Enable Non-Linear Color Space to fix FSR4 black screen and visual artifacts with DLSS inputs. Game supports DX12 and Vulkan. | [1](https://github.com/user-attachments/assets/84aa416c-dc13-4c09-afdd-fcaf198f8f01) |
 | Test Drive Unlimited Solar Crown | ✅ | DLSS |  |  |[1](https://github.com/user-attachments/assets/c53f249b-93b6-4f93-8f6f-b5108b5a25de) |
 | Testament: The Order of High Human | ✅ | DLSS |  | Create shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/d42c35bd-809c-4da1-8af1-6693f2513f89) | 
+| The Alley Demo | ✅ | DLSS, FSR3.1/4 |  | Toggling on FG on each boot is required for OptiScaler to hook game inputs. | [1](https://github.com/user-attachments/assets/41e44f87-bc07-4c11-a9b8-6619289eef0e) |
 | The Alters| ✅ | DLSS | ✨ | Enabling FSR3 in-game not detected by OptiScaler. DLSS working. | [1](https://github.com/user-attachments/assets/59b05b0a-d791-40b3-b56c-901f9dd17ead) |
 | The Ascent | ✅ | DLSS | ✨ | Launch game with -dx12 | [1](https://github.com/user-attachments/assets/24a8a3df-ee60-4fb0-a1f9-7b845796da31) [2](https://github.com/user-attachments/assets/060f0657-5c45-4cc3-a379-386b39b464a9) |
 | The Axis Unseen | ✅ | DLSS, FSR3, XeSS |  |  | [1](https://github.com/user-attachments/assets/d2d848fc-9af0-4b5a-ae22-a268b02308a8) |
@@ -649,6 +651,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Wild Hearts](Wild-Hearts) | ✅ | DLSS |  | Works on Linux as `winmm.dll`| [1](https://github.com/user-attachments/assets/092dd1f1-68a4-4a73-afa5-60d479600e68) <br>🐧[1](https://github.com/user-attachments/assets/20e5cda4-d1f5-4919-89e3-4594f022704b) |
 | WILL: Follow the Light | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/9d4f5324-1ced-429b-81f7-95bc48990f2d) |
 | Windrose | ✅ | DLSS, FSR3.1/4 | ✨ |  | [1](https://github.com/user-attachments/assets/70832a6c-530a-48cf-9c5f-c16a22940a19) |
+| Winemaker Simulator | ✅ | DLSS, FSR3.1/4 |  | Requires [these UE tweaks](Unreal-Engine-Tweaks#enable-dlss--streamline--dlss-g) for DLSSG inputs. FSR 3.1 FG input crashes on 0.9.1, use a different version. | [1](https://github.com/user-attachments/assets/f893ef69-558d-4670-9e3f-5423417652d4) |
 | [Witchfire](Witchfire) | ✅ | DLSS, FSR2, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/06b51c7e-a5e1-48a4-9d92-5fcc87809f48) [2](https://github.com/user-attachments/assets/9abbe95e-9c59-42dd-a79b-7e7b44bbade2) [3](https://github.com/user-attachments/assets/8960782d-225f-4f8e-8338-621d941a4f18) |
 | Wo Long: Fallen Dynasty | ✅ | DLSS, XeSS |  |  | [1](https://github.com/user-attachments/assets/3ea4f2fa-04e8-41f8-8e9e-9629f3017298) <br>🐧[1](https://github.com/user-attachments/assets/de32bf22-4af1-4645-a281-d64979b09051) | 
 | Wolfenstein: Youngblood | ➖ | DLSS |  | Linux: ✅. Incompatible with AMD/Intel on Windows as DLSS and RT options cannot be exposed, Nvidia should be fine. |  |
@@ -664,6 +667,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Zenless Zone Zero](Zenless-Zone-Zero) | ✅ | DLSS |  | **Online game, use at your own risk!** DX12 mode (and subsequently, DLSS) was removed, so OptiScaler cannot be used until a game patch adds it back. |[1](https://github.com/user-attachments/assets/57ab4580-4a31-47d8-bef8-ccb929d64608)
 | Zombieville USA 3D | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/7846e98d-3aec-4709-87e5-dccb0928e30e) |
 | Zoochosis | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/6d1c9ade-c178-4879-979f-28c10cbffd60) |
+| Zouhri: The Cursed Blood Demo | ✅ | DLSS, FSR3.1/4 |  | Game has streamline files but no DLSS FG. | [1](https://github.com/user-attachments/assets/0947e65c-2bb2-436d-987c-067d6f9e2f66) | 
 
 ---
 
