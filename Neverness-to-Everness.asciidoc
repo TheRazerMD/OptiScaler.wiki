@@ -27,10 +27,18 @@ r.FidelityFX.FSR3.UseNativeDX12=1
 r.FidelityFX.FSR3.UseRHI=0
 ```
 
+---
+
 * **Set `UseNtDllHooks=false` in `OptiScaler.ini` to hook DLSS inputs (not required for FSR3.1 inputs).**
 * DLSSG via Streamline inputs *crash the first time*.
 * DLSS inputs *flicker* on Balanced preset using FSR4. Enable `Non-Linear sRGB Input` in the OptiScaler overlay to fix it at the cost of increased ghosting.
 * OptiFG results in a *white screen*.
+
+---
+
+* Intel ARC Mobile GPUs using spoofing are forced to use DX11, not possible to use DX12 and have DLSS unlocked at the moment.
+
+---
 
 * **To install on Linux:**
 1. Use https://dawn.wine/dawn-winery/dwproton[dwproton].
@@ -39,6 +47,7 @@ r.FidelityFX.FSR3.UseRHI=0
 
 |**Notes**
 a|
+* _Forced arbitrary limitations everywhere_
 * `d3d12.dll` doesn't enable spoofing using OptiScaler.
 * The game's `Engine.ini` file is encrypted, but you don't need to decrypt it.
 * Reflex is unlocked without spoofing by setting `UseNtDllHooks=false`.
