@@ -1,16 +1,16 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|v0.6.8-pre4, 0.7.7-pre7
+|v0.9
 
 |**Filename**
 |`winmm.dll`, `winhttp.dll`
 
 |**OS**
-|Windows
+|Windows, Linux
 
 |**GPU**
-|Nvidia, AMD
+|Nvidia, AMD, Steam Deck
 
 |**Settings**
 |-
@@ -21,48 +21,19 @@
 |**Known Issues**
 a|
 * OptiScaler needs to be injected as `winmm.dll` or `winhttp.dll`, it crashes as anything else
+** Steam Deck might work as `winmm.dll` only
 * Changes to the resolution scale require a game restart to apply.
-* AMD/Intel users need `Fakenvapi` to expose DLSS in-game
+
+---
+
 * For Linux you might need to add `d3d12.dll` and `d3d12core.dll` to Wine DLL overrides in order to make w/Dx12 upscalers work - check https://github.com/optiscaler/OptiScaler/issues/728#issuecomment-4035697250[here]
 * For other Linux issues - check https://github.com/optiscaler/OptiScaler/issues/629#issuecomment-3144270156[here]
 
 |**Notes**
-|Game forces 1.0 scaling with DLSS, use **Ratio Override** and enable **both DRS overrides** (Dynamic Res Scaling) as on the https://github.com/user-attachments/assets/0d4370d3-0481-4938-94e6-26b17e4380f5[screenshot] for custom scaling (requires re-enabling DLSS or restarting the game to apply)
-
-|**Reported By**
-|Maple
-|=== 
-
----
-
-[cols="1,1"]
-|===
-|**Last Tested Version**
-|v0.6.8-pre4
-
-|**Filename**
-|`winmm.dll`
-
-|**OS**
-|Linux/Steam Deck
-
-|**GPU**
-|AMD
-
-|**Settings**
-|-
-
-|**FG-Settings**
-|-
-
-|**Known Issues**
 a|
-* OptiScaler needs to be injected as `winmm.dll`, it crashes as anything else
-* Changes to the resolution scale require a game restart to apply.
-
-|**Notes**
-|-
+* Game forces 1.0 scaling with DLSS, use **Upscale Ratio Override - Override All** and enable **both DRS overrides** (Dynamic Res Scaling) for custom scaling (requires re-enabling DLSS or restarting the game to apply). _Don't forget to press **Save INI!**_
+** https://github.com/user-attachments/assets/812967da-5f35-4aa5-9ced-53aa34c62336[Screenshot]
 
 |**Reported By**
 |Maple
-|=== 
+|===
