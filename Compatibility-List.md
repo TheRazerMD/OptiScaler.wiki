@@ -25,10 +25,10 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **644**  
+> :muscle: **Working** — **645**  
 > * :boom: **Working on a single OS** — **2**  
 >
-> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **176**  
+> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **178**  
 > 
 > :skull: **Not working** — **3**  
 > 
@@ -174,6 +174,7 @@ TEMPLATE FOR NEW ENTRIES
 | [DEATH STRANDING 2: ON THE BEACH](DEATH-STRANDING-2-ON-THE-BEACH) | ✅ | DLSS, FSR3.1/4, XeSS |  | Use XeSS inputs as DLSS inputs cause shimmer. | [1](https://github.com/user-attachments/assets/6b222677-1031-494c-b6f6-3068e8f14832) [2](https://github.com/user-attachments/assets/b2301e53-d04f-408a-b497-27ef9edbdaa9) |
 | Deconstruction Simulator | ✅ | DLSS, XeSS |  | enable Non-Linear sRGB input to fix flashing graphics with FSR4. | [1](https://github.com/user-attachments/assets/18b41415-9760-4475-abee-2df9a9fe205e) |
 | Deep Rock Galactic | ✅ | DLSS, FSR2 | ✨ |  | [1](https://github.com/user-attachments/assets/2704548d-8986-4992-b037-32765b9ca714) <br>🐧[1](https://github.com/user-attachments/assets/478f42e2-0ce4-4e5f-b549-565d0de82ba1) [2](https://github.com/user-attachments/assets/0187e472-0539-4221-a21a-8a6ec33d4a19) |
+| Deep Rock Galactic: Rogue Core | ✅ | DLSS, FSR3.1 | ✨ |  | [1](https://github.com/user-attachments/assets/5520d07c-dac4-41ac-acd4-0567ec930ff9) [2](https://github.com/user-attachments/assets/0f0fc570-9729-42f6-9f1d-436be25f8783) |
 | Deep Space 7 | ✅ | DLSS, FSR3.1 |  | Requires [these UE tweaks](Unreal-Engine-Tweaks#enable-dlss--streamline--dlss-g) for DLSSG inputs. | [1](https://github.com/user-attachments/assets/3d84ac68-31bf-4ca6-8ad1-c23a23b2b6e5) |
 | Deliver Us Mars | ✅ | DLSS, FSR3 | ✨ | Use DX12 mode, check [FSR3 UE Tweaks](Unreal-Engine-Tweaks#when-using-fsr3-inputs-and-the-game-is-crashing) if FSR3 inputs crashing | [1](https://github.com/user-attachments/assets/2d714874-e9eb-430d-83d8-475ac5bf51ef) [2](https://github.com/user-attachments/assets/2eb29dc3-9cee-41f9-a860-7426053e0217) |
 | Deliver Us the Moon | ✅ | DLSS | ✨ | Use DX12 | [1](https://github.com/user-attachments/assets/cc8f629a-35bf-4c72-b6d8-6a1feb38f581) |
@@ -357,7 +358,7 @@ TEMPLATE FOR NEW ENTRIES
 | Lost Skies | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/c534024d-03d8-4853-9cca-6192cdcc6973) |
 | Lost Soul Aside | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/0afff9ae-b1f9-4ddf-8397-66a42732bffe) |
 | Lords of the Fallen (2023) | ✅ | DLSS, FSR3.1, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/863ee484-3082-4a93-b558-160a912c711a) [2](https://github.com/user-attachments/assets/74adcbf8-ec38-43d4-ab0c-4db6f38dd18a) <br>🐧[1](https://github.com/user-attachments/assets/6ab84dc1-11a0-4022-9a37-191ad8da6fef) [2](https://github.com/user-attachments/assets/bb91b9d1-a72f-45a9-8cc8-fe6fb05e46c1) [3](https://github.com/user-attachments/assets/7d04a92f-d8eb-4947-b5af-f76d4cadf48e) |
-| Luna Abyss | ✅ | DLSS |  | Requires [these UE tweaks](Unreal-Engine-Tweaks#enable-outputscaling-and-xefg) and closing RTSS to use XeFG. Enable HUDFix with FSR FG output. | [1](https://github.com/user-attachments/assets/e8fdaa08-b920-4551-bac2-8cadac61bcc1) |
+| Luna Abyss | ✅ | DLSS | ✨ | Requires [these UE tweaks](Unreal-Engine-Tweaks#enable-outputscaling-and-xefg) and closing RTSS to use XeFG. Enable HUDFix with FSR FG output. | [1](https://github.com/user-attachments/assets/bb10064d-7f0f-4634-8805-e29debfdda37) |
 | Lunacy: Saint Rhodes | ✅ | DLSS |  | Create a shortcut with -dx12 launch parameter |[1](https://github.com/user-attachments/assets/456c9857-6e53-4938-bdd2-4752faa2d219) |
 | Luto | ✅ | DLSS, FSR3.1 |  |  | [1](https://github.com/user-attachments/assets/4cb6d47a-163e-414b-b5bb-4c1ed971d28b) |
 | [Mafia: The Old Country](Mafia-The-Old-Country) | ✅ | DLSS, FSR3.1, XeSS | ✨ | FSR4 may require Non-Linear Color/sRGB option if flickering with DLSS inputs. | [1](https://github.com/user-attachments/assets/77a89b5f-8542-4acd-8277-491ad94ed3d9) [2](https://github.com/user-attachments/assets/b19a29fb-c8f6-4c37-aaa3-dda451ba63a2) [3](https://github.com/user-attachments/assets/ed153b90-74e9-4cbf-9717-053abdc78fbf) |
