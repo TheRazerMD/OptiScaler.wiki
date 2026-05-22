@@ -25,7 +25,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **641**  
+> :muscle: **Working** — **644**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **176**  
@@ -34,7 +34,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 16 May 2026_
+> _Last updated – 22 May 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -134,6 +134,7 @@ TEMPLATE FOR NEW ENTRIES
 | City of Springs | ✅ | DLSS, XeSS |  |  | [1](https://github.com/user-attachments/assets/ea81801f-7824-425c-acc4-5a4b7e2d0ca7) |
 | [Clair Obscur: Expedition 33](Clair-Obscur-Expedition-33) | ✅ | DLSS, XeSS | ✨ | Avoid using Ultra Quality preset, broken rendering. Running in full-screen instead of borderless windowed mode may also help prevent crashes. If cutscenes flicker with FSR4, try using Non-Linear or sRGB option. | [1](https://github.com/user-attachments/assets/28f9f8cf-562c-4e84-8031-df6b0eccfdcc) [2](https://github.com/user-attachments/assets/73f9bde0-45b2-47ac-9617-10142f2bafbe) [3](https://github.com/user-attachments/assets/22f36bc4-e77a-4cf4-97c6-79fac3a7e1c9) <br>🐧[1](https://github.com/user-attachments/assets/0ab7d0a4-b389-4196-a9a1-269ff0290f37) |
 | Clash: Artifacts of Chaos | ✅ | FSR2 |  | Create shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/0d4f87ad-e28f-46e5-9977-3e6e089b2fe4) |
+| CODE EXIT Demo | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/ae37e772-75f8-4f58-bc35-6c5c449efd98) |
 | CODE VEIN II | ✅ | DLSS, FSR3.1 | ✨ |  | <br>🐧[1](https://github.com/user-attachments/assets/815540a4-2e5f-42cc-89ff-804e580135cd) [2](https://github.com/user-attachments/assets/52c6bee9-deca-46fe-9a78-b60af7bb0985) |
 | Commandos: Origins | ✅ | DLSS, FSR3.1 | ✨ |  | [1](https://github.com/user-attachments/assets/1a1de561-5b97-4de8-9a27-958e96484661) [2](https://github.com/user-attachments/assets/ac2e13f9-ec7d-4ae0-9787-0576aa59e8dd) |
 | Company of Heroes 3 | ✅ | FSR2 |  |  | [1](https://github.com/user-attachments/assets/a98b1dd0-1792-47d1-949a-f53c593771cf) |
@@ -158,6 +159,7 @@ TEMPLATE FOR NEW ENTRIES
 | Daydream: Forgotten Sorrow | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/fa45b692-3264-47ec-ba19-c10fa692066c) |
 | Daymare - 1994 Sandcastle | ✅ | DLSS, XeSS |  |  | [1](https://github.com/user-attachments/assets/f1928ce9-0e74-42a1-a47c-9bc2a8ddf391) [2](https://github.com/user-attachments/assets/82765d0f-1195-4b05-b809-a9d1691ab2b8) |
 | [DCS World](DCS-World) | ✅ | DLSS |  | Install into bin folder, not bin-mt folder; if FSR4 is crashing, delete fakenvapi.dll | [1](https://github.com/user-attachments/assets/3f00b18f-baaf-4671-8673-54b33d2c9794) [2](https://github.com/user-attachments/assets/caf32493-aaf4-429b-b109-9d8ab1a64788) |
+| DDoD | ✅ | DLSS, FSR3.1/4 |  | Use the game's "3D Resolution" slider to change the upscale preset. FSR FG output crashes the game, stick to XeFG and close RTSS. | [1](https://github.com/user-attachments/assets/77535d64-d58b-48e4-ae2a-80ecbefe07b0) |
 | Dead as Disco | ✅ | DLSS, FSR3.1, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/10432f33-d458-4f8f-b017-97a21b807d02) [2](https://github.com/user-attachments/assets/e3640dd5-9b03-468d-a88a-c948e42b471a) [3](https://github.com/user-attachments/assets/b3980fec-380c-4687-82aa-806742f7b104) |
 | [Dead Island 2](Dead-Island-2) | ✅ | FSR2 |  |  | [1](https://github.com/user-attachments/assets/3018f01d-d73d-4206-9169-8fc3179c9b03) |
 | Deadlink | ✅ | DLSS, XeSS | ✨ | DLSS or XeSS settings must be changed everytime game is loaded for Opti to work | [1](https://github.com/user-attachments/assets/a9284b2f-2f56-4188-973d-7465345f3161) [2](https://github.com/user-attachments/assets/b5a83317-81e5-4346-b4ef-86071f2efc43) [3](https://github.com/user-attachments/assets/28e3d896-675a-4b94-9a00-af27314a94c0) |
@@ -355,6 +357,7 @@ TEMPLATE FOR NEW ENTRIES
 | Lost Skies | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/c534024d-03d8-4853-9cca-6192cdcc6973) |
 | Lost Soul Aside | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/0afff9ae-b1f9-4ddf-8397-66a42732bffe) |
 | Lords of the Fallen (2023) | ✅ | DLSS, FSR3.1, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/863ee484-3082-4a93-b558-160a912c711a) [2](https://github.com/user-attachments/assets/74adcbf8-ec38-43d4-ab0c-4db6f38dd18a) <br>🐧[1](https://github.com/user-attachments/assets/6ab84dc1-11a0-4022-9a37-191ad8da6fef) [2](https://github.com/user-attachments/assets/bb91b9d1-a72f-45a9-8cc8-fe6fb05e46c1) [3](https://github.com/user-attachments/assets/7d04a92f-d8eb-4947-b5af-f76d4cadf48e) |
+| Luna Abyss | ✅ | DLSS |  | Requires [these UE tweaks](Unreal-Engine-Tweaks#enable-outputscaling-and-xefg) and closing RTSS to use XeFG. Enable HUDFix with FSR FG output. | [1](https://github.com/user-attachments/assets/e8fdaa08-b920-4551-bac2-8cadac61bcc1) |
 | Lunacy: Saint Rhodes | ✅ | DLSS |  | Create a shortcut with -dx12 launch parameter |[1](https://github.com/user-attachments/assets/456c9857-6e53-4938-bdd2-4752faa2d219) |
 | Luto | ✅ | DLSS, FSR3.1 |  |  | [1](https://github.com/user-attachments/assets/4cb6d47a-163e-414b-b5bb-4c1ed971d28b) |
 | [Mafia: The Old Country](Mafia-The-Old-Country) | ✅ | DLSS, FSR3.1, XeSS | ✨ | FSR4 may require Non-Linear Color/sRGB option if flickering with DLSS inputs. | [1](https://github.com/user-attachments/assets/77a89b5f-8542-4acd-8277-491ad94ed3d9) [2](https://github.com/user-attachments/assets/b19a29fb-c8f6-4c37-aaa3-dda451ba63a2) [3](https://github.com/user-attachments/assets/ed153b90-74e9-4cbf-9717-053abdc78fbf) |
