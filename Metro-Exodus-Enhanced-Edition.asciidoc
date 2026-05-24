@@ -21,8 +21,9 @@
 |**FG-Settings**
 a|
 * OptiFG (Upscaler) -> XeFG/FSR-FG
-** *XeFG requires* setting `ForceBorderless=true` in *OptiScaler.ini*, otherwise stuck on black screen
-** *If using XeFG and it isn't working properly (frames are jittery/not generated)* - delete `fakenvapi.dll`, some weird issue with Reflex/SK
+** +++<s>*XeFG requires* setting `ForceBorderless=true` in *OptiScaler.ini*, otherwise stuck on black screen</s>+++
+*** *_Autoapplied in Opti 0.9_*
+** If there's a Vsync cap applied with *XeFG*, requires setting `OverrideVsync=true` and `ForceVsync=false` in *OptiScaler.ini* _(Force Vsync option can also be set through the Overlay - Vsync Settings)_
 
 |**Known Issues**
 a|
@@ -32,6 +33,7 @@ a|
 ** Install SpecialK using Opti's **"plugins"** folder method https://github.com/optiscaler/OptiScaler/wiki/Compatibility-with-other-mods-(Reshade,-SpecialK)[(link)] 
 *** Get `SpecialK64.dll`, rename it to whatever you renamed Opti (usually `dxgi.dll`) and put it in a *`plugins`* folder where Metro game exe is located - https://github.com/user-attachments/assets/dd7cfde7-a0ae-44fe-bfec-e8cd4b839de7[Tutorial]
 *** _SK might enable its VRR frame cap, so disable it from SK Overlay by unticking Framerate Limit if needed_
+*** *If using XeFG and it isn't working properly (frames are jittery/not generated)* - delete `fakenvapi.dll`, some weird issue with Reflex/SK
 
 * HUDfix incompatible, can't capture the HUD/UI fully
 
