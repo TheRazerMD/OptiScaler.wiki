@@ -28,7 +28,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > :muscle: **Working** — **646**  
 > * :boom: **Working on a single OS** — **2**  
 >
-> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **178**  
+> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **179**  
 > 
 > :skull: **Not working** — **3**  
 > 
@@ -525,9 +525,9 @@ TEMPLATE FOR NEW ENTRIES
 | Split Fiction | ✅ | FSR3 |  |  | [1](https://github.com/user-attachments/assets/17cecd7d-0c5a-4d9c-a96d-80e6dab1683a) |
 | SpongeBob SquarePants: Titans of the Tide | ✅ | DLSS, FSR3.1, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/ca543bce-45de-4290-9efa-fd3cb23690f8) [2](https://github.com/user-attachments/assets/569e91af-18bf-42d8-9441-a9e56b2c2cb2) [3](https://github.com/user-attachments/assets/e9105e02-3952-4d22-b52c-c11f2b88ad1a) |
 | SPRAWL | ✅ | DLSS | ✨ | Run from shortcut with -dx12 launch parameter, DX11 version requires checking [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11) | [1](https://github.com/user-attachments/assets/1359a50a-8a23-4575-a0a0-7bf9fbf1f956) [2](https://github.com/user-attachments/assets/67ab8000-0cd4-4a3a-8332-ab867a5b9d1f) [3](https://github.com/user-attachments/assets/1bb8c700-ffa0-485f-ad37-4c04ce9eb058) |
-| [STALKER: Call of Prypiat Enhanced Edition](STALKER-Enhanced-Editions) | ✅ | DLSS, FSR3.1 |  | FSR3.1 inputs may not upscale properly, DLSS recommended. Check [compatlist entry](STALKER-Enhanced-Editions) to make Opti menu work. |  |
-| [STALKER: Clear Sky Enhanced Edition](STALKER-Enhanced-Editions) | ✅ | DLSS, FSR3.1 |  | FSR3.1 inputs may not upscale properly, DLSS recommended. Check [compatlist entry](STALKER-Enhanced-Editions) to make Opti menu work. |  |
-| [STALKER: Shadow of Chornobyl Enhanced Edition](STALKER-Enhanced-Editions) | ✅ | DLSS, FSR3.1 |  | FSR3.1 inputs may not upscale properly, DLSS recommended. Check [compatlist entry](STALKER-Enhanced-Editions) to make Opti menu work. | [1](https://github.com/user-attachments/assets/2c9d6688-82ad-4296-ba01-1d2aaa355fa7) |
+| [STALKER: Call of Prypiat Enhanced Edition](STALKER-Enhanced-Editions) | ✅ | DLSS, FSR3.1 |  | FSR3.1 inputs may not upscale properly, DLSS recommended. Check [compatlist entry](STALKER-Enhanced-Editions) to make Opti menu work. | [1](https://github.com/user-attachments/assets/9331f3e6-7223-493a-8336-e8101ab9a1d2) |
+| [STALKER: Clear Sky Enhanced Edition](STALKER-Enhanced-Editions) | ✅ | DLSS, FSR3.1 |  | FSR3.1 inputs may not upscale properly, DLSS recommended. Check [compatlist entry](STALKER-Enhanced-Editions) to make Opti menu work. | [1](https://github.com/user-attachments/assets/39bc1be7-f6da-447a-b6c9-b716f0e26034) |
+| [STALKER: Shadow of Chornobyl Enhanced Edition](STALKER-Enhanced-Editions) | ✅ | DLSS, FSR3.1 |  | FSR3.1 inputs may not upscale properly, DLSS recommended. Check [compatlist entry](STALKER-Enhanced-Editions) to make Opti menu work. | [1](https://github.com/user-attachments/assets/3a1ad2ed-f412-48de-aedd-db2f36242bd1) [2](https://github.com/user-attachments/assets/2c9d6688-82ad-4296-ba01-1d2aaa355fa7) |
 | [STALKER 2: Heart of Chornobyl](S.T.A.L.K.E.R.-2-Heart-of-Chornobyl) | ✅ | DLSS, FSR3.1, XeSS | ✨ | FSR3.1 upscaling inputs seem to have *bad image quality*, recommend using DLSS/XeSS inputs instead. | [1](https://github.com/user-attachments/assets/1389534d-ceb1-44ab-9ccd-5cd98ec9629d) [2](https://github.com/user-attachments/assets/d6162686-abd3-46b4-9a26-f1014e9c7bf1) [3](https://github.com/user-attachments/assets/4d2b6ff9-b437-4ce8-983e-050c41f1c6ab) [4](https://github.com/user-attachments/assets/3f49096d-7ad9-48b6-944e-5c9c1021619c) |
 | [Starfield](Starfield) | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/cb33af99-56a6-4c18-991a-ed5a6ff3564d) <br>🐧[1](https://github.com/user-attachments/assets/0e8cd439-d6e5-416f-88af-11b40a36b538) |
 | Star Overdrive | ✅ | DLSS, FSR3 |  |  | [1](https://github.com/user-attachments/assets/fdb8ef53-7277-4ac2-b634-749d8b4483cd) <br>🐧[1](https://github.com/user-attachments/assets/16f72d94-9d80-4718-8745-1d49b26e0a08) |
