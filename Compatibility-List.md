@@ -25,7 +25,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **646**  
+> :muscle: **Working** — **647**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **179**  
@@ -34,7 +34,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 23 May 2026_
+> _Last updated – 26 May 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -43,6 +43,7 @@ TEMPLATE FOR NEW ENTRIES
 
 | Game | Compatibility | Upscaler <br>Inputs | OptiPatcher <br>Support | Notes | Images | 
 | ---- | :-----------: | :-----------------: | :------------------------------------------------------------------: | ----- | :----: |
+| [007 First Light](007-First-Light) | ✅ | DLSS |  | FSR3.1 inputs not supported, check compat entry for more info | [1](https://github.com/user-attachments/assets/ba83a9cf-c23c-4bd4-a409-1c4c2a7c7ab8) |
 | [171](171) | ✅ | DLSS, FSR3 | ✨ |  |  |
 | [7 Days To Die](7-Days-to-Die) | ✅ | DLSS |  | Make sure **EAC** is disabled. | [1](https://github.com/user-attachments/assets/da4e6e92-cb3b-47cb-b6fd-ffd0748ee0f5), [2](https://github.com/user-attachments/assets/c3e6435d-2aa0-4295-abe6-e376618a467c), [3](https://github.com/user-attachments/assets/15136419-14f1-4b1f-8d14-09b55e63380f) <br>🐧[1](https://github.com/user-attachments/assets/40f725dc-81e2-472b-96ae-821fc7c32384) |
 | 63 Days | ✅ | XeSS |  |  | [1](https://github.com/user-attachments/assets/54fdc2bc-1839-4e72-9963-25b1f0ddf289) [2](https://github.com/user-attachments/assets/9f35beac-c5c4-4d8f-af8d-3ddd8a9c4cdf) |
