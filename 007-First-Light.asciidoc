@@ -13,7 +13,7 @@
 |9070XT
 
 |**Upscaler Inputs**
-|DLSS, FSR3.1 (not supported)
+|DLSS, +++<s>FSR3.1</s>+++
 
 |**FG Inputs**
 |DLSSG via Streamline
@@ -24,10 +24,12 @@ a|
 * Game requires `RestoreComputeSignature=true` in **OptiScaler.ini** for *DLSS inputs* to work on **AMD/Intel**
 ** Also required for Nvidia users to avoid crashes when overriding sharpness, using Output Scaling etc.
 * *Even with above commands, there are issues with artifacting - yet to be fixed*
+** _0.9.3-pre already applies above commands and has more fixes for "proper" FSR4, while FSR4 INT8 and other upscalers are still broken_
 
 |**Notes**
 a|
-* FSR3.1 inputs are not useable by Opti - custom baked-in implementation _(what a joke)_
+* FSR3.1 inputs are not useable by Opti and FSR4 driver upgrade isn't supported - custom baked-in implementation _(what a joke)_
+* DLSS inputs have some forced sharpness - use Opti's `Sharpness Override` option
 
 |**Reported By**
 |TheRazerMD
