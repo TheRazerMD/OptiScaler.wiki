@@ -23,6 +23,7 @@
 
 |**Known Issues**
 a|
+* Upscale ratio override 1.0 disables the upscaler - use 1.01 instead
 * *https://github.com/optiscaler/fakenvapi[Fakenvapi]*'s Anti-Lag 2 injection is hit or miss. Forcing LatencyFlex might be better.
 
 |**Notes**
