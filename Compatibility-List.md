@@ -25,16 +25,16 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **647**  
+> :muscle: **Working** — **648**  
 > * :boom: **Working on a single OS** — **2**  
 >
-> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **179**  
+> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **180**  
 > 
 > :skull: **Not working** — **3**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 26 May 2026_
+> _Last updated – 28 May 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -284,6 +284,7 @@ TEMPLATE FOR NEW ENTRIES
 | Greedland | ✅ | DLSS, FSR3 |  | If DLSS input is selected then the game needs to be reloaded for Optiscaler to detect DLSS. FSR3 input works fine without restarting. | [1](https://github.com/user-attachments/assets/d1cfa45e-b5b7-446a-a3c1-b2b41e20a506) [2](https://github.com/user-attachments/assets/1e05b647-e391-490d-a66a-41d129e3c707) |
 | Grid Legends | ✅ | XeSS |  | May need to force disable TAA if image looks blurry. Refer to the [PCGW entry](https://www.pcgamingwiki.com/wiki/GRID_Legends#Anti-aliasing_.28AA.29) | [1](https://github.com/user-attachments/assets/cc2fe998-4b22-478e-892d-09cda8c26c62) [2](https://github.com/user-attachments/assets/150e00ba-0968-41af-926f-61f1585d06d2) | 
 | Gripper | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/1e39b1c6-25ca-4759-a3f5-938709ab0069) |
+| Grounded 2 | ✅ | DLSS, FSR3.1 | ✨ |  | [1](https://github.com/user-attachments/assets/bf573bc4-d5e6-40e6-bdf1-c785c3e732fb) [2](https://github.com/user-attachments/assets/2c368bf5-2ff0-4e12-b93b-84e8d4dca03c) |
 | [Guardians of the Galaxy](Guardians-of-the-Galaxy) | ✅ | DLSS |  | **Yes** to DLSS inputs and set Dxgi=false under [Spoofing] – critical for proper performance | [1](https://github.com/user-attachments/assets/2b5620bc-7a85-442c-ac68-7c6075fdbdec) |
 | Gungrave G.O.R.E | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/19341cb7-2155-467b-82c7-f83f5f630c73) |
 | Gun Jam | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/abc80f9e-16bb-44ee-9309-6bd9b33410bd) |
@@ -343,7 +344,7 @@ TEMPLATE FOR NEW ENTRIES
 | LANESPLIT Demo | ✅ | DLSS |  |  | 🐧[1](https://github.com/user-attachments/assets/6a640ef3-6efe-4406-8776-cd0cb0a7ee2b) |
 | Last Train Home | ✅ | DLSS |  | Create a shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/d4cf79b0-6c58-435e-9ad2-2642c0838b66) |
 | Layers of Fear (2023) | ✅ | DLSS, FSR2, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/09784440-623a-415c-a20b-b26370e982bb) [2](https://github.com/user-attachments/assets/6631b63b-82d6-47a0-a908-162222293bae) [3](https://github.com/user-attachments/assets/3872ffa2-c664-483c-82cc-e6385152ea44) [4](https://github.com/user-attachments/assets/e5421668-fc0d-4f96-9db7-f262da0a899a) |
-| LEGO Batman : Legacy of the Dark Knight | ✅ | DLSS, FSR, XeSS |✨ | Game does not launch if XEFG is enabled in game settings | [1](https://github.com/user-attachments/assets/c57d21a2-2508-496e-9cf6-c0d28d6b492f), [2](https://github.com/user-attachments/assets/e7fefeb2-447c-4bb4-abb3-26607020c503) |
+| LEGO Batman : Legacy of the Dark Knight | ✅ | DLSS, FSR, XeSS |✨ | Game does not launch if XEFG is enabled in game settings | [1](https://github.com/user-attachments/assets/44e85d0b-2ab6-4963-8fea-cbf52402ffa2) [2](https://github.com/user-attachments/assets/c57d21a2-2508-496e-9cf6-c0d28d6b492f), [3](https://github.com/user-attachments/assets/e7fefeb2-447c-4bb4-abb3-26607020c503) |
 | LEGO Builder’s Journey | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/d9bb1b0c-dd1f-4732-8f95-ff10b74980eb) <br>🐧[1](https://github.com/user-attachments/assets/753344dd-dbd6-4ddc-b0eb-835ad29f3312) |
 | LEGO Horizon Adventures | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/58c86f9a-e77a-4dbd-8d1f-25c388b4483b) |
 | [Lies of P](Lies-of-P) | ✅ | DLSS, FSR3.1 | ✨ |  | [1](https://github.com/user-attachments/assets/26dc5e1f-93ad-47ec-bda4-83b99e6b9823) [2](https://github.com/user-attachments/assets/07f93d6f-a635-4426-ab87-3bb93d857957) [3](https://github.com/user-attachments/assets/21917947-d1e0-453e-8270-e4f6540a442a) |
