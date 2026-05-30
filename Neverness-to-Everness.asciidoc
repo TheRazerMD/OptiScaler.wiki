@@ -36,7 +36,7 @@ r.FidelityFX.FSR3.UseRHI=0
 
 ---
 
-* Intel ARC Mobile GPUs using spoofing are forced to use DX11, not possible to use DX12 and have DLSS unlocked at the moment.
+* Intel ARC Mobile GPUs using spoofing are forced to use DX11 (DLSS inputs work) - not possible to use DX12 and have DLSS unlocked while spoofing at the moment.
 
 ---
 
