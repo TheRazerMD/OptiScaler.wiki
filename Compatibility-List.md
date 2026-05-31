@@ -319,7 +319,7 @@ TEMPLATE FOR NEW ENTRIES
 | INDUSTRIA | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/995bffa5-c62b-4f98-a987-4ab9028cffe8) |
 | INDUSTRIA 2 | ✅ | DLSS, FSR3.1 | ✨ |  | [1](https://github.com/user-attachments/assets/08cef7ec-9e77-4adf-96b7-c0febfdb0cf8) [2](https://github.com/user-attachments/assets/e38dba44-ca01-4c74-b1c2-e1d916bcc867) |
 | Industry Giant 4 | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/ee1eda42-29bb-48c0-a42f-00fb1de49776) |
-| Infinity Nikki | ✅ | DLSS |  | May occasionally crash during intro videos. You can fix it by removing Login_ files from `Infinity Nikki\` `X6Game\` `Content\` `Movies\`. | [1](https://github.com/user-attachments/assets/67e44d99-3305-4298-b04f-dc5d38020480) |
+| [Infinity Nikki](https://github.com/optiscaler/OptiScaler/wiki/Infinity-Nikki) | ✅ | DLSS, XeSS |  | Install as `version.dll`. Make sure to use signed build, else anti-cheat will block it. | [1](https://github.com/user-attachments/assets/67e44d99-3305-4298-b04f-dc5d38020480) [2](https://github.com/user-attachments/assets/06fe34e1-7216-45e6-a2d0-f1a10217ba37)|
 | Influx Redux | ✅ | DLSS, FSR3.1 |  | FSR3 Quality mode has flashing lights on water, use Balanced/Performance modes or DLSS. | [1](https://github.com/user-attachments/assets/9ec4242d-a4d0-475b-b329-b04b7faa3379) |
 | Into the Dead: Our Darkest Days | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/53ca7450-fe94-4a8a-9da8-cba31e0e543d) |
 | [InZOI](InZOI) | ✅ | DLSS, FSR, XeSS | ✨ | You might need to allow unsigned mods to use OptiPatcher. For FG stick to DLSSG inputs. FG doesn't work in menus. | [1](https://github.com/user-attachments/assets/cbef1271-b25b-41bd-910b-b5adec385247) | 
