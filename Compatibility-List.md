@@ -361,6 +361,7 @@ TEMPLATE FOR NEW ENTRIES
 | Lost Skies | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/c534024d-03d8-4853-9cca-6192cdcc6973) |
 | Lost Soul Aside | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/0afff9ae-b1f9-4ddf-8397-66a42732bffe) |
 | Lords of the Fallen (2023) | ✅ | DLSS, FSR3.1, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/863ee484-3082-4a93-b558-160a912c711a) [2](https://github.com/user-attachments/assets/74adcbf8-ec38-43d4-ab0c-4db6f38dd18a) <br>🐧[1](https://github.com/user-attachments/assets/6ab84dc1-11a0-4022-9a37-191ad8da6fef) [2](https://github.com/user-attachments/assets/bb91b9d1-a72f-45a9-8cc8-fe6fb05e46c1) [3](https://github.com/user-attachments/assets/7d04a92f-d8eb-4947-b5af-f76d4cadf48e) |
+| Lumina Veil Demo | ✅ | DLSS, FSR3.1/4 |  | FSR FG output results in crash on launch, use XeFG. | [1](https://github.com/user-attachments/assets/5ba732fe-40dd-4c52-a659-23b455b8b292) |
 | Luna Abyss | ✅ | DLSS | ✨ | Requires [these UE tweaks](Unreal-Engine-Tweaks#enable-outputscaling-and-xefg) and closing RTSS to use XeFG. Enable HUDFix with FSR FG output. | [1](https://github.com/user-attachments/assets/bb10064d-7f0f-4634-8805-e29debfdda37) |
 | Lunacy: Saint Rhodes | ✅ | DLSS |  | Create a shortcut with -dx12 launch parameter |[1](https://github.com/user-attachments/assets/456c9857-6e53-4938-bdd2-4752faa2d219) |
 | Luto | ✅ | DLSS, FSR3.1 |  |  | [1](https://github.com/user-attachments/assets/4cb6d47a-163e-414b-b5bb-4c1ed971d28b) |
@@ -446,6 +447,7 @@ TEMPLATE FOR NEW ENTRIES
 | Project Songbird Teaser: Faceless | ✅ | DLSS |  | Enable dynamic resolution scaling in-game for DLSS inputs. FSR inputs don't work. | [1](https://github.com/user-attachments/assets/d188576a-d224-4927-bf90-fd1bfd349290) |
 | Project: Station Demo | ✅ | DLSS |  | Use `-force-d3d12` launch option. FSR3 inputs don't work. Enabling `Allow Async` using FSR FG output crashes the game, and XeFG output doesn't work. | [1](https://github.com/user-attachments/assets/92910c8a-43df-4207-afc6-1849ef763c4a) |
 | Promise Mascot Agency | ✅ | DLSS, XeSS |  |  | [1](https://github.com/user-attachments/assets/a24beb33-5887-4742-973d-a361cce2ea2b) |
+| Psalm 2 | ✅ | DLSS |  | FSR inputs don't work. DX12 cannot be forced. | [1](https://github.com/user-attachments/assets/3b93ac47-92c0-4a0c-bea9-c803df77fb49) |
 | Psycho Fear | ✅ | DLSS |  | Use Non-Linear sRGB Input to fix screen flicker with FSR4. | [1](https://github.com/user-attachments/assets/a4c50666-d12c-4bd7-80f5-9f04f6bc3784) |
 | Pumpkin Jack | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/e5bd1376-feac-4bea-b9da-165794efeaad) |
 | Q.U.B.E. 10th Anniversary | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/4e467b99-7e4e-4f1d-8958-dc48196ceb80) |
