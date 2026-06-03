@@ -16,13 +16,13 @@
 |DLSS
 
 |**FG Inputs**
-|OptiFG
+|DLSSG via Streamline, OptiFG
 
 |**Known Issues**
 a|
 * Dynamic resolution crashes with XeFG as XeFG doesn't support it.
 * Possible stability issues with HDR.
-* FSR 4 FG may not generate any frames.
+* OptiFG -> FSR 4 FG may not generate any frames, FSR 3.1 FG and XeFG work.
 
 |**Notes**
 a|
