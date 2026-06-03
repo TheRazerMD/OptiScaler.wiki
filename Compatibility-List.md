@@ -430,7 +430,7 @@ TEMPLATE FOR NEW ENTRIES
 | Paradise Killer | ✅ | DLSS |  | Create a shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/065ae020-1377-4745-baa0-5bc752759301) |
 | Paresis II Demo | ✅ | DLSS |  | FSR3.1 inputs don't work. | [1](https://github.com/user-attachments/assets/75697538-85ac-4da6-a84b-e2b3e2f295ce) |
 | Party Animals | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/befe066b-fb69-4b14-a1d1-bb227003ef5c) <br>🐧[1](https://github.com/user-attachments/assets/4ad74da9-8901-4557-93dc-8f9af10b6779) |
-| [Path of Exile 2](Path-of-Exile-2) | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/c43620f1-c960-4031-8841-3b0b9a2ba12a) |
+| [Path of Exile 2](Path-of-Exile-2) | ✅ | DLSS |  | Click on the game's name for the detailed entry. | [1](https://github.com/user-attachments/assets/640baff8-35f7-41d8-9713-d8875f270cef) |
 | Pax Autocratica: Prologue | ✅ | DLSS |  | FSR inputs don't work. | [1](https://github.com/user-attachments/assets/447b1038-7ffb-48fc-b2ba-6ce827e2cfb9) |
 | [PAYDAY 3](PAYDAY-3) | ✅ | DLSS, FSR3, XeSS |  | FSR3 inputs crash by default, click on the game's name for the solution and other details. | [1](https://github.com/user-attachments/assets/82238864-43c9-4c89-8cc7-0e4d3690d210) |
 | PC Building Simulator 2 | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/840f998b-ddfd-4508-979c-4fd5d13f8876) [2](https://github.com/user-attachments/assets/eee30251-87fa-4c2d-8c1c-9501f0d914b2) |
