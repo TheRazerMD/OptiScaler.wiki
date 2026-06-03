@@ -1,65 +1,34 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9
+|0.9.2
 
 |**Filename**
 |dxgi.dll
 
 |**OS**
-|Linux
+|W11 24H2, Linux
 
 |**GPU**
-|RX9070XT
+|RTX 4070S, RX 9070 XT
 
 |**Upscaler Inputs**
 |DLSS
 
-|**Settings**
-|Disable dynamic resolution for XeFG; doesn't apply to FSRFG
-
-|**FG-Settings**
-|OptiFG; Hudfix limit of 2
+|**FG Inputs**
+|OptiFG
 
 |**Known Issues**
-|Dynamic resolution crashes with XeFG as XeFG doesn't support it
+a|
+* Dynamic resolution crashes with XeFG as XeFG doesn't support it.
+* Possible stability issues with HDR.
+* FSR 4 FG may not generate any frames.
 
 |**Notes**
-|Game with streamline DLSS and Reflex so sl spoofing is enough. Weird to see it lacking DLSSG support.
+a|
+* To enable HUDFix with OptiFG, set Limit to 4 and enable Immediate Capture.
+* Spoofing is disabled by default as DLSS and Reflex are unlocked without it.
 
 |**Reported By**
-|FakeMichau
-|=== 
-
-[cols="1,1"]
-|===
-|**Last Tested Version**
-|0.7
-
-|**Filename**
-|dxgi.dll
-
-|**OS**
-|Linux
-
-|**GPU**
-|RX6800
-
-|**Upscaler Inputs**
-|DLSS/XeSS
-
-|**Settings**
-|-
-
-|**FG-Settings**
-|OptiFG; Hudfix limit of 7 for XeSS inputs, 8 for DLSS inputs
-
-|**Known Issues**
-|in-game HDR causing stability issues
-
-|**Notes**
-|-
-
-|**Reported By**
-|FakeMichau
+|FakeMichau, onehoon, Bestfast
 |=== 
