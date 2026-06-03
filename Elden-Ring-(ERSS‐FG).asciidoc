@@ -20,11 +20,15 @@
 
 |**Known Issues**
 a|
-* DLSS-FG inputs *are locked* on Intel. Select FSR + FSR-FG in ERSS-FG, then use FSR 3.1 FG inputs and enable "Draw UI over" in OptiScaler.
+* DLSS-FG inputs *are locked* on Intel. Select FSR and FSR-FG in ERSS-FG, then in OptiScaler, select FSR 3.1 FG as FG input and enable "Draw UI over".
 
 |**Notes**
 a|
-* Requires huutaiii's *ERSS-FG mod*, that adds upscalers and FG to the game, for OptiScaler to work _(tested with version https://www.patreon.com/posts/erss-fg-free-v4-125972766[v4.13.0])_.
+* *Requires huutaiii's https://www.patreon.com/posts/125972766[ERSS-FG] mod as the vanilla game doesn't have upscalers or FG:*
+1. Copy the ERSS-FG files to the game folder (by default, its loader is named `d3d12.dll`).
+2. Copy the OptiScaler files to the game folder and install it as `dxgi.dll` using the included setup file.
+3. Load into the game, and in the ERSS-FG menu, select DLSS for the upscaler and DLSS-FG for frame generation (for Intel, read the known issues section).
+4. Inside OptiScaler, select DLSSG via Streamline as FG input and your preferred choice for FG output, then click on "Save INI" and restart the game.
 
 |**Reported By**
 |san9, onehoon
