@@ -25,7 +25,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **650**  
+> :muscle: **Working** — **652**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **180**  
@@ -34,7 +34,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 2 June 2026_
+> _Last updated – 4 June 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -240,7 +240,7 @@ TEMPLATE FOR NEW ENTRIES
 | Farming Simulator 25 | ✅ | DLSS, FSR3, XeSS |  | Ensure Detours API Hooking is enabled in RTSS overlay | [1](https://github.com/user-attachments/assets/4921cc63-d5ec-4bea-9e7f-69b8dbdbba20) |
 | FATAL FRAME II: Crimson Butterfly REMAKE | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/ecf285b4-7179-458b-b6b0-307605421138) |
 | Ferocious | ✅ | DLSS |  | Unity DX11 game | [1](https://github.com/user-attachments/assets/5e59c941-bf61-4dfa-840f-849ad12f02d0) [2](https://github.com/user-attachments/assets/d43b681b-5512-453b-ad09-ff4c3b23b519) |
-| [FINAL FANTASY VII REBIRTH](FINAL-FANTASY-VII-REBIRTH) | ✅ | DLSS | ✨ | Use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) for AMD/Intel to avoid any extra spoofing performance overhead or stutters | [1](https://github.com/user-attachments/assets/d4e0a57a-4f7d-48ba-ab07-5183006d8fea) [2](https://github.com/user-attachments/assets/6ee5e3f7-a3f5-47ab-b71f-d9b2e7a71756) |
+| [FINAL FANTASY VII REBIRTH](FINAL-FANTASY-VII-REBIRTH) | ✅ | DLSS, FSR3.1 | ✨ | Use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) for AMD/Intel to avoid any extra spoofing performance overhead or stutters | [1](https://github.com/user-attachments/assets/d4e0a57a-4f7d-48ba-ab07-5183006d8fea) [2](https://github.com/user-attachments/assets/c83476c9-cf54-4f8e-a2d5-fd01b48e6fd4) |
 | [FINAL FANTASY VII REMAKE INTERGRADE](FINAL-FANTASY-VII-REMAKE-INTERGRADE) | ✅ | DLSS |  | Requires FF7 Remake Luma mod, requires running the game in DX11 mode - add `-dx11` launch command | [1](https://github.com/user-attachments/assets/3daaff9d-a3d5-4edb-ae65-dd215c0c459f) |
 | [FINAL FANTASY XIV: Dawntrail](Final-Fantasy-XIV-Dawntrail) | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/86f03747-3a4c-4660-a464-1b9d408034f8) [2](https://github.com/user-attachments/assets/cfb4f0cd-03aa-4bf1-b09c-4b4fd857b188) |
 | [FINAL FANTASY XVI](FINAL-FANTASY-XVI) | ✅ | DLSS, FSR3.1, XeSS |  | Might require enabling [Non-Linear PQ Input](#Image-Quality) for better image quality with FSR4. | [1](https://github.com/user-attachments/assets/63cac11e-8732-4266-a61f-882ce58cb0e0) [2](https://github.com/user-attachments/assets/49242536-5ac1-4fba-9496-99993d382e5b) [3](https://github.com/user-attachments/assets/7accee22-4603-4429-b2ed-3e2ce4395ce4) [4](https://github.com/user-attachments/assets/4530911f-7c29-4f10-9e0a-e4b79fe69325) |
@@ -417,6 +417,7 @@ TEMPLATE FOR NEW ENTRIES
 | Oddsparks: An Automation Adventure | ✅ | DLSS |  | Enable Non-Linear sRGB Input to fix flicker with FSR4. | [1](https://github.com/user-attachments/assets/ed3e28a1-790a-48a3-bb36-91652588759b) |
 | Of Ash and Steel Demo | ✅ | DLSS, FSR2.1 | ✨ | Create a shortcut with -dx12 launch parameter to fix crashing when FSR is selected. | [1](https://github.com/user-attachments/assets/b99caabf-daf3-4285-846b-8fcc030bc9b1) [2](https://github.com/user-attachments/assets/bb3b7f81-565d-4bdf-860d-920ed3a1fe33) |
 | Once Alive | ✅ | DLSS, FSR3 |  |  | [1](https://github.com/user-attachments/assets/3cd14a63-1da6-49c3-ad0c-6e9f381df326) |
+| Onimusha: Way of the Sword DEMO | ✅ | DLSS, FSR3.1 |  | Requires `RestoreComputeSignature=true`, and `Dxgi=false` on AMD/Intel | [1](https://github.com/user-attachments/assets/f2dbc26e-be45-4f0e-80e7-a6d1ef26cd0c) [2](https://github.com/user-attachments/assets/6290f2ca-09de-43e9-861d-475bfd9a1a7c) |
 | Only Climb: Better Together | ✅ | FSR3 |  | FSR 3 FG inputs are broken. Game supports DX12 and DX11. | [1](https://github.com/user-attachments/assets/c0a8fcb3-d47a-4f96-8d61-9e76140da31a) |
 | Orbit.Industries | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/5bad06d7-7b2d-448a-be3e-4decb29fcd3a) |
 | Otherskin | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/672720b7-5df4-467f-a7a4-8b8ab943df52) |
@@ -673,6 +674,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Wuthering Waves](Wuthering-Waves) | ✅ | DLSS, FSR3.1 |  | **Online game, use at your own risk!** Works with `dxgi.dll`  or `winmm.dll`  in latest game update, launch game from Client-Win64-Shipping.exe. | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
 | Xuan-Yuan Sword VII | ✅ | DLSS |  | Use DX12 mode |[1](https://github.com/user-attachments/assets/98b47db6-47fc-4b96-92c9-c7f3cea29f98) |
 | Yet Another Zombie Survivors | ✅ | DLSS |  | Set Dxgi=false as spoofing isn't required for DLSS inputs. DX12 can be forced via launch option force-d3d12. Game has a fake FSR3.1 toggle that is also DLSS. | [1](https://github.com/user-attachments/assets/9d0454fb-451d-4bf1-9dbc-3176ec85346d) [2](https://github.com/user-attachments/assets/3b1df241-8ffc-4516-b5a9-e602bb4d587c) |
+| Yooka-Replaylee | ✅ | DLSS |  | Unity game - FSR2 inputs are not supported | [1](https://github.com/user-attachments/assets/d3fff2f2-1915-4a04-b6c5-9f98893eef5b) |
 | [Zenless Zone Zero](Zenless-Zone-Zero) | ✅ | DLSS |  | **Online game, use at your own risk!** DX12 mode (and subsequently, DLSS) was removed, so OptiScaler cannot be used until a game patch adds it back. |[1](https://github.com/user-attachments/assets/57ab4580-4a31-47d8-bef8-ccb929d64608)
 | Zombieville USA 3D | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/7846e98d-3aec-4709-87e5-dccb0928e30e) |
 | Zoochosis | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/6d1c9ade-c178-4879-979f-28c10cbffd60) |
