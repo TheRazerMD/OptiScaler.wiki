@@ -16,11 +16,10 @@
 |DLSS, FSR3.1, XeSS
 
 |**FG Inputs**
-a|
-* DLSSG via Streamline
+|DLSSG via Streamline
 
 |**Known Issues**
-|
+a|
 * OptiFG HUDFix incompatible.
 * Enable `Non-Linear sRGB Input` to fix cutscene flicker using FSR4.
 
