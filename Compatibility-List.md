@@ -25,10 +25,10 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **652**  
+> :muscle: **Working** — **653**  
 > * :boom: **Working on a single OS** — **2**  
 >
-> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **180**  
+> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **181**  
 > 
 > :skull: **Not working** — **3**  
 > 
@@ -276,6 +276,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Gotham Knights](Gotham-Knights) | ✅ | DLSS, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/613f2bdd-23ea-404a-94fd-375d5ce0af2e) [2](https://github.com/user-attachments/assets/0a659f09-dcaf-4b98-92b7-87ad26e53a40) [3](https://github.com/user-attachments/assets/96e9f8b1-a285-4d26-a12c-7d8561a9ebd9) |
 | Gord | ✅ | DLSS, FSR2, XeSS |  |  | [1](https://github.com/user-attachments/assets/4a990c8f-ecb4-48a0-9efe-d9b59b993fba) |
 | Gori: Cuddly Carnage | ✅ | DLSS, XeSS |  |  | [1](https://github.com/user-attachments/assets/cbeb5ce7-f6ea-457f-b089-b498f2fcb508) |
+| Gothic 1 Remake | ✅ | DLSS, FSR3.1, XeSS | ✨ | Game autoenables sharpening for every upscaler, lower sharpening in game settings | [1](https://github.com/user-attachments/assets/ab2c5050-cd45-417a-bbd5-2260e5d1aa76) [2](https://github.com/user-attachments/assets/cbd5dc28-c9b4-4a90-9455-832f61c75188) [3](https://github.com/user-attachments/assets/cef8826a-d5cf-4573-925c-fb9042a73331) |
 | [Grand Theft Auto: San Andreas – Definitive Edition](Grand-Theft-Auto-San-Andreas-‐-Definitive-Edition) | ✅ | DLSS | ✨ | Turn City Glow Effect off in-game. Install OptiScaler as `d3d12.dll` and force DX12 with -dx12 launch command. Use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) to prevent spoofing performance penalty. | [1](https://github.com/user-attachments/assets/198c93ce-b78a-4c25-9150-325c67f21115) [2](https://github.com/user-attachments/assets/d408bbd9-da19-4d15-ac4c-47a8c110e492) | 
 | [Grand Theft Auto: Vice City – Definitive Edition](Grand-Theft-Auto-Vice-City-%E2%80%90-Definitive-Edition) | ✅ | DLSS | ✨ | Turn City Glow Effect off in-game. Install OptiScaler as `d3d12.dll` and force DX12 with -dx12 launch command. Use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) to prevent spoofing performance penalty. |  |
 | [Grand Theft Auto III – Definitive Edition](Grand-Theft-Auto-III-%E2%80%90-Definitive-Edition) | ✅ | DLSS | ✨ | Turn City Glow Effect off in-game. Install OptiScaler as `d3d12.dll` and force DX12 with -dx12 launch command. Use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) to prevent spoofing performance penalty. |  |
