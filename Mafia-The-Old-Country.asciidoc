@@ -1,34 +1,32 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9
+|0.9.3-pre2
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|Windows 11 24H2
+|W11 24H2
 
 |**GPU**
-|Radeon RX 7900 XTX, 9070XT
+|RX 7900 XTX, RX 9070 XT
 
 |**Upscaler Inputs**
 |DLSS, FSR3.1, XeSS
 
-|**Settings**
-|-
-
-|**FG-Settings**
+|**FG Inputs**
 a|
-* DLSSG via SL -> FSR-FG/XeFG
-* Nukem's DLSSG
+* DLSSG via Streamline
 
 |**Known Issues**
-|OptiFG HUDFix incompatible
+|
+* OptiFG HUDFix incompatible.
+* Enable `Non-Linear sRGB Input` to fix cutscene flicker using FSR4.
 
 |**Notes**
 a|
-* FG options are coupled to their upscalers
+* FG options are coupled to their upscalers.
 
 |**Reported By**
 |btanis20, TheRazerMD
