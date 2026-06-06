@@ -25,7 +25,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **653**  
+> :muscle: **Working** — **655**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **181**  
@@ -34,7 +34,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 4 June 2026_
+> _Last updated – 6 June 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -44,6 +44,7 @@ TEMPLATE FOR NEW ENTRIES
 | Game | Compatibility | Upscaler <br>Inputs | OptiPatcher <br>Support | Notes | Images | 
 | ---- | :-----------: | :-----------------: | :------------------------------------------------------------------: | ----- | :----: |
 | [007 First Light](007-First-Light) | ✅ | DLSS |  | FSR3.1 inputs not supported, check compat entry for more info | [1](https://github.com/user-attachments/assets/ba83a9cf-c23c-4bd4-a409-1c4c2a7c7ab8) |
+| 1666: Amsterdam (Prologue) | ✅ | DLSS, FSR3.1/4, XeSS |  | Using FSR4 through XeSS or DLSS inputs requires enabling `Non-Linear Color Space` to avoid black screens and flickering. Recommended to use XeFG output as FSR FG is unstable. | [1](https://github.com/user-attachments/assets/35e91bbd-a3ca-4afd-93db-9b5d45fcc41c) |
 | [171](171) | ✅ | DLSS, FSR3 | ✨ |  |  |
 | [7 Days To Die](7-Days-to-Die) | ✅ | DLSS |  | Make sure **EAC** is disabled. | [1](https://github.com/user-attachments/assets/da4e6e92-cb3b-47cb-b6fd-ffd0748ee0f5), [2](https://github.com/user-attachments/assets/c3e6435d-2aa0-4295-abe6-e376618a467c), [3](https://github.com/user-attachments/assets/15136419-14f1-4b1f-8d14-09b55e63380f) <br>🐧[1](https://github.com/user-attachments/assets/40f725dc-81e2-472b-96ae-821fc7c32384) |
 | 63 Days | ✅ | XeSS |  |  | [1](https://github.com/user-attachments/assets/54fdc2bc-1839-4e72-9963-25b1f0ddf289) [2](https://github.com/user-attachments/assets/9f35beac-c5c4-4d8f-af8d-3ddd8a9c4cdf) |
@@ -271,6 +272,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Ghostrunner 2](Ghostrunner-2) | ✅ | DLSS, FSR2, XeSS | ✨ | Game must run in DX12 (-dx12), spoofing seems to cause a big performance overhead, so recommended to use FSR or XeSS inputs or OptiPatcher. | [1](https://github.com/user-attachments/assets/c23d2906-3504-4277-b59c-e588b7bc1a4e) [2](https://github.com/user-attachments/assets/b04956ee-db97-4735-a799-6447a0556e1b) [3](https://github.com/user-attachments/assets/d15a37c2-be29-4acd-a2f9-a1c1a4641ea5) [4](https://github.com/user-attachments/assets/85931a70-48b1-43de-87a1-be2b172ffee1) <br>🐧[1](https://github.com/user-attachments/assets/631052a3-c49c-45e2-a09d-4af1731d45e1) [2](https://github.com/user-attachments/assets/29ec94b0-d02f-4a92-888c-4b910d2e9c4c) [3](https://github.com/user-attachments/assets/205e7c8f-d55d-43b0-903a-6311aced513e) |
 | Ghostwire: Tokyo | ✅ | DLSS, FSR2 | ✨ |  | [1](https://github.com/user-attachments/assets/292486eb-a0ab-4b49-af6d-90c9170f6f1b) |
 | Glaciered Demo | ✅ | DLSS |  | Unity game, Create shortcut with -force-d3d12 launch parameter | [1](https://github.com/user-attachments/assets/999eeacd-d9de-431b-a463-e34a6956bf5b) |
+| GOALS | ✅ | DLSS, FSR3.1, XeSS |  | **Online game!** Use OptiScaler at your own discretion. | [1](https://github.com/user-attachments/assets/8cd6ef5f-cd0f-4d2c-a948-1040d00fa56b) |
 | [God of War (2018)](God-of-War-2018) | ✅ | DLSS |  | Non-Linear sRGB Input seems to look the best when using FSR4. | [1](https://github.com/user-attachments/assets/c1abc93c-2727-4985-a2b7-25ed230c20bc) [2](https://github.com/user-attachments/assets/4efc23d3-4d05-41c9-b28e-f9a84f5632bc) <br>🐧[1](https://github.com/user-attachments/assets/5b4eb08b-cdae-404f-b21f-4d5c2feb0e0a) |
 | [God of War Ragnarok](God-of-War-Ragnarok) | ✅ | DLSS, FSR3.1, XeSS |  |  |  |
 | [Gotham Knights](Gotham-Knights) | ✅ | DLSS, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/613f2bdd-23ea-404a-94fd-375d5ce0af2e) [2](https://github.com/user-attachments/assets/0a659f09-dcaf-4b98-92b7-87ad26e53a40) [3](https://github.com/user-attachments/assets/96e9f8b1-a285-4d26-a12c-7d8561a9ebd9) |
