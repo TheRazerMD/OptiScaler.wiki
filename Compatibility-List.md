@@ -25,16 +25,16 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **656**  
+> :muscle: **Working** — **659**  
 > * :boom: **Working on a single OS** — **2**  
 >
-> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **181**  
+> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **182**  
 > 
 > :skull: **Not working** — **3**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 6 June 2026_
+> _Last updated – 7 June 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -200,6 +200,7 @@ TEMPLATE FOR NEW ENTRIES
 | Dream Cycle | ✅ | DLSS |  | Create a shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/d921de6d-7fff-4388-a7df-596d5064cfd1) |
 | Dream Eaters.exe | ✅ | DLSS, FSR3.1 |  | DLSS inputs with FSR4 require enabling Non-Linear Color Space. OptiFG may crash. | [1](https://github.com/user-attachments/assets/ee7af3be-c461-4157-898f-434997979291) |
 | Dreams Far Away | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/01349392-318f-40ac-b51c-430f8d676b9b) |
+| Duskfade Demo | ✅ | FSR3.1/4 |  | Game doesn't have FSR FG despite having the DLL. | [1](https://github.com/user-attachments/assets/3beaf604-f448-457e-8f9e-47a01704cc3d) |
 | [Dying Light 2](Dying-Light-2) | ✅ | DLSS, XeSS |  |  | [1](https://github.com/user-attachments/assets/f6fbbba6-7917-4799-a141-c98fe0ee2112) <br>🐧[1](https://github.com/user-attachments/assets/91ac73ea-0e37-41c5-8192-1e4152e72c24) |
 | [Dying Light The Beast](Dying-Light-The-Beast) | ✅ | DLSS, FSR3.1/4, XeSS |  |  | [1](https://github.com/user-attachments/assets/ee1cc337-ecea-4690-8302-5988652af483) [2](https://github.com/user-attachments/assets/d9f996fa-3ff5-4d0e-a3ab-e7d122d478f8) [3](https://github.com/user-attachments/assets/da207f5e-6368-4fd8-beda-de6ef83ab2eb) |
 | [DYNASTY WARRIORS: ORIGINS](DYNASTY-WARRIORS-ORIGINS) | ✅ | DLSS, FSR3.1, XeSS |  |  | [1](https://github.com/user-attachments/assets/da1badfb-5ba7-43c3-9d0b-847f2d5df6e1) [2](https://github.com/user-attachments/assets/c20fa435-831d-41bf-8df6-c09ac3f8b5dd) [3](https://github.com/user-attachments/assets/e95af4a0-b2c6-438a-9fb6-45db0cee4e2a) |
@@ -391,13 +392,15 @@ TEMPLATE FOR NEW ENTRIES
 | MindsEye | ✅ | DLSS, FSR3.1, XeSS | ✨ | ATM ships an unsigned ffx.dll which breaks FSR4 driver toggle – replace with Prebuilt Signed one. | [1](https://github.com/user-attachments/assets/c2704807-c540-4321-a83f-59c99e9d282b) [2](https://github.com/user-attachments/assets/d41edbb9-6807-48ce-9937-a81a0ddcc36f) |
 | [Minecraft RTX](Minecraft-RTX) | ➖ | DLSS |  | Windows: ✅. Incompatible with Linux due to no Wine lacking support for UWP games. | [1](https://github.com/user-attachments/assets/72ebc1d0-cea1-400f-ab17-b9d6afdc6a97) [2](https://github.com/user-attachments/assets/d77f53c9-65c3-49de-aea5-0d754bb75e46) |
 | MINOS Demo | ✅ | DLSS, XeSS |  | Set Dxgi=false in OptiScaler.ini and use XeSS inputs. | [1](https://github.com/user-attachments/assets/d9edc809-1609-4bd3-9501-32912cd79a90) |
+| MONGIL: STAR DIVE | ✅ | DLSS, FSR3.1, XeSS |  | Install as `d3d12.dll`. Despite being FSR3.1 inputs, game settings say FSR3. | [1](https://github.com/user-attachments/assets/58e4a240-b348-4152-8652-6ba56c7c3f64) |
 | [Monster Hunter Rise](Monster-Hunter-Rise) | ✅ | DLSS |  | Read the [compatibility entry](https://github.com/optiscaler/OptiScaler/wiki/Monster-Hunter-Rise). | [1](https://github.com/user-attachments/assets/438842fa-c1f3-4ced-bfa5-c03514ebd04a) [2](https://github.com/user-attachments/assets/95e0eb92-6f3a-44eb-8e0b-ec464bb10344) |
 | [Monster Hunter Stories 3: Twisted Reflection](Monster-Hunter-Stories-3-Twisted-Reflection) | ✅ | DLSS, FSR3.1 |  | Read the [compatibility entry](https://github.com/optiscaler/OptiScaler/wiki/Monster-Hunter-Stories-3-Twisted-Reflection). | [1](https://github.com/user-attachments/assets/243a0b17-6fab-4d4a-ab65-372cd6b02d88) [2](https://github.com/user-attachments/assets/028ed5d4-d6da-459c-a030-8b76d3c8a4eb) |
 | [Monster Hunter Wilds](Monster-Hunter-Wilds) | ✅ | DLSS, FSR3.1/4, XeSS |  | Requires REFramework, set Dxgi=false in the OptiScaler.ini to avoid crashes. | [1](https://github.com/user-attachments/assets/6b8ecf92-78b7-4c3c-bac4-77347f8407ec) |
 | Morbid Metal | ✅ | DLSS |  | Might require restarting the game after selecting DLSS for the first time in game settings | [1](https://github.com/user-attachments/assets/734e2ee0-98eb-47a4-a4f4-93ab0ff09c9e) |
 | Moroi | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/73ec4125-41be-4b7d-9bb1-246c9c499b9d) |
 | Mortal Kombat 1 | ✅ | DLSS, FSR2, FSR3.1, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/cec90bdd-a864-41a3-9855-c6c2de755fe1) [2](https://github.com/user-attachments/assets/4aaf78b5-4044-4e4f-b5b1-3e6a6fe32318) [3](https://github.com/user-attachments/assets/f3b0172d-e5b8-4030-ac4f-e6d4a26c6707) [4](https://github.com/user-attachments/assets/903eb6c7-7858-4558-95be-c964df67cb09) |
-| Mortal Shell | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/05f80568-4d9f-40d8-a527-ec56373b63d6) [2](https://github.com/user-attachments/assets/93d17df9-8892-4976-b0c2-da0604e12cc4) |  
+| Mortal Shell | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/05f80568-4d9f-40d8-a527-ec56373b63d6) [2](https://github.com/user-attachments/assets/93d17df9-8892-4976-b0c2-da0604e12cc4) |
+| Mortal Shell II - Open Beta | ✅ | DLSS, FSR3.1/4 | ✨ |  | [1](https://github.com/user-attachments/assets/222ed5db-ef10-40bc-9143-597b0bcde833) |
 | Mount & Blade II Bannerlord | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/aebbc2cf-a601-4aaa-b97b-60ecf5d4978d)  [2](https://github.com/user-attachments/assets/f8d6154b-f5dc-4971-8660-26cd481fcc39) | 
 | MOUSE: P.I. For Hire | ✅ | DLSS |  | DLSS shows up with Dxgi=false | [1](https://github.com/user-attachments/assets/5bb3856f-eef8-47be-b1e4-7ebb8197a2b1) |
 | Mr. Photographer - Into The Light | ✅ | DLSS |  | Force DX11 with -dx11 launch command to avoid crashes. XeSS inputs don't exist in DX11 mode. | [1](https://github.com/user-attachments/assets/dff4b03f-a1c3-492d-90b7-51b315b06a04) |
