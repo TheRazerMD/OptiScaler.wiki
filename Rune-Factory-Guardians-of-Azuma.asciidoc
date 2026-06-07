@@ -1,35 +1,33 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.7.7-pre12
+|0.9.2
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|-
+|W11 25H2
 
 |**GPU**
-|RX 9070XT
+|RX 9070 XT, Intel Arc 140V
 
 |**Upscaler Inputs**
-|DLSS, FSR 3.0 (not working)
+|DLSS, FSR3 (read notes)
 
-|**Settings**
-|-
-
-|**FG-Settings**
-|-
+|**FG Inputs**
+|DLSSG via Streamline
 
 |**Known Issues**
-a|
-* To fix crashes on boot, disable FSR3 inputs all together (`fsr3=false` in pre9, or `EnableFsr3Inputs=false` in pre12 Nightly) and use DLSS inputs.
-
+|
 
 |**Notes**
 a|
-* If you want to try using FSR 3.0 inputs, maybe try using https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr3-inputs-game-is-crashing[this 3.0 inputs crashing fix] to see if it works
+* FSR3 inputs are disabled by default due to startup crashes.
+** To potentially fix them (untested):
+1. In `%LOCALAPPDATA%\Rune Factory Guardians of Azuma\Saved\Config\Windows\Engine.ini`, add https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-and-the-game-is-crashing[these lines], and make it read-only.
+2. Set `EnableFsr3Inputs=true` in `OptiScaler.ini`.
 
 |**Reported By**
-|-
+|onehoon
 |=== 
