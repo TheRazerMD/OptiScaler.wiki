@@ -610,7 +610,7 @@ TEMPLATE FOR NEW ENTRIES
 | THE RIFT Demo | ✅ | DLSS |  |  | 🐧[1](https://github.com/user-attachments/assets/a2987382-7678-4567-9e75-af50f8a899cc) |
 | The Riftbreaker | ✅ | XeSS |  |  | [1](https://github.com/user-attachments/assets/71eb832a-7d0b-4741-a198-52bcd009485b) |
 | The RPG | ✅ | DLSS, FSR, XeSS |  | Unity **DX11**, DLSS/XESS/FSR is shown in one menu option but cannot choose between them so enabled input depends on gpu manufacturer | [1](https://github.com/user-attachments/assets/09b687db-e2de-452a-8b95-c4006c246f06) |
-| The Sinking City 2 Demo | ✅ | DLSS, FSR3.1/4 |  |  | [1](https://github.com/user-attachments/assets/ee1436df-19a2-4c99-9e43-11f5e1442db4) |
+| The Sinking City 2 Demo | ✅ | DLSS, FSR3.1/4 | ✨ |  | [1](https://github.com/user-attachments/assets/d2d2d2e8-8298-4899-b618-6722aaf64eb9) [2](https://github.com/user-attachments/assets/950092c0-f603-4def-82fa-6bfd1a08af69) |
 | The Sinking City Remastered | ✅ | DLSS, FSR3.1 | ✨ |  | [1](https://github.com/user-attachments/assets/26fbacb4-236d-422d-9b81-b383b432209b) [2](https://github.com/user-attachments/assets/11a84923-5bb0-4003-a1bc-1c4a33816784) [3](https://github.com/user-attachments/assets/a2fe9f50-39e2-4aed-ac5e-66729c7e7976) <br>🐧[1](https://github.com/user-attachments/assets/770d05ed-8e55-4cc2-8132-217336391a5e) |
 | The Talos Principle: Reawakened | ✅ | DLSS, FSR3, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/c54eba82-05c8-4570-b84d-7b14314be8fc) |
 | [The Talos Principle 2](The-Talos-Principle-2) | ✅ | FSR3, XeSS | ✨ | Use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) for unlocking DLSS inputs |
