@@ -1,10 +1,10 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9.1
+|0.9.3-pre3
 
 |**Filename**
-|`dxgi.dll`, `winmm.dll`
+|`dxgi.dll`, `winmm.dll`, `version.dll` (read below)
 
 |**OS**
 |W11 24H2, CachyOS
@@ -16,17 +16,22 @@
 |DLSS, FSR3.1 (AMD only), XeSS (read notes)
 
 |**FG Inputs**
-|DLSSG via Streamline, Nukem's DLSSG, OptiFG
+|DLSSG via Streamline, Nukem's DLSSG, FSR 3.1 FG, OptiFG
 
 |**Known Issues**
 a|
-* FSR inputs disable SSR, and XeSS inputs are blurry. DLSS inputs are recommended.
-* *FSR-FG output crashes* with DLSSG via Streamline inputs (probably also with OptiFG) - *_no solution_*
-** _Use Nukem's DLSSG inputs to use FSR 3.1 FG or DLSSG via SL -> XeFG_
+* **After patch 3.4, setting `UseNtdllHooks=false` in OptiScaler.ini is required to avoid startup errors.**
 
 ---
 
+* FSR inputs disable SSR, and XeSS inputs are blurry. *DLSS inputs are recommended*.
+* *FSR FG output crashes* with DLSSG via Streamline inputs (probably also with OptiFG).
+** To use FSR 3.1 FG, use Nukem's DLSSG inputs or FSR 3.1 FG inputs.
+** To use FSR 4 FG, use FSR 3.1 FG inputs.
 * On Linux, the upscaler doesn't get hooked using Proton-CachyOS 11. Use Proton-GE instead.
+
+---
+
 * To unlock DLSS and DLSS-FG inputs (locked by the game to specific cards), paste this at `Wuthering Waves\Wuthering Waves Game\Client\Content\Config\Windows\DeviceProfiles.ini`:
 ** *_Might not be needed for the Steam version._*
 ** RTX 30 series and below Nvidia cards might also require setting `Dxgi=true` in `OptiScaler.ini`.
