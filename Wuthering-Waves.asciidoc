@@ -28,7 +28,7 @@ a|
 * *FSR FG output crashes* with DLSSG via Streamline inputs (probably also with OptiFG).
 ** To use FSR 3.1 FG, use Nukem's DLSSG inputs or FSR 3.1 FG inputs.
 ** To use FSR 4 FG, use FSR 3.1 FG inputs.
-* On Linux, the upscaler doesn't get hooked using Proton-CachyOS 11. Use Proton-GE instead.
+* On Linux, the ACE anti-cheat triggers using Proton-CachyOS and Proton-GE. Use https://dawn.wine/dawn-winery/dwproton[dwproton] instead.
 
 ---
 
