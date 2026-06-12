@@ -25,7 +25,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **660**  
+> :muscle: **Working** — **661**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **183**  
@@ -34,7 +34,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 10 June 2026_
+> _Last updated – 12 June 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -430,6 +430,7 @@ TEMPLATE FOR NEW ENTRIES
 |Outcast: A New Beginning | ✅ | DLSS |  | Run game with -dx12 launch option, and set UseNtDllHooks=false in OptiScaler.ini. | [1](https://github.com/user-attachments/assets/8e448366-8977-47a5-8452-5acba09978c1) |
 | Outriders | ✅ | DLSS |  | DX12 | [1](https://github.com/user-attachments/assets/dba6e9f4-bd0d-4e23-b2c0-f28bba5651a6) |
 | Outpost: Infinity Siege | ✅ | DLSS, FSR3, XeSS |  |  | [1](https://github.com/user-attachments/assets/71cbbfe3-9beb-4ab6-9fad-b4fac49b80e2) |
+| over the hill Demo | ✅ | DLSS |  | FSR3 inputs don't work. Set `Dxgi=false` as spoofing isn't required to unlock DLSS inputs. DLAA is forced until you load into the game. | [1](https://github.com/user-attachments/assets/47ac8ea1-2509-4937-aa58-eaeadf4284ab) |
 | Pacific Drive | ✅ | DLSS | ✨ |  | 🐧[1](https://github.com/user-attachments/assets/4f0e228d-6477-4455-9514-49aa1bd5d7d7)
 | Painkiller Demo | ✅ | XeSS |  |  | [1](https://github.com/user-attachments/assets/98c8fabe-96e0-4c8d-aa2b-b0d4deed21a1) |
 | [Palworld](Palworld) | ✅ | DLSS | ✨ | DX12 must be forced to prevent jitter artifacts. Linux requires DX12, otherwise it crashes on the intro screen. | [1](https://github.com/user-attachments/assets/28812f00-a1e2-4b8f-a438-a90f0c246eaf) <br>🐧[1](https://github.com/user-attachments/assets/d36bf709-065c-4dae-811b-aace2408991e) |
