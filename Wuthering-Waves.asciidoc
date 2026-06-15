@@ -87,6 +87,9 @@ CVars=r.Streamline.InitializePlugin=1
 [Windows_GTX_Low DeviceProfile]
 CVars=r.Streamline.InitializePlugin=1
 
+[AMD_Radeon_9xxx DeviceProfile]
+CVars=r.Streamline.InitializePlugin=1
+
 [AMD_Radeon_9xxx_Low DeviceProfile]
 CVars=r.Streamline.InitializePlugin=1
 
