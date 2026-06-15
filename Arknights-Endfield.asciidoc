@@ -21,7 +21,11 @@
 |**Known Issues**
 a|
 * *Setting `UseNtdllHooks=false` might be required for upscaler inputs to be hooked.*
-** _Mainly seems to be required for Linux, shouldn't be required on Windows as it can introduce big stutters_
+** _Mainly aimed at Linux, shouldn't be required on Windows as it can introduce big stutters_
+* On Linux, the ACE anti-cheat triggers using Proton-CachyOS and Proton-GE. Use https://dawn.wine/dawn-winery/dwproton[dwproton] instead.
+
+---
+
 * Enabling Reflex on AMD/Intel will crash the game.
 * Upscalers disengage when opening menus and re-engage when closing them, resulting in noticeable stutter.
 
