@@ -25,7 +25,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **661**  
+> :muscle: **Working** — **662**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **183**  
@@ -34,7 +34,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 12 June 2026_
+> _Last updated – 16 June 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -350,6 +350,7 @@ TEMPLATE FOR NEW ENTRIES
 | Layers of Fear (2023) | ✅ | DLSS, FSR2, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/09784440-623a-415c-a20b-b26370e982bb) [2](https://github.com/user-attachments/assets/6631b63b-82d6-47a0-a908-162222293bae) [3](https://github.com/user-attachments/assets/3872ffa2-c664-483c-82cc-e6385152ea44) [4](https://github.com/user-attachments/assets/e5421668-fc0d-4f96-9db7-f262da0a899a) |
 | LEGO Batman : Legacy of the Dark Knight | ✅ | DLSS, FSR, XeSS |✨ | Game does not launch if XEFG is enabled in game settings | [1](https://github.com/user-attachments/assets/44e85d0b-2ab6-4963-8fea-cbf52402ffa2) [2](https://github.com/user-attachments/assets/c57d21a2-2508-496e-9cf6-c0d28d6b492f), [3](https://github.com/user-attachments/assets/e7fefeb2-447c-4bb4-abb3-26607020c503) |
 | LEGO Builder’s Journey | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/d9bb1b0c-dd1f-4732-8f95-ff10b74980eb) <br>🐧[1](https://github.com/user-attachments/assets/753344dd-dbd6-4ddc-b0eb-835ad29f3312) |
+| LEGO Harry Potter Collection | ✅ | FSR3 |  | Game **only** ships FSRAA 3.0 | |
 | LEGO Horizon Adventures | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/58c86f9a-e77a-4dbd-8d1f-25c388b4483b) |
 | [Lies of P](Lies-of-P) | ✅ | DLSS, FSR3.1 | ✨ |  | [1](https://github.com/user-attachments/assets/26dc5e1f-93ad-47ec-bda4-83b99e6b9823) [2](https://github.com/user-attachments/assets/07f93d6f-a635-4426-ab87-3bb93d857957) [3](https://github.com/user-attachments/assets/21917947-d1e0-453e-8270-e4f6540a442a) |
 | Lightyear Frontier | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/2c9b88ca-1dd3-4d1a-b526-ff4acbeaf941) |
