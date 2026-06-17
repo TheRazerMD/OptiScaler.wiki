@@ -685,7 +685,7 @@ TEMPLATE FOR NEW ENTRIES
 | Xuan-Yuan Sword VII | ✅ | DLSS |  | Use DX12 mode |[1](https://github.com/user-attachments/assets/98b47db6-47fc-4b96-92c9-c7f3cea29f98) |
 | Yet Another Zombie Survivors | ✅ | DLSS |  | Set Dxgi=false as spoofing isn't required for DLSS inputs. DX12 can be forced via launch option force-d3d12. Game has a fake FSR3.1 toggle that is also DLSS. | [1](https://github.com/user-attachments/assets/9d0454fb-451d-4bf1-9dbc-3176ec85346d) [2](https://github.com/user-attachments/assets/3b1df241-8ffc-4516-b5a9-e602bb4d587c) |
 | Yooka-Replaylee | ✅ | DLSS |  | Unity game - FSR2 inputs are not supported | [1](https://github.com/user-attachments/assets/d3fff2f2-1915-4a04-b6c5-9f98893eef5b) |
-| [Zenless Zone Zero](Zenless-Zone-Zero) | ✅ | DLSS |  | **Online game, use at your own risk!** DX12 mode (and subsequently, DLSS) was removed, so OptiScaler cannot be used until a game patch adds it back. |[1](https://github.com/user-attachments/assets/57ab4580-4a31-47d8-bef8-ccb929d64608)
+| [Zenless Zone Zero](Zenless-Zone-Zero) | ✅ | DLSS, FSR3.1 |  | **Online game, use at your own risk!** Click on the game's name for the detailed entry. |[1](https://github.com/user-attachments/assets/57ab4580-4a31-47d8-bef8-ccb929d64608)
 | Zombieville USA 3D | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/7846e98d-3aec-4709-87e5-dccb0928e30e) |
 | Zoochosis | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/6d1c9ade-c178-4879-979f-28c10cbffd60) |
 | Zouhri: The Cursed Blood Demo | ✅ | DLSS, FSR3.1/4 |  | Game has streamline files but no DLSS FG. | [1](https://github.com/user-attachments/assets/0947e65c-2bb2-436d-987c-067d6f9e2f66) | 
