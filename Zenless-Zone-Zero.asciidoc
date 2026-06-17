@@ -22,8 +22,9 @@
 a|
 * *Launching in DX12 is required to use OptiScaler.* The launcher only exposes the option on Nvidia cards. To fix this on AMD/Intel:
 ** *Windows*
-1. Install OptiScaler as `d3d12.dll`.
-2. Use the `-use-d3d12` launch option and set `Dxgi=true` in `OptiScaler.ini`.
+1. Make sure to install the game from the launcher. Cannot force DX12 on unsupported GPUs through the Steam version.
+2. Install OptiScaler as `d3d12.dll`.
+3. Use the `-use-d3d12` launch option and set `Dxgi=true` in `OptiScaler.ini`.
 
 ** *Linux (`Dxgi=true` doesn't work)*
 1. Install OptiScaler as `d3d12.dll` in `steamapps/common/Zenless Zone Zero/games/ZenlessZoneZero Game`.
