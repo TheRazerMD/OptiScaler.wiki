@@ -1,13 +1,13 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9
+|0.9.3-pre3
 
 |**Filename**
 |`d3d12.dll`
 
 |**OS**
-|W11 24H2
+|W11 24H2, Bazzite
 
 |**GPU**
 |RX 9070 XT, RTX 4070S
