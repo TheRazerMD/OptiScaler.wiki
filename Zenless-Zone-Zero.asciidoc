@@ -21,12 +21,24 @@
 |**Known Issues**
 a|
 * *Launching in DX12 is required to use OptiScaler.* The launcher only exposes the option on Nvidia cards. To fix this on AMD/Intel:
-** *Windows*
+
+* *Windows (official launcher)*
+
 . Install OptiScaler as `d3d12.dll`.
-. Set the `-use-d3d12` launch option in the game's shortcut (if using the official launcher) or set `"C:\Program Files (x86)\Steam\steamapps\common\Zenless Zone Zero\games\ZenlessZoneZero Game\ZenlessZoneZero.exe" -use-d3d12 %command%` in Steam's launch options (edit the file path to match your game's exe location).
+. Add the `-use-d3d12` launch option in the game's shortcut.
 . Set `Dxgi=true` in `OptiScaler.ini`.
 
-** *Linux (`Dxgi=true` doesn't work)*
+___
+
+* *Windows (Steam)*
+
+. Install OptiScaler as `d3d12.dll`.
+. Set `"C:\Program Files (x86)\Steam\steamapps\common\Zenless Zone Zero\games\ZenlessZoneZero Game\ZenlessZoneZero.exe" -use-d3d12 %command%` in Steam's launch options (edit the file path to match your game's exe location).
+. Set `Dxgi=true` in `OptiScaler.ini`.
+
+___
+
+* *Linux (`Dxgi=true` doesn't work)*
 1. Install OptiScaler as `d3d12.dll` in `steamapps/common/Zenless Zone Zero/games/ZenlessZoneZero Game`.
 2. Create a `dxvk.conf` file in `steamapps/common/Zenless Zone Zero`
 3. Paste the following into `dxvk.conf` and save the file:
@@ -48,7 +60,6 @@ ___
 |**Notes**
 a|
 * Only unblocked filename for OptiScaler is `d3d12.dll`.
-* DLSSG via Streamline inputs do not require enabling the option in-game.
 * Each upscaler is locked to their own FG tech.
 
 |**Reported By**
