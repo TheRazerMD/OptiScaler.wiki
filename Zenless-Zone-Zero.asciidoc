@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9.3-pre3
+|0.9.3
 
 |**Filename**
 |`d3d12.dll`
@@ -31,7 +31,7 @@ ___
 ** *Windows (Steam)*
 
 . Install OptiScaler as `d3d12.dll`.
-. Set `"C:\Program Files (x86)\Steam\steamapps\common\Zenless Zone Zero\games\ZenlessZoneZero Game\ZenlessZoneZero.exe" -use-d3d12 %command%` in Steam's launch options (edit the file path to match your game's exe location).
+. Set `"C:\Program Files (x86)\Steam\steamapps\common\Zenless Zone Zero\games\ZenlessZoneZero Game\ZenlessZoneZero.exe" -use-d3d12 %command%` in Steam's launch options **_(edit the file path to match your game's exe location)_**. This is required to skip the launcher which ignores the launch commands!
 . Set `Dxgi=true` in `OptiScaler.ini`.
 +
 ___
@@ -53,7 +53,7 @@ dxgi.customDeviceDesc = "NVIDIA GeForce RTX 4070"
 ___
 
 * FSR 3.1 FG inputs have no HUD and break on opening menus. Use DLSSG via Streamline FG inputs instead.
-* When using FSR4 with DLSS inputs, enable `non-linear sRGB` to fix the black screen output.
+* When using FSR4 with DLSS inputs, enable `Non-Linear sRGB` to fix the black screen output. _(Non-Linear Color Space might be enough)_
 
 |**Notes**
 a|
