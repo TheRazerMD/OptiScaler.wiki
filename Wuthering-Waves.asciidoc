@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9.3-pre3
+|0.9.3
 
 |**Filename**
 |`dxgi.dll`, `winmm.dll`, `version.dll` (read below)
@@ -16,13 +16,18 @@
 |DLSS, FSR3.1 (AMD only), XeSS (read notes)
 
 |**FG Inputs**
-|DLSSG via Streamline, Nukem's DLSSG, FSR 3.1 FG, OptiFG
+a|
+* DLSSG via Streamline -> XeFG output
+** **_Recommended FG method_**
+* Nukems
+* FSR 3.1 FG
+* OptiFG
 
 |**Known Issues**
 a|
-* **After patch 3.4, setting `UseNtdllHooks=false` in `OptiScaler.ini` is required to avoid startup errors and to hook upscalers properly.**
+* **After patch 3.4**, setting `UseNtdllHooks=false` in `OptiScaler.ini` is required to avoid startup errors and to hook upscalers properly.
 * Also requires `PreserveSwapchain=false` in order to fix XeFG framerate
-** _Both quirks shipped in Opti 0.9.3-final already_
+** **_Both quirks applied already in Opti 0.9.3-final!_**
 
 ---
 
