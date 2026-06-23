@@ -25,7 +25,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **662**  
+> :muscle: **Working** — **666**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **183**  
@@ -34,7 +34,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 16 June 2026_
+> _Last updated – 23 June 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -425,6 +425,7 @@ TEMPLATE FOR NEW ENTRIES
 | Of Ash and Steel Demo | ✅ | DLSS, FSR2.1 | ✨ | Create a shortcut with -dx12 launch parameter to fix crashing when FSR is selected. | [1](https://github.com/user-attachments/assets/b99caabf-daf3-4285-846b-8fcc030bc9b1) [2](https://github.com/user-attachments/assets/bb3b7f81-565d-4bdf-860d-920ed3a1fe33) |
 | Once Alive | ✅ | DLSS, FSR3 |  |  | [1](https://github.com/user-attachments/assets/3cd14a63-1da6-49c3-ad0c-6e9f381df326) |
 | Onimusha: Way of the Sword DEMO | ✅ | DLSS, FSR3.1 |  | Requires `RestoreComputeSignature=true`, and `Dxgi=false` on AMD/Intel | [1](https://github.com/user-attachments/assets/f2dbc26e-be45-4f0e-80e7-a6d1ef26cd0c) [2](https://github.com/user-attachments/assets/6290f2ca-09de-43e9-861d-475bfd9a1a7c) |
+| Online: 404 Demo | ✅ | DLSS |  | Re-select TSR and DLSS in-game on each boot to hook upscaler. | [1](https://github.com/user-attachments/assets/201951ee-9294-4d08-907e-21a8d6d84b8f) |
 | Only Climb: Better Together | ✅ | FSR3 |  | FSR 3 FG inputs are broken. Game supports DX12 and DX11. | [1](https://github.com/user-attachments/assets/c0a8fcb3-d47a-4f96-8d61-9e76140da31a) |
 | Orbit.Industries | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/5bad06d7-7b2d-448a-be3e-4decb29fcd3a) |
 | Otherskin | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/672720b7-5df4-467f-a7a4-8b8ab943df52) |
@@ -456,6 +457,7 @@ TEMPLATE FOR NEW ENTRIES
 | Project Songbird Teaser: Faceless | ✅ | DLSS |  | Enable dynamic resolution scaling in-game for DLSS inputs. FSR inputs don't work. | [1](https://github.com/user-attachments/assets/d188576a-d224-4927-bf90-fd1bfd349290) |
 | Project: Station Demo | ✅ | DLSS |  | Use `-force-d3d12` launch option. FSR3 inputs don't work. Enabling `Allow Async` using FSR FG output crashes the game, and XeFG output doesn't work. | [1](https://github.com/user-attachments/assets/92910c8a-43df-4207-afc6-1849ef763c4a) |
 | Promise Mascot Agency | ✅ | DLSS, XeSS |  |  | [1](https://github.com/user-attachments/assets/a24beb33-5887-4742-973d-a361cce2ea2b) |
+| Protocol:Terminate Demo | ✅ | DLSS |  | DLSS is enabled by default, no game toggle. Requires [these UE tweaks](Unreal-Engine-Tweaks#enable-dlss--streamline--dlss-g) for DLSSG inputs. | [1](https://github.com/user-attachments/assets/45e9763a-dc25-45b0-bcc1-0c4264cb743e) |
 | Psalm 2 | ✅ | DLSS |  | FSR inputs don't work. DX12 cannot be forced. | [1](https://github.com/user-attachments/assets/3b93ac47-92c0-4a0c-bea9-c803df77fb49) |
 | Psycho Fear | ✅ | DLSS |  | Use Non-Linear sRGB Input to fix screen flicker with FSR4. | [1](https://github.com/user-attachments/assets/a4c50666-d12c-4bd7-80f5-9f04f6bc3784) |
 | Pumpkin Jack | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/e5bd1376-feac-4bea-b9da-165794efeaad) |
@@ -528,6 +530,7 @@ TEMPLATE FOR NEW ENTRIES
 | Slender: The Arrival | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/1a7c8195-bb1d-427c-85b8-57967ba441c8) |
 | Smalland: Survive the Wilds | ✅ | DLSS, FSR2 |  |  | [1](https://github.com/user-attachments/assets/989f529f-0bdb-4506-89dd-3e411135dfac) | 
 | Smalland: Survive the Wilds | ✅ | DLSS, FSR2 |  |  | [1](https://github.com/user-attachments/assets/989f529f-0bdb-4506-89dd-3e411135dfac) | 
+| Smile Protocol Demo | ✅ | DLSS |  | FSR FG output crashes. Use XeFG instead. | [1](https://github.com/user-attachments/assets/87904676-72fe-4b32-b5d5-def61682eea7) |
 | Solasta II | ✅ | DLSS, FSR3.1, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/2aab34dc-08c8-4390-bd78-eda45f65b750) [2](https://github.com/user-attachments/assets/8693d386-2887-44c9-9ddf-b340c520edb6) [3](https://github.com/user-attachments/assets/2f2ffe20-58cb-4bbd-80ae-aca6f1636d11) [4](https://github.com/user-attachments/assets/ff8bde7e-db72-4bd0-bb16-86abfd596741) |
 | Sons of the Forest | ✅ | DLSS, FSR3 |  | Might have issues when opening/closing inventory. | [1](https://github.com/user-attachments/assets/a8d1d8b2-f811-4f2d-acdf-d78430eab535) <br>🐧[1](https://github.com/user-attachments/assets/2d85a3db-3c6d-43b9-aeed-963c07d89528) [2](https://github.com/user-attachments/assets/47f8e4e2-4e3f-4413-9750-2c35af81b540) |
 | [Soulmask](Soulmask) | ✅ | DLSS |  | Need to enable DLSS from GameUserSettings.ini first. For more info, check [compat entry](Soulmask) | [1](https://github.com/user-attachments/assets/f0315d9f-c21f-4780-b5de-ac68612ab854) |
@@ -604,6 +607,7 @@ TEMPLATE FOR NEW ENTRIES
 | The Lord of the Rings: Return to Moria | ✅ | DLSS, FSR2 | ✨ |  |  |
 | [The Medium](The-Medium) | ✅ | DLSS |  | Run in DX12 mode | [1](https://github.com/user-attachments/assets/c4b16935-68d9-4c5c-bdd7-1f5af3bc13d2) |
 | [The Midnight Walk](The-Midnight-Walk) | ✅ | DLSS, FSR3.1 | ✨ | Requires checking the [Wiki entry](The-Midnight-Walk)! | [1](https://github.com/user-attachments/assets/bf11500c-025d-4fb9-aac6-901f6af7ff51) [2](https://github.com/user-attachments/assets/65b3f21a-8daf-4e91-8d58-06967764bada) [3](https://github.com/user-attachments/assets/dfae966d-20fd-435c-b955-932d4d944635) |
+| The Mound: Omen of Cthulhu Demo | ✅ | DLSS, FSR3.1/4, XeSS |  |  | [1](https://github.com/user-attachments/assets/86e6225c-ba07-4a11-88a5-68a460dcbc6d) |
 | The Occultist | ✅ | DLSS, FSR3.1/4, XeSS |  | enable Non-Linear sRGB input to fix flicker with FSR4. | [1](https://github.com/user-attachments/assets/48c2fd50-62bb-4a34-8111-86ad76e77727) [2](https://github.com/user-attachments/assets/14280ba1-4d92-494d-bba9-4e329024a241) |
 | The Orville – Interactive Fan Experience | ✅ | DLSS |  | Launch with DX12 | [1](https://github.com/user-attachments/assets/42236d63-3a26-4346-ad31-dd4fe5036998) |
 | [The Outer Worlds: Spacer's Choice Edition](The-Outer-Worlds-Spacers-Choice-Edition) | ✅ | FSR2 |  |  | [1](https://github.com/user-attachments/assets/ba29053a-0b96-4fad-afa6-db661baf02de) <br>🐧[1](https://github.com/user-attachments/assets/a98f92a9-0a31-4d42-a4bb-be01a9eb4ed0) |
