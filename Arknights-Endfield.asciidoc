@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9.2a
+|0.9.3
 
 |**Filename**
 |`d3d12.dll`, `winmm.dll`, `winhttp.dll`
@@ -24,18 +24,9 @@ a|
 ** _Mainly aimed at Linux, shouldn't be required on Windows as it can introduce big stutters_
 * On Linux, the ACE anti-cheat triggers using Proton-CachyOS and Proton-GE. Use https://dawn.wine/dawn-winery/dwproton[dwproton] instead.
 
----
-
-* Enabling Reflex on AMD/Intel will crash the game.
-* Upscalers disengage when opening menus and re-engage when closing them, resulting in noticeable stutter.
-
 |**Notes**
 |-
 
 |**Reported By**
-|Evergaol Bird, wujq, andychencn
+|Evergaol Bird, wujq, andychencn, biri, Putih, nuke
 |=== 
-
----
-
-+++<s>Requires setting `OverrideNvapiDll=false` to not crash due to Reflex hooking_(automatic since 0.9)_</s>+++
