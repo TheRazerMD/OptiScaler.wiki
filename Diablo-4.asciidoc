@@ -1,25 +1,22 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9
+|0.9.3
 
 |**Filename**
-|`dxgi.dll`, `winmm.dll`
+|`dxgi.dll`
 
 |**OS**
-|-
+|W11 24H2
 
 |**GPU**
-|-
+|Arc 140V
 
 |**Upscaler Inputs**
-|DLSS, DLSS-FG, XeSS, FSR 2.1
-
-|**Settings**
-|-
+|DLSS, FSR2.1, XeSS
 
 |**FG-Settings**
-|-
+|DLSSG via Streamline
 
 |**Known Issues**
 a|
@@ -27,14 +24,16 @@ a|
 
 ---
 
-* *Game detects unsupported software and shuts down.*
-** Use signed OptiScaler builds such as 0.9+ or 0.7.8.
-** Unsigned FFX DLLs get detected and blocked _(meaning FSR4 INT8 won't work)_
+* Game detects unsupported software and shuts down. Use signed builds of OptiScaler (most of them are).
+** `winmm.dll` is detected. Use `dxgi.dll`.
+** Fakenvapi doesn't get loaded.
+** Unsigned DLLs such as FSR 4.0.2 INT8 get detected and blocked.
+* To fix pixelation of damage numbers, untick the "Skip Point Filters" checkbox in the Anisotropic Filtering category of OptiScaler.
 
 |**Notes**
 a|
-* If `dxgi.dll` isn't working, try using OptiScaler as `winmm.dll`
+* Upscalers are vendor-locked.
 
 |**Reported By**
-|-
+|mikx178, onehoon
 |=== 
