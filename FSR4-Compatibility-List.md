@@ -2,8 +2,8 @@
 > _**The FSR4 compatibility list has now been merged into the [General Compatibility List](Compatibility-List)**_
 
 ## GPUs
-* FSR4 is currently <ins>**officially**</ins> supported only on AMD Radeon RX 9000 GPUs and higher.
-  * According to a recent announcement by AMD, FSR4.1 will be supported on RDNA3 in July of 2026 and on RDNA2 in 2027.
+* FSR4 is currently <ins>**officially**</ins> supported only on AMD Radeon RX 7000 GPUs and higher.
+  * According to a recent announcement by AMD, FSR4.1 will be supported on RDNA2 in early 2027.
 
 ## APIs
 * FSR4 doesn’t <ins>**officially**</ins> support Vulkan or DX11 yet. 
