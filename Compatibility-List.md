@@ -25,7 +25,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **667**  
+> :muscle: **Working** — **670**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **183**  
@@ -242,6 +242,7 @@ TEMPLATE FOR NEW ENTRIES
 | Farming Simulator 25 | ✅ | DLSS, FSR3, XeSS |  | Ensure Detours API Hooking is enabled in RTSS overlay | [1](https://github.com/user-attachments/assets/4921cc63-d5ec-4bea-9e7f-69b8dbdbba20) |
 | FATAL FRAME II: Crimson Butterfly REMAKE | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/ecf285b4-7179-458b-b6b0-307605421138) |
 | Ferocious | ✅ | DLSS |  | Unity DX11 game | [1](https://github.com/user-attachments/assets/5e59c941-bf61-4dfa-840f-849ad12f02d0) [2](https://github.com/user-attachments/assets/d43b681b-5512-453b-ad09-ff4c3b23b519) |
+| Fight or Flight | ✅ | DLSS, FSR2, XeSS |  | APIs can be switched between DX11 and DX12 in the game settings. Set HUDFix limit to 2 for OptiFG. | [1](https://github.com/user-attachments/assets/f6715c2b-af2e-4bf0-92c1-c51190a046e5) |
 | [FINAL FANTASY VII REBIRTH](FINAL-FANTASY-VII-REBIRTH) | ✅ | DLSS, FSR3.1 | ✨ | Use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) for AMD/Intel to avoid any extra spoofing performance overhead or stutters | [1](https://github.com/user-attachments/assets/d4e0a57a-4f7d-48ba-ab07-5183006d8fea) [2](https://github.com/user-attachments/assets/c83476c9-cf54-4f8e-a2d5-fd01b48e6fd4) |
 | [FINAL FANTASY VII REMAKE INTERGRADE](FINAL-FANTASY-VII-REMAKE-INTERGRADE) | ✅ | DLSS |  | Requires FF7 Remake Luma mod, requires running the game in DX11 mode - add `-dx11` launch command | [1](https://github.com/user-attachments/assets/3daaff9d-a3d5-4edb-ae65-dd215c0c459f) |
 | [FINAL FANTASY XIV: Dawntrail](Final-Fantasy-XIV-Dawntrail) | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/86f03747-3a4c-4660-a464-1b9d408034f8) [2](https://github.com/user-attachments/assets/cfb4f0cd-03aa-4bf1-b09c-4b4fd857b188) |
@@ -611,6 +612,7 @@ TEMPLATE FOR NEW ENTRIES
 | The Mound: Omen of Cthulhu Demo | ✅ | DLSS, FSR3.1/4, XeSS |  |  | [1](https://github.com/user-attachments/assets/86e6225c-ba07-4a11-88a5-68a460dcbc6d) |
 | The Occultist | ✅ | DLSS, FSR3.1/4, XeSS |  | enable Non-Linear sRGB input to fix flicker with FSR4. | [1](https://github.com/user-attachments/assets/48c2fd50-62bb-4a34-8111-86ad76e77727) [2](https://github.com/user-attachments/assets/14280ba1-4d92-494d-bba9-4e329024a241) |
 | The Orville – Interactive Fan Experience | ✅ | DLSS |  | Launch with DX12 | [1](https://github.com/user-attachments/assets/42236d63-3a26-4346-ad31-dd4fe5036998) |
+| The Other Side | ✅ | DLSS |  | Run in DX12 with the `-dx12` launch option. Requires [these UE tweaks](Unreal-Engine-Tweaks#enable-dlss--streamline--dlss-g) for DLSSG inputs. | [1](https://github.com/user-attachments/assets/fc699421-c23d-48d9-9973-f16176410861) |
 | [The Outer Worlds: Spacer's Choice Edition](The-Outer-Worlds-Spacers-Choice-Edition) | ✅ | FSR2 |  |  | [1](https://github.com/user-attachments/assets/ba29053a-0b96-4fad-afa6-db661baf02de) <br>🐧[1](https://github.com/user-attachments/assets/a98f92a9-0a31-4d42-a4bb-be01a9eb4ed0) |
 | The Outer Worlds 2 | ✅ | DLSS, FSR3.1, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/a6b5d7e0-85b1-4f23-8470-79f33880a40b) [2](https://github.com/user-attachments/assets/1bcf55fb-5e02-4032-9f60-89d131c6ed2c) [3](https://github.com/user-attachments/assets/fc24e1f4-c955-4d71-b945-8e25b896da19) |
 | The Path into the Abyss | ✅ | FSR3.1 |  | Pre-alpha demo, Crashes without FSR3.1 [Unreal Engine Tweaks](Unreal-Engine-Tweaks) | [1](https://github.com/user-attachments/assets/e7f3002a-7691-46b9-986f-3f098bcd5c81) |
@@ -618,6 +620,7 @@ TEMPLATE FOR NEW ENTRIES
 | THE RIFT Demo | ✅ | DLSS |  |  | 🐧[1](https://github.com/user-attachments/assets/a2987382-7678-4567-9e75-af50f8a899cc) |
 | The Riftbreaker | ✅ | XeSS |  |  | [1](https://github.com/user-attachments/assets/71eb832a-7d0b-4741-a198-52bcd009485b) |
 | The RPG | ✅ | DLSS, FSR, XeSS |  | Unity **DX11**, DLSS/XESS/FSR is shown in one menu option but cannot choose between them so enabled input depends on gpu manufacturer | [1](https://github.com/user-attachments/assets/09b687db-e2de-452a-8b95-c4006c246f06) |
+| The Seven Deadly Sins: Origin | ✅ | DLSS |  | DX12 cannot be forced | [1](https://github.com/user-attachments/assets/af995351-4dad-4bb9-916a-e03af3d20e6e) |
 | The Sinking City 2 Demo | ✅ | DLSS, FSR3.1/4 | ✨ |  | [1](https://github.com/user-attachments/assets/d2d2d2e8-8298-4899-b618-6722aaf64eb9) [2](https://github.com/user-attachments/assets/950092c0-f603-4def-82fa-6bfd1a08af69) |
 | The Sinking City Remastered | ✅ | DLSS, FSR3.1 | ✨ |  | [1](https://github.com/user-attachments/assets/26fbacb4-236d-422d-9b81-b383b432209b) [2](https://github.com/user-attachments/assets/11a84923-5bb0-4003-a1bc-1c4a33816784) [3](https://github.com/user-attachments/assets/a2fe9f50-39e2-4aed-ac5e-66729c7e7976) <br>🐧[1](https://github.com/user-attachments/assets/770d05ed-8e55-4cc2-8132-217336391a5e) |
 | The Talos Principle: Reawakened | ✅ | DLSS, FSR3, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/c54eba82-05c8-4570-b84d-7b14314be8fc) |
