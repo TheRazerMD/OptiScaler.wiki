@@ -446,7 +446,7 @@ TEMPLATE FOR NEW ENTRIES
 | [PAYDAY 3](PAYDAY-3) | ✅ | DLSS, FSR3, XeSS |  | FSR3 inputs crash by default, click on the game's name for the solution and other details. | [1](https://github.com/user-attachments/assets/82238864-43c9-4c89-8cc7-0e4d3690d210) |
 | PC Building Simulator 2 | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/840f998b-ddfd-4508-979c-4fd5d13f8876) [2](https://github.com/user-attachments/assets/eee30251-87fa-4c2d-8c1c-9501f0d914b2) |
 | Perceptum Playtest | ✅ | DLSS, FSR3.1/4 |  |  | [1](https://github.com/user-attachments/assets/810de291-e79e-4bac-9c5f-4c2a7ca73d3b) |
-| Persona 5 Royal | ✅ | DLSS, FSR3 |  | Copy the [Luma](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Persona_5.zip) mod's files into the game folder, rename `dxgi.dll` to `ReShade64.dll`, install OptiScaler as `dxgi.dll`, then in OptiScaler.ini, set `LoadReshade=true`. | [1](https://github.com/user-attachments/assets/37c3a52e-52dd-4412-91b6-6c2d642a9b21)
+| [Persona 5 Royal](Persona-5-Royal) | ✅ | DLSS |  | Click on the game's name for the detailed entry. | [1](https://github.com/user-attachments/assets/37c3a52e-52dd-4412-91b6-6c2d642a9b21)
 | Pizzapocalypse | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/ac592156-cf50-416b-b3ca-ce8cda344ccb) |
 | Planet Coaster 2 | ✅ | DLSS |  | FSR3 inputs don't work, use DLSS. | [1](https://github.com/user-attachments/assets/35faca8b-d833-4204-a876-b72dea8c6a40) |
 | POLYARIS Demo | ✅ | FSR3.1/4 |  | DLSS and DLSSG inputs don't work. FSR 3.1 FG input crashes on 0.9.1, use a different version. | [1](https://github.com/user-attachments/assets/5693f2ea-48a9-45d8-a8cd-bf711f377da5) |
