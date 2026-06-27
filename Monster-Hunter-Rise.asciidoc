@@ -1,10 +1,10 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9
+|0.9.3
 
 |**Filename**
-|`d3d12.dll`, `winmm.dll`, `OptiScaler.asi`
+|`d3d12.dll`, `winmm.dll`
 
 |**OS**
 |W11 24H2
@@ -23,21 +23,21 @@
 
 |**Known Issues**
 a|
-* Installing OptiScaler as `dxgi.dll` *doesn't expose* DLSS inputs on AMD/Intel.
-** Additionally, `dbghelp.dll`/`winmm.dll` *conflict* with https://github.com/praydog/reframework[REFramework], leaving `d3d12.dll` as the optimal filename.
+* *Optimal filename for OptiScaler is `d3d12.dll`*
+** _Avoid `dxgi.dll` on AMD/Intel as it *doesn't expose* DLSS inputs_
+** _Additionally, `dbghelp.dll`/`winmm.dll` *conflict* with https://github.com/praydog/reframework[REFramework]_
 
 ---
-* *Known working combinations:*
-** *OptiScaler alone*: install as `d3d12.dll`/`winmm.dll`.
-** *With Ultimate ASI Loader*: install as `OptiScaler.asi` and https://github.com/ThirteenAG/Ultimate-ASI-Loader[Ultimate ASI Loader] as `dinput8.dll`.
-** *With REFramework*: install as `d3d12.dll`, *REFramework* as `dinput8.dll`.
-** *With REFramework + Ultimate ASI Loader*: install as `OptiScaler.asi`, *REFramework* as `dinput8.dll`, *Ultimate ASI Loader* as `winmm.dll`.
+
+* *To avoid crashing when using OptiScaler + REFramework combo* - https://github.com/optiscaler/OptiScaler/issues/990#issuecomment-4798621278[_issue thread_]
+** Install *OptiScaler* as `d3d12.dll`
+** Rename https://github.com/praydog/reframework[*REFramework*] from dinput8.dll to `ReShade64.dll`
+** Set `LoadReshade=true` in *OptiScaler.ini*
 
 |**Notes**
 a|
 * Unlike other Capcom games, REFramework *isn't required* to load OptiScaler.
-** Also unlike them, spoofing *is required* to expose *DLSS inputs* on AMD/Intel (set `Dxgi=auto` in `OptiScaler.ini`).
-* **AMD/Intel** cards require https://github.com/optiscaler/fakenvapi[fakenvapi] to use DLSS inputs.
+** Also unlike them, spoofing *is required* to expose *DLSS inputs* on AMD/Intel (set `Dxgi=auto` in `OptiScaler.ini`, fakenvapi also required).
 
 |**Reported By**
 |vlbastos, LeonardoWL037, TheRazerMD
