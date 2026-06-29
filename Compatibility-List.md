@@ -28,13 +28,13 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > :muscle: **Working** — **670**  
 > * :boom: **Working on a single OS** — **2**  
 >
-> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **183**  
+> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **184**  
 > 
 > :skull: **Not working** — **3**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 26 June 2026_
+> _Last updated – 29 June 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
