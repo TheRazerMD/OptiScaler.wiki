@@ -25,7 +25,7 @@
 ### Table of Contents
 * [FSR4 on Windows 10](#fsr4-on-windows-10)
 * [Image Quality](#image-quality)
-* [Black artifacts with FSR4.0.1+ in some games](#black-artifacts-with-fsr401-in-some-games)
+* [~~Black artifacts with FSR4.0.1+ in some games~~](#black-artifacts-with-fsr401-in-some-games)
 * [FSR4 shimmering on UE DX11](#fsr4-shimmering-on-ue-dx11)
 * [Linux Setup](#linux-setup)
 
@@ -46,16 +46,16 @@
 
 ---
 
-### Black artifacts with FSR4.0.1+ in some games
-![image](https://github.com/user-attachments/assets/7fc9e247-94cf-4e5f-a2a3-e7df07b37ee0)
-* There are black artifacts present at the top and bottom of the screen during movement, as demonstrated in the image.
-* Seems to happen on some games when FSR 4.0.1+ uses a preset ratio above Quality (1.5), meaning Native AA (1.0) or Ultra Quality (1.3) may cause this issue.  
-* Known affected games: Horizon Forbidden West, Cyberpunk 2077, STALKER 2, STAR WARS Jedi: Survivor.  
-**Workaround:**
-  * Switch to a preset like Quality or lower.  
-or  
-  * Download the [FSR4.0.0](https://github.com/user-attachments/files/20740129/FSR.4.0.0.-.1.0.0.39849.zip) `amdxcffx64.dll` file and place it in the game folder. OptiScaler will use the local 4.0.0 DLL instead of the global driver's FSR4 for that particular game.  
-    * To downgrade back to FSR 4.0.0 on OptiScaler 0.7.9+, you'll also have to remove the `amd_fidelityfx_upscaler_dx12.dll` and `amd_fidelityfx_framegeneration_dx12.dll` files from the OptiScaler archive and paste the FSR3.1.4 file from the FFX 1.1.4 SDK/OptiScaler 0.7.8 before pasting the FSR4.0.0 `amdxcffx64.dll`.
+### Fixed in FSR4.1+ ~~Black artifacts with FSR4.0.1+ in some games~~
+~~![image](https://github.com/user-attachments/assets/7fc9e247-94cf-4e5f-a2a3-e7df07b37ee0)~~
+* ~~There are black artifacts present at the top and bottom of the screen during movement, as demonstrated in the image.~~
+* ~~Seems to happen on some games when FSR 4.0.1+ uses a preset ratio above Quality (1.5), meaning Native AA (1.0) or Ultra Quality (1.3) may cause this issue.~~  
+* ~~Known affected games: Horizon Forbidden West, Cyberpunk 2077, STALKER 2, STAR WARS Jedi: Survivor.~~  
+**~~Workaround:~~**
+  * ~~Switch to a preset like Quality or lower.~~  
+~~or~~  
+  * ~~Download the [FSR4.0.0](https://github.com/user-attachments/files/20740129/FSR.4.0.0.-.1.0.0.39849.zip) `amdxcffx64.dll` file and place it in the game folder. OptiScaler will use the local 4.0.0 DLL instead of the global driver's FSR4 for that particular game.~~  
+    * ~~To downgrade back to FSR 4.0.0 on OptiScaler 0.7.9+, you'll also have to remove the `amd_fidelityfx_upscaler_dx12.dll` and `amd_fidelityfx_framegeneration_dx12.dll` files from the OptiScaler archive and paste the FSR3.1.4 file from the FFX 1.1.4 SDK/OptiScaler 0.7.8 before pasting the FSR4.0.0 `amdxcffx64.dll`.~~
 
 ---
 
