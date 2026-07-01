@@ -25,7 +25,7 @@
 ### Table of Contents
 * [FSR4 on Windows 10](#fsr4-on-windows-10)
 * [Image Quality](#image-quality)
-* [~~Black artifacts with FSR4.0.1+ in some games~~](#black-artifacts-with-fsr401-in-some-games)
+* [~~Black artifacts with FSR4.0.1+ in some games~~](#fixed-in-fsr41-black-artifacts-with-fsr401-in-some-games)
 * [FSR4 shimmering on UE DX11](#fsr4-shimmering-on-ue-dx11)
 * [Linux Setup](#linux-setup)
 
