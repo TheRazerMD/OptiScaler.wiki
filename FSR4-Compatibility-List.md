@@ -8,7 +8,7 @@
 ## APIs
 * FSR4 doesn’t <ins>**officially**</ins> support Vulkan or DX11 yet. 
   * Starting from **OptiScaler 0.9**, both can be used through a DX12 interop (select `FSR3.X/4 w/Dx12` in OptiScaler's upscaler list).
-  * **Linux currently doesn't support FSR4 VK w/Dx12** as Linux is missing some needed extensions.
+  * ~~**Linux currently doesn't support FSR4 VK w/Dx12** as Linux is missing some needed extensions~~ - Fixed, requires **Proton 11**+.
 
 ## Games
 * Since AMD's 25.9.1 drivers, FSR4 can be globally injected through the `AMD FSR Upscaling` toggle in Adrenalin, adding theoretical support for all FSR3.1 DX12 games that use signed DLLs.
@@ -42,7 +42,7 @@
 * FSR4 doesn't officially support **Ultra Quality (UQ)** preset and may exhibit broken rendering, white screen flashes, flickering, artifacting, etc in some games.
   * Either try the `Non-Linear Color Space` toggle or use a different preset.  
 ![image](https://github.com/user-attachments/assets/d662dadf-fef7-4082-8a64-420e901b57c8)
-* RDNA3 on Linux will have broken visuals unless this command is set: `DXIL_SPIRV_CONFIG=wmma_rdna3_workaround`.
+* ~~RDNA3 on Linux will have broken visuals unless this command is set: `DXIL_SPIRV_CONFIG=wmma_rdna3_workaround`~~ No longer required as of FSR 4.1.1+ .
 
 ---
 
@@ -86,7 +86,7 @@ Setup guide is for Linux Proton with FSR4
   * Steam Proton Experimental Bleeding Edge
 * Extract the Proton into `~/.local/share/Steam/compatibilitytools.d/`, then either set this Proton globally in Steam as default or manually set game to use it.
 * Env Vars/Settings (e.g Steam Launch Options) <br>
-    RDNA4: `PROTON_FSR4_UPGRADE=1` <br>
-    RDNA3: `PROTON_FSR4_UPGRADE=1` + `DXIL_SPIRV_CONFIG=wmma_rdna3_workaround`, and in OptiScaler.ini set`Fsr4Update=true`
+    RDNA4 / RDNA3: `PROTON_FSR4_UPGRADE=1` <br>
+    ~~RDNA3: `PROTON_FSR4_UPGRADE=1` + `DXIL_SPIRV_CONFIG=wmma_rdna3_workaround`, and in OptiScaler.ini set`Fsr4Update=true`~~
 * Make sure to be on Mesa 25.2.0 or newer.
 * Setup OptiScaler as usual and all should work. :)
