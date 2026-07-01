@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9.3-pre2
+|0.9.3
 
 |**Filename**
 |`dxgi.dll`, `winmm.dll`
@@ -23,7 +23,7 @@ a|
 * DLSSG via Streamline inputs send bad HUD resources, *which can make FG appear broken*. Recommended to enable `Disable HUDless` under `Advanced FG Settings` in OptiScaler. 
 
 ---
-* *Automatically applied `OptiScaler.ini` options since version 0.9.3* (available on Discord, also contains artifacting fixes):
+* *Automatically applied `OptiScaler.ini` options since version 0.9.3*:
 ** `Dxgi=false` to disable spoofing for AMD/Intel as DLSS and DLSS-FG already get unlocked.
 ** `RestoreComputeSignature=true` for *DLSS inputs* to work on AMD/Intel.
 *** Required for Nvidia users to avoid crashes when overriding sharpness, using Output Scaling, etc.
