@@ -33,6 +33,8 @@ a|
 ** Install *OptiScaler* as `d3d12.dll`
 ** Rename https://github.com/praydog/reframework[*REFramework*] from dinput8.dll to `ReShade64.dll`
 ** Set `LoadReshade=true` in *OptiScaler.ini*
+** Also required to set `RestoreComputeSignature=true` in *OptiScaler.ini*
+*** _Autoapplied with Opti 0.9.4+_
 
 |**Notes**
 a|
