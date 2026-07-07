@@ -28,9 +28,7 @@ a|
 * Nukems doesn't seem to work for all vendors, use *native FSR FG* with *Reflex turned off*.
 ** Game's FSR FG implementation *is broken*, and it *may require HDR being enabled*; otherwise, native FSR FG will double the FPS value *without generating any frames*.
 * RTSS overlay *conflicts with OptiScaler's*. Only one of their overlays is visible when the other is hidden.
-* While native FSR FG is active, overlays *cause crashes*:
-** For RTSS, use this https://forums.guru3d.com/threads/doom-the-dark-ages-and-overlay-compatibility.456384/[workaround].
-** For OptiScaler's overlay, disable FG before opening it.
+* *RTSS causes crashes while using native FSR FG*, solve it with this https://forums.guru3d.com/threads/doom-the-dark-ages-and-overlay-compatibility.456384/[workaround].
 
 |**Notes**
 a|
