@@ -28,13 +28,13 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > :muscle: **Working** — **670**  
 > * :boom: **Working on a single OS** — **2**  
 >
-> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **184**  
+> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **186**  
 > 
 > :skull: **Not working** — **3**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 29 June 2026_
+> _Last updated – 8 July 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -334,8 +334,8 @@ TEMPLATE FOR NEW ENTRIES
 | Jotunnslayer - Hordes of Hel | ✅ | DLSS |  | Unity game. FSR3.1 and XeSS inputs are not detected by Optiscaler | [1](https://github.com/user-attachments/assets/56163ffb-683d-4a2e-bf2c-5d63753cceda) |
 | Judgment | ✅ | DLSS |  | Use DLSS input. FSR2.1 and XeSS do not work. | [1](https://github.com/user-attachments/assets/1beb9236-5834-4e5f-b5f9-cd8f1a2e41bf) |
 | Jump Space (formerly Jump Ship) | ✅ | DLSS |  | *DX11* Online co-op Unity game (no anti-cheat), create shortcut with -force-d3d12 launch paramater to enable DX12 mode | [1](https://github.com/user-attachments/assets/7f3a7aa0-def6-4470-9144-8dd4b68b4ad9) [2](https://github.com/user-attachments/assets/8dc7f278-3bfb-4c01-b15a-7922983e1ae3) <br>🐧[1](https://github.com/user-attachments/assets/3fec454a-d5d0-4c96-b149-56786ea0e0c8) |
-| Jurassic World Evolution 2 | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/6f002b67-474d-49b0-8f14-e19d02d8b917) |
-| Jurassic World Evolution 3 | ✅ | DLSS |  | Launch game once, exit, set Dxgi=false in OptiScaler.ini and launch it again to use DLSS without spoofing. Spoofing causes foliage rendering issues. | [1](https://github.com/user-attachments/assets/ca1e11ce-3698-44ea-8508-602be3608668) |
+| Jurassic World Evolution 2 | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/6f002b67-474d-49b0-8f14-e19d02d8b917) |
+| Jurassic World Evolution 3 | ✅ | DLSS | ✨ | Recommended to use OptiPatcher to avoid spoofing. Spoofing causes foliage rendering issues. | [1](https://github.com/user-attachments/assets/ca1e11ce-3698-44ea-8508-602be3608668) |
 | Jusant | ✅ | DLSS | ✨ | May requiring [Non-Linear sRGB Input](#Image-Quality) to fix flicker with FSR4 if present. | [1](https://github.com/user-attachments/assets/f3b6c41b-f11a-4435-b7b3-1f94c4652f4b) |
 | KARMA: The Dark World | ✅ | DLSS, FSR3, XeSS |  |  | [1](https://github.com/user-attachments/assets/4e50ebd2-a7ea-4dd1-aca2-d8fe3694311b)  <br>🐧[1](https://github.com/user-attachments/assets/16afad44-40d8-4f60-883c-a19ddd4ff3c2) |
 | [Keeper](Keeper) | ✅ | DLSS, FSR3.1, XeSS | ✨ | If you want FSR3.1 inputs, check the [Wiki entry](Keeper) | [1](https://github.com/user-attachments/assets/6df34cef-31d1-47ff-8a75-2adcd57a59c6) |
