@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9.1
+|0.9.4
 
 |**Filename**
 |`version.dll`, `winhttp.dll`, `winmm.dll`, `d3d12.dll` (read notes)
@@ -20,19 +20,28 @@
 
 |**Known Issues**
 a|
+
+*STEAM version*
+
+* *_Correct folder_* - `steamapps\common\Neverness to Everness\Client\WindowsNoEditor\HT\Binaries\Win64`
+* Useable filenames - `version.dll`, `winmm.dll`, `winhttp.dll`
+** _Also works for unsigned builds_
+
+---
+
+* **Set `UseNtDllHooks=false` in `OptiScaler.ini` to hook DLSS inputs (not required for FSR3.1 inputs).**
+** _Autoapplied since Opti 0.9.2_
+* DLSS inputs *flicker* on Balanced preset using FSR4. Enable `Non-Linear sRGB Input` in the OptiScaler overlay to fix it at the cost of increased ghosting.
+* OptiFG results in a *white screen*.
+
+---
+
 * **FSR3.1 inputs crash by default. Fix it by removing all text from `%LOCALAPPDATA%\HT\Saved_Global\Config\Windows\Engine.ini`, pasting the following lines and making it read-only:**
 ```ini
 [SystemSettings]
 r.FidelityFX.FSR3.UseNativeDX12=1
 r.FidelityFX.FSR3.UseRHI=0
 ```
-
----
-
-* **Set `UseNtDllHooks=false` in `OptiScaler.ini` to hook DLSS inputs (not required for FSR3.1 inputs).**
-* DLSSG via Streamline inputs *crash the first time*.
-* DLSS inputs *flicker* on Balanced preset using FSR4. Enable `Non-Linear sRGB Input` in the OptiScaler overlay to fix it at the cost of increased ghosting.
-* OptiFG results in a *white screen*.
 
 ---
 
@@ -49,11 +58,11 @@ r.FidelityFX.FSR3.UseRHI=0
 a|
 * _Forced arbitrary limitations everywhere_
 * `d3d12.dll` doesn't enable spoofing using OptiScaler.
-* The game's `Engine.ini` file is encrypted, but you don't need to decrypt it.
 * Reflex is unlocked without spoofing by setting `UseNtDllHooks=false`.
 * To enable RT/PT on non-supported cards, set `Dxgi=true` and if your card has less than 12 GB of VRAM, also set `DxgiVRAM=12`.
 ** Spoofing can be disabled after enabling RT/PT by setting `Dxgi=false`.
 * FSR3.1 is still used after selecting FSR3 in-game.
+* The game’s `Engine.ini` file is encrypted, but you don’t need to decrypt it.
 
 |**Reported By**
 |biri, Powder, Asty, azunyan, onehoon, Um, Snow
