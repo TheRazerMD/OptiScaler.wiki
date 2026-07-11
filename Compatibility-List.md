@@ -25,7 +25,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **670**  
+> :muscle: **Working** — **671**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **186**  
@@ -34,7 +34,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 8 July 2026_
+> _Last updated – 11 July 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -74,6 +74,7 @@ TEMPLATE FOR NEW ENTRIES
 | Arons Adventure | ✅ | DLSS, FSR2 |  |  | [1](https://github.com/user-attachments/assets/d1116d3b-61e4-4a31-bd66-7010c555e6d4) |
 | Ashgard: Infinity Mask | ✅ | DLSS, FSR3.1, XeSS |  |  | [1](https://github.com/user-attachments/assets/3e58b6ad-24f6-49fe-9e26-c1188a0fe352) [2](https://github.com/user-attachments/assets/b40d21f3-7abe-4d3b-975a-e7d707e4fd5c) |
 | ASKA | ✅ | DLSS, FSR |  |  | [1](https://github.com/user-attachments/assets/374bfd3d-c5e9-4d2c-9d06-2ad327160aa4) <br>🐧[1](https://github.com/user-attachments/assets/5865a7a3-cd82-4ea8-8f66-fb3dfbcf3eae) |
+| [Assassin's Creed Black Flag Resynced](Assassins-Creed-Black-Flag-Resynced) | ✅ | DLSS, FSR3.1, XeSS |  | Recommended to disable spoofing | [1](https://github.com/user-attachments/assets/1ebaf508-cb30-48a6-b661-7991e9e468b7) [2](https://github.com/user-attachments/assets/78ae0649-f21a-4b46-be44-d19ee85ed7e5) [3](https://github.com/user-attachments/assets/a0fae947-8efd-4051-89a0-6d92c2f40ba5) |
 | [Assassin’s Creed Mirage](Assassins-Creed-Mirage) | ✅ | DLSS, FSR3.1, XeSS |  | Recommended to disable spoofing, use FSR/XeSS inputs + native XeFG (requires updating XeSS files to latest 2.1 SDK, latest Opti already ships with them). | [1](https://github.com/user-attachments/assets/91fa1ece-3376-453e-9897-3defb2a45bb3) [2](https://github.com/user-attachments/assets/0b115930-9aa7-421e-9d47-c4d2687f5db4) [3](https://github.com/user-attachments/assets/8c35ac1e-2036-4e65-a552-392e776d09c3) |
 | [Assassin’s Creed Shadows](Assassins-Creed-Shadows) | ✅ | DLSS, FSR3.1, XeSS |  | Need to disable Ubisoft overlay. Click on your profile in the Ubisoft app, than settings, interface and uncheck Enable overlay in the compatible games. Don’t use HDR, it causes extreme ghosting. | [1](https://github.com/user-attachments/assets/8917fa89-cb67-4e6e-9b96-402301c7ff89) |
 | Assetto Corsa Competizione | ✅ | DLSS | ✨ | Use -dx12 to force DX12 mode, default DX11 mode also works | [1](https://github.com/user-attachments/assets/6e6c391d-4971-4c6d-b692-c3d91a58aa1b) [2](https://github.com/user-attachments/assets/25eff92c-505f-4068-96c7-a15e30bcd5ab) <br>🐧[1](https://github.com/user-attachments/assets/bf621b61-704a-437f-8773-e316aea8d81f) |
