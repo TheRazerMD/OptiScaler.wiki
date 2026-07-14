@@ -25,7 +25,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **671**  
+> :muscle: **Working** — **672**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **186**  
@@ -34,7 +34,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 11 July 2026_
+> _Last updated – 14 July 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -464,8 +464,9 @@ TEMPLATE FOR NEW ENTRIES
 | Psalm 2 | ✅ | DLSS |  | FSR inputs don't work. DX12 cannot be forced. | [1](https://github.com/user-attachments/assets/3b93ac47-92c0-4a0c-bea9-c803df77fb49) |
 | Psycho Fear | ✅ | DLSS |  | Use Non-Linear sRGB Input to fix screen flicker with FSR4. | [1](https://github.com/user-attachments/assets/a4c50666-d12c-4bd7-80f5-9f04f6bc3784) |
 | Pumpkin Jack | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/e5bd1376-feac-4bea-b9da-165794efeaad) |
-| Q.U.B.E. 10th Anniversary | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/4e467b99-7e4e-4f1d-8958-dc48196ceb80) |
+| [Quantum Break](Quantum-Break) | ✅ | DLSS |  | Requires Luma mod, click the game name to open the compatibility entry | [1](https://github.com/user-attachments/assets/f83a20d1-b7d1-4c8c-9407-0a862e2bd7d0) |
 | [Quarantine Zone: The Last Check](Quarantine-Zone-The-Last-Check) | ✅ | DLSS, FSR3.1, XeSS | ✨ | Use Non-Linear Color Space to fix sky effects like raining with FSR4. | [1](https://github.com/user-attachments/assets/cb597e81-c955-444c-8d86-3f58046fb097) [2](https://github.com/user-attachments/assets/04e844c6-ae0c-4d09-bcfe-08eeaf2eea69) [3](https://github.com/user-attachments/assets/0a765d9d-0756-4507-8844-25c06a2a4ae2) |
+| Q.U.B.E. 10th Anniversary | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/4e467b99-7e4e-4f1d-8958-dc48196ceb80) |
 | Raji: An Ancient Epic | ✅ | DLSS |  | Use DLSS, FSR input isn’t detected. | [1](https://github.com/user-attachments/assets/34f4278f-8a82-454d-9cfe-ee59d4bb72b6) |
 | Ranch Simulator | ✅ | DLSS, FSR3.1 | ✨ |  |  |
 | [Ratchet & Clank: Rift Apart](Ratchet-&-Clank-Rift-Apart) | ✅ | FSR3.1, XeSS |  |  | [1](https://github.com/user-attachments/assets/6bbf136a-9323-4b0e-8d49-399de2f0b0c6) [2](https://github.com/user-attachments/assets/d0f648d5-e022-4848-ac54-df2aecda177a) |
