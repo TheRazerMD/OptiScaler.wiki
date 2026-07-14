@@ -28,6 +28,7 @@ a|
 ---
 
 * Stuttering on launch seems to be related to Luma _(probably hooking the shaders)_
+* Recommended to use with Upscaling OFF
 
 |**Notes**
 a|
