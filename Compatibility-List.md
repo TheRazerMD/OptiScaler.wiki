@@ -25,7 +25,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **673**  
+> :muscle: **Working** — **674**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **186**  
@@ -166,6 +166,7 @@ TEMPLATE FOR NEW ENTRIES
 | Dead as Disco | ✅ | DLSS, FSR3.1, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/10432f33-d458-4f8f-b017-97a21b807d02) [2](https://github.com/user-attachments/assets/e3640dd5-9b03-468d-a88a-c948e42b471a) [3](https://github.com/user-attachments/assets/b3980fec-380c-4687-82aa-806742f7b104) |
 | [Dead Island 2](Dead-Island-2) | ✅ | FSR2 |  |  | [1](https://github.com/user-attachments/assets/3018f01d-d73d-4206-9169-8fc3179c9b03) |
 | Deadlink | ✅ | DLSS, XeSS | ✨ | DLSS or XeSS settings must be changed everytime game is loaded for Opti to work | [1](https://github.com/user-attachments/assets/a9284b2f-2f56-4188-973d-7465345f3161) [2](https://github.com/user-attachments/assets/b5a83317-81e5-4346-b4ef-86071f2efc43) [3](https://github.com/user-attachments/assets/28e3d896-675a-4b94-9a00-af27314a94c0) |
+| [DEAD OR ALIVE 6 Last Round](DEAD-OR-ALIVE-6-Last-Round) | ✅ | DLSS |  | Opti needs to be used as `d3d12.dll` or `version.dll` | [1](https://github.com/user-attachments/assets/b103ee2e-fd64-4f83-a258-b430d0e2afc2) |
 | Dead Rising Deluxe Remaster | ✅ | DLSS, FSR3, XeSS |  | Enable Restore Compute Root Signature to fix DLSS input graphical issues | [1](https://github.com/user-attachments/assets/c580b55c-ceb9-4f9f-81db-7558656c8fa0) |
 | Dead Signal | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/df6f9c42-79cf-473e-a5fc-4552db7b94d1) [2](https://github.com/user-attachments/assets/8ad4fee5-f0cf-447e-afd7-faa9ba09e3a3) |
 | [Dead Space (2023)](Dead-Space-(2023)) | ✅ | DLSS, FSR2 |  | Disable Motion Blur to fix ghosting around Isaac’s head. | [1](https://github.com/user-attachments/assets/f08c5e9f-64b6-492e-a90c-ce47f7ea9bc6) [2](https://github.com/user-attachments/assets/ab005b49-d20c-49ba-bedc-ec31e1fc93a5) [3](https://github.com/user-attachments/assets/e621d0f5-4273-4160-88e1-b0a776f94180) <br>🐧[1](https://github.com/user-attachments/assets/6a0fe85d-9d4c-45d1-a047-d7273f61b7f7) |
