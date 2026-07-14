@@ -28,6 +28,7 @@ a|
 |**Notes**
 a|
 * FSR2 inputs are not supported
+* Upscaler only gets activated in fighting stages
 
 |**Reported By**
 |-
