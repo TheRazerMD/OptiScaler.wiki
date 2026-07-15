@@ -31,7 +31,7 @@ a|
 
 ---
 
-* FSR inputs disable SSR. DLSS or XeSS inputs (read notes) are recommended*.
+* FSR inputs disable SSR. *DLSS or XeSS inputs (read notes) are recommended*.
 * *FSR-FG output crashes* with DLSSG via Streamline inputs _(probably also with OptiFG)_
 ** To use FSR3.1-FG, use Nukem's DLSSG inputs or FSR3.1-FG inputs.
 ** To use FSR4-FG, use FSR3.1-FG inputs.
