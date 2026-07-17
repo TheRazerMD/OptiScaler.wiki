@@ -25,7 +25,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **674**  
+> :muscle: **Working** — **676**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **186**  
@@ -34,7 +34,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 14 July 2026_
+> _Last updated – 17 July 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -72,6 +72,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Arknights: Endfield](Arknights-Endfield) | ✅ | DLSS |  | **Online game, use at your own risk!** | [1](https://github.com/user-attachments/assets/bdecd152-aef0-45f6-90b8-d7e97db64087) | 
 | Armatus Demo | ✅ | FSR3.1 |  |  | [1](https://github.com/user-attachments/assets/78913aee-7bfa-4295-9518-7909fdfb4fea) |
 | Arons Adventure | ✅ | DLSS, FSR2 |  |  | [1](https://github.com/user-attachments/assets/d1116d3b-61e4-4a31-bd66-7010c555e6d4) |
+| Ascend to ZERO | ✅ | DLSS, FSR3.1 |  | FSR FG output causes game to crash on launch. DLSS inputs are forced with `dxgi=true`, FSR3.1 inputs are forced with `dxgi=false`. | [1](https://github.com/user-attachments/assets/3ce59572-8445-4441-b321-9b59192b7d96) |
 | Ashgard: Infinity Mask | ✅ | DLSS, FSR3.1, XeSS |  |  | [1](https://github.com/user-attachments/assets/3e58b6ad-24f6-49fe-9e26-c1188a0fe352) [2](https://github.com/user-attachments/assets/b40d21f3-7abe-4d3b-975a-e7d707e4fd5c) |
 | ASKA | ✅ | DLSS, FSR |  |  | [1](https://github.com/user-attachments/assets/374bfd3d-c5e9-4d2c-9d06-2ad327160aa4) <br>🐧[1](https://github.com/user-attachments/assets/5865a7a3-cd82-4ea8-8f66-fb3dfbcf3eae) |
 | [Assassin's Creed Black Flag Resynced](Assassins-Creed-Black-Flag-Resynced) | ✅ | DLSS, FSR3.1, XeSS |  | Recommended to disable spoofing | [1](https://github.com/user-attachments/assets/1ebaf508-cb30-48a6-b661-7991e9e468b7) [2](https://github.com/user-attachments/assets/78ae0649-f21a-4b46-be44-d19ee85ed7e5) [3](https://github.com/user-attachments/assets/a0fae947-8efd-4051-89a0-6d92c2f40ba5) |
@@ -189,7 +190,8 @@ TEMPLATE FOR NEW ENTRIES
 | Destroy All Humans! 2 – Reprobed | ✅ | DLSS, FSR2 | ✨ | Use DX12 | [1](https://github.com/user-attachments/assets/39dfb564-d239-4397-b0b8-cb892906227f) [2](https://github.com/user-attachments/assets/b80a5c33-7e62-40a3-a38e-79f7f9ee20cb) |
 | [Devil May Cry 5](Devil-May-Cry-5) | ✅ | DLSS |  | Requires REFramework PDUpscaler branch + PDPerfPlugin mod and carefully reading the [compatibility entry](https://github.com/optiscaler/OptiScaler/wiki/Devil-May-Cry-5) | [1](https://github.com/user-attachments/assets/c34be097-db8b-4dc8-bf3f-bc4e9fd57359) |
 | [Diablo II: Resurrected](Diablo-II-Resurrected) | ✅ | DLSS |  | Signed Opti builds seem to work fine as `winmm.dll` | [1](https://github.com/user-attachments/assets/01efa428-8f2f-45cc-8062-bf4211a8b94a) [2](https://github.com/user-attachments/assets/5c9f43a9-4bf3-4022-ac01-52af8854fd2e) |
-| [Diablo IV](Diablo-4) | ✅ | DLSS |  | Use DX12 |
+| [Diablo IV](Diablo-4) | ✅ | DLSS |  | Use DX12 |  |
+| Dinoblade | ✅ | FSR3.1, XeSS |  | DLSS inputs don't work. Requires [these UE tweaks](Unreal-Engine-Tweaks#enable-dlss--streamline--dlss-g) for DLSSG inputs. | [1](https://github.com/user-attachments/assets/68ff90c5-5695-4840-8495-760020ababe7) |
 | Directive 8020 | ✅ | DLSS, FSR3.1, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/cfd49f4b-9041-425b-a28e-df84dc77023c) [2](https://github.com/user-attachments/assets/b3c9b1ae-c59c-43d0-bf93-d087fcdd0954) [3](https://github.com/user-attachments/assets/62875458-4702-41ef-bef9-2e6f0d0fbbc8) |
 | [Directorate Novitiate Demo](Directorate-Novitiate) | ✅ | DLSS, FSR3.1, XeSS |  |  | [1](https://github.com/user-attachments/assets/246d68e8-cef7-42f7-aeef-27d10b69a403)
 | [Dishonored 2](Dishonored-2) | ✅ | DLSS |  | Requires Luma Framework mod and carefully reading the [compatibility entry](https://github.com/optiscaler/OptiScaler/wiki/Dishonored-2) | [1](https://github.com/user-attachments/assets/5e362326-8b54-4bfb-b430-f10843a49778) |
@@ -674,7 +676,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Way of the Hunter](Way-of-the-Hunter) | ✅ | DLSS, FSR2 | ✨ | Run in DX12 (even FSR2 works), but FSR2 inputs crash the game in DX11 - EnableFsr2Inputs=false, DX11 mode requires [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11) | [1](https://github.com/user-attachments/assets/c07c4966-0dd8-451c-a840-cdc1fcb09a46) |
 | Wayfinder | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/2f65e484-dccc-481f-9311-e0810984342e) |
 | Welcome to ParadiZe | ✅ | FSR2 |  |  | [1](https://github.com/user-attachments/assets/08fd6925-1a9c-4f2b-ab37-cefffdfd1a44) |
-| Welcome to the Game III Demo | ✅ | DLSS |  | DX11 only. | [1](https://github.com/user-attachments/assets/4a37935f-5f15-4b45-bf45-77d590639eb8) |
+| Welcome to the Game III | ✅ | DLSS |  | DX11 only. Enable both TAA and DLSS in-game. | [1](https://github.com/user-attachments/assets/4a37935f-5f15-4b45-bf45-77d590639eb8) |
 | Werewolf: The Inner Beast | ✅ | DLSS, FSR3.1 |  | Requires [these UE tweaks](Unreal-Engine-Tweaks#enable-dlss--streamline--dlss-g) for DLSSG inputs. | [1](https://github.com/user-attachments/assets/c8408021-7aec-4005-8c80-a03f48ed93b8) |
 | We Were Here Tomorrow Demo | ✅ | DLSS |  | DX12 can be forced but is unstable. | [1](https://github.com/user-attachments/assets/f6548391-bf3c-4481-bef1-1be56ef98912) |
 | Where Winds Meet | ✅ | DLSS |  | **Online game, use at your own risk!**, Opti works as `dxgi.dll` | [1](https://github.com/user-attachments/assets/687d6e53-cb5c-40ba-a58b-3e3f2f24c6ef) |
