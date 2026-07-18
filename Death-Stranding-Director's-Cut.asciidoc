@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9
+|0.9.4
 
 |**Filename**
 |`dxgi.dll`
@@ -20,13 +20,14 @@
 
 |**Known Issues**
 a|
-* DLSS inputs cause *noticeable shimmer*. Use XeSS inputs instead
+* DLSS inputs can cause *noticeable shimmer*. Use XeSS inputs instead!
 
 |**Notes**
 a|
 * Turning on `Non-Linear PQ Input` in the OptiScaler menu may improve FSR4's image quality at the cost of slight ghosting.
 * To prevent HUD ghosting with OptiFG, enable `HUDFix` and `Extended` in the OptiScaler menu (neither option is needed in HDR).
+** XeFG 3.0+ seems to deal well with the HUD, even without HUDfix
 
 |**Reported By**
-|onehoon, san9, Bayu
+|onehoon, san9, Bayu, TheRazerMD
 |=== 
