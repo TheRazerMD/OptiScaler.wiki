@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|OptiScaler v0.7.7-pre5, pre6
+|0.9.4
 
 |**Filename**
 |`dxgi.dll`
@@ -10,7 +10,7 @@
 |Win 11 24H2
 
 |**GPU**
-|RX 6950XT
+|RX 6950XT, 9070XT
 
 |**Upscaler Inputs**
 |DLSS, FSR3
@@ -19,13 +19,18 @@
 |-
 
 |**FG-Settings**
-|-
+a|
+* DLSSG via SL -> FSR-FG/XeFG output
+* Nukems
 
 |**Known Issues**
-|Nukem's `dlssg-to-fsr3` FSR FG mod works, but requires having enabled `Fix broken visuals` in Opti overlay (or `MakeDepthCopy=true` in `nvngx.ini`)
+a|
+* Game might crash when toggling DLSS-FG in game settings, but it remembers the option on next restart
 
 |**Notes**
-|To expose DLSS FG, requires having Vsync OFF and Reflex ON - for non-Nvidia users, requires Fakenvapi with Nukem (AL2 injection works, so should LFX), `0.7.7-pre6` fixed FSR3 inputs hooking - requires `Fsr3Pattern=true` in nvngx.ini
+a|
+* To expose DLSS-FG, requires having Vsync OFF and Reflex ON in Graphics settings
+* FSR3 inputs require `Fsr3Pattern=true` in *OptiScaler.ini*
 
 |**Reported By**
 |TheRazerMD
