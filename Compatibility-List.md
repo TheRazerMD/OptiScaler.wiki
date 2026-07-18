@@ -343,7 +343,7 @@ TEMPLATE FOR NEW ENTRIES
 | Jusant | ✅ | DLSS | ✨ | May requiring [Non-Linear sRGB Input](#Image-Quality) to fix flicker with FSR4 if present. | [1](https://github.com/user-attachments/assets/f3b6c41b-f11a-4435-b7b3-1f94c4652f4b) |
 | KARMA: The Dark World | ✅ | DLSS, FSR3, XeSS |  |  | [1](https://github.com/user-attachments/assets/4e50ebd2-a7ea-4dd1-aca2-d8fe3694311b)  <br>🐧[1](https://github.com/user-attachments/assets/16afad44-40d8-4f60-883c-a19ddd4ff3c2) |
 | [Keeper](Keeper) | ✅ | DLSS, FSR3.1, XeSS | ✨ | If you want FSR3.1 inputs, check the [Wiki entry](Keeper) | [1](https://github.com/user-attachments/assets/6df34cef-31d1-47ff-8a75-2adcd57a59c6) |
-| [Kena: Bridge of Spirits](Kena-Bridge-of-Spirits) | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/ed7c7de4-8281-4279-9198-51f3b47163a2) |
+| Kena: Bridge of Spirits | ✅ | DLSS | ✨ | HUDFix with limit 1 works with OptiFG inputs. Spoofing (`dxgi=auto`) required on non-Nvidia. | [1](https://github.com/user-attachments/assets/ed7c7de4-8281-4279-9198-51f3b47163a2) |
 | Kiborg | ✅ | DLSS |  | Enable [Non-Linear sRGB Input](#Image-Quality) to fix flicker with FSR4. | [1](https://github.com/user-attachments/assets/75cfe7df-8d03-4b82-8e0e-8ee1c959576e) |
 | Kiln | ✅ | DLSS, FSR3.1 |  | For Xbox, use `winmm.dll`. Reflex is unlocked without spoofing, so set Dxgi=false to disable spoofing. Use the in-game Temporal Upscaling slider to change your upscaler preset. | [1](https://github.com/user-attachments/assets/920870e2-c969-4d9a-9e8a-2b96988025af) |
 | Kingdom Come: Deliverance II | ✅ | DLSS, FSR3 |  | Set `r_HDRPipeline = 2` in `user.cfg` to force HDR10 output that's compatible with XeFG. |  |
