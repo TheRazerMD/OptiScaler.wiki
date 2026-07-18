@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9
+|0.9.4
 
 |**Filename**
 |`winmm.dll`, `version.dll`, `OptiScaler.asi`
@@ -23,9 +23,12 @@
 
 |**Known Issues**
 a|
-* *Spoofing* is disabled by default as it causes *rendering artifacts/crashes*. Use DLSS inputs on Vulkan and FSR2 inputs on DX12. To use DLSS inputs without spoofing:
+* *Spoofing* is disabled by default as it causes *rendering artifacts/crashes*. Use FSR2 inputs on DX12 and DLSS inputs on Vulkan. To use DLSS inputs without spoofing:
 ** Install OptiScaler as `OptiScaler.asi`, https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases[Ultimate ASI Loader] as `dinput8.dll`, and use https://github.com/optiscaler/OptiPatcher[OptiPatcher]. Your folder should look like https://github.com/user-attachments/assets/4da7ca81-c7cc-4d5d-89d7-544844625dba[this].
 *** https://www.nexusmods.com/reddeadredemption2/mods/1472[ScriptHookRDR2 V2]'s mod loader can be used instead of Ultimate ASI Loader.
+
+---
+
 * ScripthookRDR2 V2's overlay **might cause crashes** with XeFG. To fix that, set this in `ScriptHookConfig.ini` (located in the game's folder):
 ```ini
 [Interface]
@@ -34,6 +37,9 @@ Enable = false
 [Overlay]
 Enable = false
 ```
+
+---
+
 * HUDFix causes *HUD flickering*. Turn on Vsync in-game (and disable from other sources) to reduce it.
 * Disabling Reflex with https://github.com/optiscaler/fakenvapi[fakenvapi] present results in *unstable frame rates* on Nvidia; recommended to remove `fakenvapi.dll`/`nvapi64.dll`.
 * Enable `Use Microsoft Detours API hooking` in RTSS to avoid *crashing on startup*, also recommended to disable `Inject NVIDIA Reflex latency markers`. Read https://github.com/optiscaler/OptiScaler/wiki/Known-Issues[here] for more info.
@@ -44,6 +50,7 @@ a|
 * **DirectX 12 is recommended (required for OptiFG)**, Vulkan is problematic.
 * Compatible with Lenny's Mod Loader, ScriptHookRDR2 V2
 * XeFG/FSR FG 4 are recommended outputs for OptiFG. Recommended to enable HUDFix for FSR FG 3.1.
+* If XeFG is hitting a Vsync framerate cap, then it requires setting `OverrideVsync=true` and `ForceVsync=false` in *OptiScaler.ini*
 
 |**Reported By**
 |nitec, TheRazerMD, Markie98, Keu
