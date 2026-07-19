@@ -299,7 +299,7 @@ TEMPLATE FOR NEW ENTRIES
 | Gun Jam | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/abc80f9e-16bb-44ee-9309-6bd9b33410bd) |
 | GYLT | ✅ | FSR2 |  |  | [1](https://github.com/user-attachments/assets/55f3d192-d8a1-4e13-b8fc-57dc2f7849c4) |
 | Half Sword | ✅ | DLSS | ✨ |  |  |
-| Haste | ✅ | DLSS, FSR2 |  |  | [1](https://github.com/user-attachments/assets/045adedd-69af-4e7d-bea8-8e3014c6d072) |
+| Haste | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/045adedd-69af-4e7d-bea8-8e3014c6d072) |
 | [Hellblade: Senua’s Sacrifice](Hellblade-Senuas-Sacrifice) | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/030309d2-1c6f-47d8-96fa-0b81635dc245) <br>🐧[1](https://github.com/user-attachments/assets/d8181e47-fb07-4ed6-a4fb-23f29209c26b) |
 | Hellbreak | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/b69fa37f-a831-4e54-9006-851b3e366446) |
 | [Hell is Us](Hell-is-Us) | ✅ | DLSS, FSR3.1, XeSS | ✨ | DLSS -> FSR4 on balanced flickers. Either change upscaling preset or inputs. | [1](https://github.com/user-attachments/assets/a5014781-671f-4719-838f-c62c6b5475ed) <br>🐧[1](https://github.com/user-attachments/assets/80162f92-ef76-43d4-b16d-379ae770e82f) |
