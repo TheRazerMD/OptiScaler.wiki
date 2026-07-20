@@ -25,7 +25,7 @@
 * [**In-Game Menu**](#in-game-menu)  
 * [**All Games crashing**](#all-games-crashing)  
 * [**EGS games crashing with FG**](#egs-games-crashing-with-fg)
-* [**Steam Input and Overlays Disabled**](#steam-input-and-overlays-disabled)  
+* [**OptiFG, Steam Input, Overlays Disabled and Controller not working**](#optifg-steam-input-overlays-disabled-and-controller-not-working)  
 * [**Output Scaling greyed out**](#output-scaling-greyed-out)  
 * [**Upscale Ratio Override issues**](#upscale-ratio-override-issues)  
 * [**Resource Barriers**](#resource-barriers)  
@@ -78,7 +78,7 @@ _Solution was to either set `DisableOverlays=true` in OptiScaler.ini or manually
 > [!NOTE]
 > **Starting from Opti 0.9, we're automatically blocking EGS/EOS Overlay when FG Inputs/Outputs are selected in OptiScaler.**
 
-## Steam Input and Overlays Disabled
+## OptiFG, Steam Input, Overlays Disabled and Controller not working
 > [!NOTE]
 > **IMPORTANT NOTES**
 > * Due to compatibility issues, Optiscaler automatically disables overlays when OptiFG is enabled (Steam, RTSS, Ubisoft, EA App, Overwolf).  
