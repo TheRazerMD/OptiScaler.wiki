@@ -61,5 +61,5 @@ a|
 * Each upscaler is locked to their own FG tech.
 
 |**Reported By**
-|onehoon, Saenu, PeterPaaaaarker, Um, biri, TheRazerMD, April
+|onehoon, Saenu, PeterPaaaaarker, Um, biri, TheRazerMD, April, sokilo_ej
 |=== 
