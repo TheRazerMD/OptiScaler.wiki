@@ -2,16 +2,21 @@
 > _**The FSR4 compatibility list has now been merged into the [General Compatibility List](Compatibility-List)**_
 
 ## GPUs
-* FSR4 is currently <ins>**officially**</ins> supported only on AMD Radeon RX 7000 GPUs and higher.
+* **FSR4** is currently <ins>**officially**</ins> supported only on AMD Radeon RX 7000 GPUs and higher _**(RDNA3 and RDNA4)**_.
+  * _**RDNA3 desktop GPUs (dGPUs)**_ are officially supported, while RDNA3/3.5 mobile iGPUs/APUs are not yet
+    * _AMD has confirmed they're working on lighter models for iGPUs/APUs_
   * According to a recent announcement by AMD, FSR4.1 will be supported on RDNA2 in early 2027.
 
 ## APIs
-* FSR4 doesn’t <ins>**officially**</ins> support Vulkan or DX11 yet. 
-  * Starting from **OptiScaler 0.9**, both can be used through a DX12 interop (select `FSR3.X/4 w/Dx12` in OptiScaler's upscaler list).
-  * ~~**Linux currently doesn't support FSR4 VK w/Dx12** as Linux is missing some needed extensions~~ - Fixed, requires **Proton 11**+.
+* FSR4 doesn’t <ins>**officially**</ins> support Vulkan or DX11 yet.
+  * Starting from **OptiScaler 0.9**, both can be used through a **DX12 interop** (select `FSR3.X/4 w/Dx12` in Opti's upscaler dropdown menu).
+    * _As per Radeon Software, official Vulkan support should be coming in the future, at some point._
+  * ~~**Linux currently doesn't support FSR4 VK w/Dx12** as Linux is missing some needed extensions~~ 
+    * Fixed, requires **Proton 11+** which adds the missing required Wine extensions, VK w/Dx12 **should** be working now, but needs more testing and might require extra bugfixes down the line
+    * _RADV may have a massive performance drop compared to AMDVLK (unrelated to OptiScaler) - [Mesa issue link](https://gitlab.freedesktop.org/mesa/mesa/-/work_items/15298)_
 
 ## Games
-* Since AMD's 25.9.1 drivers, FSR4 can be globally injected through the `AMD FSR Upscaling` toggle in Adrenalin, adding theoretical support for all FSR3.1 DX12 games that use signed DLLs.
+* Since AMD's 25.9.1 drivers, FSR4 can be globally injected through the `AMD FSR4 Upscaling` toggle in Adrenalin, adding theoretical support for all FSR3.1 DX12 games that use signed DLLs.
   * To browse AMD's list of 200+ games with FSR4 support, click [here](https://www.amd.com/en/products/graphics/technologies/fidelityfx/supported-games.html).
   * To browse OptiScaler's list of 600+ games with FSR4 support, click [here](Compatibility-List).
 
@@ -42,7 +47,8 @@
 * FSR4 doesn't officially support **Ultra Quality (UQ)** preset and may exhibit broken rendering, white screen flashes, flickering, artifacting, etc in some games.
   * Either try the `Non-Linear Color Space` toggle or use a different preset.  
 ![image](https://github.com/user-attachments/assets/d662dadf-fef7-4082-8a64-420e901b57c8)
-* ~~RDNA3 on Linux will have broken visuals unless this command is set: `DXIL_SPIRV_CONFIG=wmma_rdna3_workaround`~~ No longer required as of FSR 4.1.1+ .
+* ~~RDNA3 on Linux will have broken visuals unless this command is set: `DXIL_SPIRV_CONFIG=wmma_rdna3_workaround`~~
+  * No longer required as of FSR 4.1.1+ as RDNA3 now officially supports FSR4 INT8.
 
 ---
 
@@ -73,7 +79,7 @@ r.NGX.DLSS.DilateMotionVectors=0
 ---
 
 ## Linux Setup
-* _**FSR 4.1 requires [Proton GE 10-34](https://github.com/GloriousEggroll/proton-ge-custom/releases) or any other up-to-date Proton which contains the latest VKD3D, which added FSR 4.1/FFX SDK 2.2 support in order to work**_  
+* _**FSR 4.1.1 requires up-to-date Proton which contains the latest VKD3D, which added FSR 4.1.1/FFX 2.3 SDK support in order to work**_  
 * _Also requires `Mesa 25.2+` for FSR4-FG to work and setting `Proton prefix` to **Windows 11** with Winecfg (might require per-game)_
   * To downgrade back to FSR 4.0.0 on OptiScaler 0.7.9+, you'll also have to remove the `amd_fidelityfx_upscaler_dx12.dll` and `amd_fidelityfx_framegeneration_dx12.dll` files from the OptiScaler archive and paste the FSR3.1.4 file from the FFX 1.1.4 SDK/OptiScaler 0.7.8 before pasting the FSR4.0.0 `amdxcffx64.dll`.
   
