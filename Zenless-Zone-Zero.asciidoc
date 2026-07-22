@@ -1,10 +1,10 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9.3
+|0.9.4
 
 |**Filename**
-|`d3d12.dll`
+|`d3d12.dll`, `dbghelp.dll`
 
 |**OS**
 |W11 24H2, Bazzite
@@ -57,9 +57,9 @@ ___
 
 |**Notes**
 a|
-* Only unblocked filename for OptiScaler is `d3d12.dll`.
+* Only unblocked filenames for OptiScaler are `d3d12.dll` and `dbghelp.dll`.
 * Each upscaler is locked to their own FG tech.
 
 |**Reported By**
-|onehoon, Saenu, PeterPaaaaarker, Um, biri, TheRazerMD
+|onehoon, Saenu, PeterPaaaaarker, Um, biri, TheRazerMD, April
 |=== 
