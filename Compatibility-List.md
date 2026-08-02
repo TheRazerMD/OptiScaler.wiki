@@ -25,7 +25,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **676**  
+> :muscle: **Working** — **681**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **186**  
@@ -34,7 +34,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 17 July 2026_
+> _Last updated – 2 August 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -145,6 +145,7 @@ TEMPLATE FOR NEW ENTRIES
 | Conan Exiles Enhanced | ✅ | DLSS, FSR3.1, XeSS | ✨ | Requires **disabling BattlEye** under Game - More in Funcom Launcher, or launching the game directly through `ConanSandbox-Win64-Shipping.exe` | [1](https://github.com/user-attachments/assets/78ba341d-63b5-406c-a9db-7f35ffa390c8) [2](https://github.com/user-attachments/assets/4ecdfacc-098c-4f25-9a58-dc337678b15a) [3](https://github.com/user-attachments/assets/9c8111cf-a9d8-45ae-a326-88a01f3b4496) |
 | [Control Ultimate Edition](Control-Ultimate-Edition) | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/949e99eb-974b-4ee2-b2d8-f38381667bdb) [2](https://github.com/user-attachments/assets/6b5f0c32-e6a8-47f6-b47f-3c945cfed73e) <br>🐧[1](https://github.com/user-attachments/assets/88703be5-6f25-4527-9fb1-7804cd88d846) |
 | CoopRooms Demo | ✅ | FSR3.1/4 |  | DLSS inputs don't work. DLSS-FG inputs require selecting DLSS in-game. | [1](https://github.com/user-attachments/assets/8c3c1a2a-caf2-453a-9f59-dc92f919188a) |
+| Corsair Cove | ✅ | DLSS, FSR3.1/4 |  | Use `winmm.dll` for Xbox Gamepass version. | [1](https://github.com/user-attachments/assets/8140cacf-714c-45e4-9f01-82a44d30c54d) | 
 | Creatures of Ava | ✅ | DLSS, FSR3.1 |  |  | [1](https://github.com/user-attachments/assets/38bab100-3496-460d-9bbc-49cfc7b6215f) [2](https://github.com/user-attachments/assets/3e11e934-4029-4ad3-a3e1-f610c84214d1) [3](https://github.com/user-attachments/assets/17c69984-941c-49fa-9166-84bff691b31f) |
 | Crime Boss: Rockay City | ✅ | DLSS, XeSS |  | Online co-op game, does not use anticheat | [1](https://github.com/user-attachments/assets/4594e508-21d5-469d-b86c-039d1914e7b9) [2](https://github.com/user-attachments/assets/e1b81a4a-6fe3-453b-bdf4-a14f90516d64) |
 | [Crimson Desert](Crimson-Desert) | ✅ | DLSS, FSR3.1/4 |  |  | [1](https://github.com/user-attachments/assets/d51f66fc-e3e0-48cd-89f5-f1000149c5c1) [2](https://github.com/user-attachments/assets/c947447f-9f1d-450a-84c9-6837f9393547) |
@@ -159,6 +160,7 @@ TEMPLATE FOR NEW ENTRIES
 | Daemon x Machina Titanic Scion | ✅ | DLSS | ✨ | Use [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker with FSR4 if present. | [1](https://github.com/user-attachments/assets/9398300e-5059-4820-baa8-57f3c3139ffe) [2](https://github.com/user-attachments/assets/be17aa1f-47e7-4c2d-84f7-2ce4e28550c1) |
 | Dakar Desert Rally | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/bea14cc6-6766-4587-b8f3-8c442cf32517) |
 | Darkwatch | ✅ | DLSS, FSR3.1, XeSS |  |  | [1](https://github.com/user-attachments/assets/98f7da32-d7ef-470d-b024-6db03bdfe856) |
+| Darwin's Paradox | ✅ | DLSS, FSR3.1 |  | Game has Streamline DLLs but no DLSS FG. | [1](https://github.com/user-attachments/assets/83705f59-30a0-4dc6-9285-3a59010bb7e5) |
 | Dawn Break Demo | ✅ | DLSS |  | Force DX12 with launch option -dx12. Disable motion blur and enable non-linear PQ input to fix flickering with FSR4. | [1](https://github.com/user-attachments/assets/85d0ee04-b4b8-4cb3-be00-da4e53d48d7f)
 | Daydream: Forgotten Sorrow | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/fa45b692-3264-47ec-ba19-c10fa692066c) |
 | Daymare - 1994 Sandcastle | ✅ | DLSS, XeSS |  |  | [1](https://github.com/user-attachments/assets/f1928ce9-0e74-42a1-a47c-9bc2a8ddf391) [2](https://github.com/user-attachments/assets/82765d0f-1195-4b05-b809-a9d1691ab2b8) |
@@ -256,6 +258,7 @@ TEMPLATE FOR NEW ENTRIES
 | Firmament | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/65cd4842-84bb-4393-809f-28dadf40f182) |
 | F.I.S.T.: Forged In Shadow Torch | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/48c10f08-dd93-4886-8cc8-b4c924dfa4a0) |
 | Fishing: North Atlantic Edition | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/c913990b-4990-46ec-8710-7cc995681fda) [2](https://github.com/user-attachments/assets/80aa719d-30ef-4cd7-9116-daa33ed9b79d) |
+| FixForce | ✅ | DLSS, FSR3.1, XeSS |  | FSR 3.1 FG inputs don't work. Use DLSSG via Streamline inputs or native XeFG/FSR FG. | [1](https://github.com/user-attachments/assets/d8d28200-49c3-4f77-bea1-1cee4d8414b0) |
 | Flipscapes | ✅ | FSR3.1 |  | FSR setting must be changed for Optisclaer to detect it FSR3.1 input. DLSS input is only detected if games is restarted after choosing DLSS |  | [1](https://github.com/user-attachments/assets/498f01b9-072f-4604-ba20-2f8f9ad16158) |
 | [Flintlock: The Siege of Dawn](Flintlock-The-Siege-of-Dawn) | ✅ | DLSS, XeSS | ✨ | Please Refer To [UE Tweaks](Unreal-Engine-Tweaks) | [1](https://github.com/user-attachments/assets/9dd9a8b0-1d5f-4219-ac0a-a96b50705e9d) |
 | Fobia – St. Dinfna Hotel | ✅ | DLSS |  | Create shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/c8aca27b-7d30-4acc-b47e-5e94500e5a83) |
@@ -386,6 +389,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Marvel's Spider-Man: Miles Morales](Marvels-Spider‐Man-Miles-Morales) | ✅ | DLSS, FSR3.1, XeSS |  |  | [1](https://github.com/user-attachments/assets/f097154e-8d97-43b3-8f0c-0f1aa3b49da2) [2](https://github.com/user-attachments/assets/7c9694ca-cc20-4340-8868-04a1f08a7ab4) |
 | [Marvel’s Spider-Man Remastered](Marvels-Spider‐Man-Remastered) | ✅ | DLSS, FSR3.1, XeSS |  |  | [1](https://github.com/user-attachments/assets/bf56aac6-8969-4cf4-a72c-d428dd153e3d) [2](https://github.com/user-attachments/assets/cd8a7a5e-7806-4f7c-8c07-4eb941ad6535) |
 | Matcho Demo | ✅ | DLSS, FSR3.1, XeSS |  |  | [1](https://github.com/user-attachments/assets/2e4f9fc1-49a7-4a40-86ca-9bc4455b9e78) [2](https://github.com/user-attachments/assets/58fc5b29-4fdc-41a7-a5b4-b682a0849234) |
+| MAVRIX by Matt Jones | ✅ | DLSS |  | DLSSG via Streamline inputs are unsupported. | [1](https://github.com/user-attachments/assets/e21c48af-289c-47e3-b441-50e240d589d3) |
 | MechWarrior 5: Mercenaries | ✅ | DLSS |  | Run game with -dx12 commandline / launch option. | [1](https://github.com/user-attachments/assets/5a3a5497-f216-4257-97d6-69421cfd59fc) [2](https://github.com/user-attachments/assets/2eb3313f-e1f7-4aec-87a7-42c8169317d6) |
 | Medieval Dynasty | ✅ | XeSS |  |  | [1](https://github.com/user-attachments/assets/f072086b-bd14-4a06-bf84-f557304a6589) |
 | Memory’s Reach Demo | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/f624ef20-403e-4111-8e37-0eda6f0e2526) <br>🐧[1](https://github.com/user-attachments/assets/19c25c1c-2ab3-45ac-91d0-7143e15d820b) |
