@@ -25,7 +25,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **681**  
+> :muscle: **Working** — **682**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **186**  
@@ -203,6 +203,7 @@ TEMPLATE FOR NEW ENTRIES
 | Dragon Age: The Veilguard | ✅ | DLSS, XeSS |  | FSR2 has broken graphics, For Linux use OptiScaler as `winmm.dll` | 🐧[1](https://github.com/user-attachments/assets/eec6cc7b-6c72-404e-8123-51203bb1370e) |
 | [Dragon’s Dogma II](Dragons-Dogma-2) | ✅ | DLSS, FSR3 |  | Check Wiki entry for more info, DLSS input also „works“, but breaks GUI, to fix GUI try enabling options under Root Signatures tab (specifically Restore Compute Root Signature, reported by a user) | [1](https://github.com/user-attachments/assets/f9df3dca-10d1-4471-a89e-65e3354a9c08) [2](https://github.com/user-attachments/assets/7b4145e6-2f97-4dc2-9631-546bde9bc50b) [3](https://github.com/user-attachments/assets/7e73ae9e-f2aa-4738-9e47-0e993259920f) |
 | Dragonkin: The Banished | ✅ | DLSS, FSR3.1 |  | FSR crashes without [Unreal Engine Tweaks](Unreal-Engine-Tweaks). Engine.ini must be created and made read-only | [1](https://github.com/user-attachments/assets/9dbd7a26-0ba1-4f80-ac8d-c0898b1a8fec) [2](https://github.com/user-attachments/assets/876fc0d0-200c-49f0-8479-53e385b52881) |
+| [DragonSword : Awakening](DragonSword-Awakening) | ✅ | DLSS, FSR3 | ✨ | Check Wiki entry for more info | [1](https://github.com/user-attachments/assets/6faa6f0d-845b-4b2a-b7c1-63b6a56178f4) [2](https://github.com/user-attachments/assets/7e03ca96-cbeb-4258-9d83-bc33c0482768) |
 | Dream Cycle | ✅ | DLSS |  | Create a shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/d921de6d-7fff-4388-a7df-596d5064cfd1) |
 | Dream Eaters.exe | ✅ | DLSS, FSR3.1 |  | DLSS inputs with FSR4 require enabling Non-Linear Color Space. OptiFG may crash. | [1](https://github.com/user-attachments/assets/ee7af3be-c461-4157-898f-434997979291) |
 | Dreams Far Away | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/01349392-318f-40ac-b51c-430f8d676b9b) |
@@ -302,6 +303,7 @@ TEMPLATE FOR NEW ENTRIES
 | Gun Jam | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/abc80f9e-16bb-44ee-9309-6bd9b33410bd) |
 | GYLT | ✅ | FSR2 |  |  | [1](https://github.com/user-attachments/assets/55f3d192-d8a1-4e13-b8fc-57dc2f7849c4) |
 | Half Sword | ✅ | DLSS | ✨ |  |  |
+| Halo: Campaign Evolved | ✅ | DLSS, FSR3, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/1eec279f-2164-4c55-8f30-25061dc21a58) [2](https://github.com/user-attachments/assets/948c5471-acf1-4335-88fa-ee1f87220772) |
 | Haste | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/045adedd-69af-4e7d-bea8-8e3014c6d072) |
 | [Hellblade: Senua’s Sacrifice](Hellblade-Senuas-Sacrifice) | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/030309d2-1c6f-47d8-96fa-0b81635dc245) <br>🐧[1](https://github.com/user-attachments/assets/d8181e47-fb07-4ed6-a4fb-23f29209c26b) |
 | Hellbreak | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/b69fa37f-a831-4e54-9006-851b3e366446) |
@@ -618,7 +620,7 @@ TEMPLATE FOR NEW ENTRIES
 | The Lord of the Rings: Return to Moria | ✅ | DLSS, FSR2 | ✨ |  |  |
 | [The Medium](The-Medium) | ✅ | DLSS |  | Run in DX12 mode | [1](https://github.com/user-attachments/assets/c4b16935-68d9-4c5c-bdd7-1f5af3bc13d2) |
 | [The Midnight Walk](The-Midnight-Walk) | ✅ | DLSS, FSR3.1 | ✨ | Requires checking the [Wiki entry](The-Midnight-Walk)! | [1](https://github.com/user-attachments/assets/bf11500c-025d-4fb9-aac6-901f6af7ff51) [2](https://github.com/user-attachments/assets/65b3f21a-8daf-4e91-8d58-06967764bada) [3](https://github.com/user-attachments/assets/dfae966d-20fd-435c-b955-932d4d944635) |
-| The Mound: Omen of Cthulhu Demo | ✅ | DLSS, FSR3.1/4, XeSS |  |  | [1](https://github.com/user-attachments/assets/86e6225c-ba07-4a11-88a5-68a460dcbc6d) |
+| The Mound: Omen of Cthulhu | ✅ | DLSS, FSR3.1/4, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/f3368b4a-969b-484a-9830-eb1015b267df) [2](https://github.com/user-attachments/assets/55d7f7e5-e267-4e1a-bb5c-4c5b37f3f757) [3](https://github.com/user-attachments/assets/4bb6300a-15f1-4dd4-9afc-62f59973ea83) |
 | The Occultist | ✅ | DLSS, FSR3.1/4, XeSS |  | enable Non-Linear sRGB input to fix flicker with FSR4. | [1](https://github.com/user-attachments/assets/48c2fd50-62bb-4a34-8111-86ad76e77727) [2](https://github.com/user-attachments/assets/14280ba1-4d92-494d-bba9-4e329024a241) |
 | The Orville – Interactive Fan Experience | ✅ | DLSS |  | Launch with DX12 | [1](https://github.com/user-attachments/assets/42236d63-3a26-4346-ad31-dd4fe5036998) |
 | The Other Side | ✅ | DLSS |  | Run in DX12 with the `-dx12` launch option. Requires [these UE tweaks](Unreal-Engine-Tweaks#enable-dlss--streamline--dlss-g) for DLSSG inputs. | [1](https://github.com/user-attachments/assets/fc699421-c23d-48d9-9973-f16176410861) |
