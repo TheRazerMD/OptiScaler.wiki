@@ -303,7 +303,7 @@ TEMPLATE FOR NEW ENTRIES
 | Gun Jam | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/abc80f9e-16bb-44ee-9309-6bd9b33410bd) |
 | GYLT | ✅ | FSR2 |  |  | [1](https://github.com/user-attachments/assets/55f3d192-d8a1-4e13-b8fc-57dc2f7849c4) |
 | Half Sword | ✅ | DLSS | ✨ |  |  |
-| Halo: Campaign Evolved | ✅ | DLSS, FSR3, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/1eec279f-2164-4c55-8f30-25061dc21a58) [2](https://github.com/user-attachments/assets/948c5471-acf1-4335-88fa-ee1f87220772) |
+| [Halo: Campaign Evolved](Halo-Campaign-Evolved) | ✅ | DLSS, FSR3, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/1eec279f-2164-4c55-8f30-25061dc21a58) [2](https://github.com/user-attachments/assets/948c5471-acf1-4335-88fa-ee1f87220772) |
 | Haste | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/045adedd-69af-4e7d-bea8-8e3014c6d072) |
 | [Hellblade: Senua’s Sacrifice](Hellblade-Senuas-Sacrifice) | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/030309d2-1c6f-47d8-96fa-0b81635dc245) <br>🐧[1](https://github.com/user-attachments/assets/d8181e47-fb07-4ed6-a4fb-23f29209c26b) |
 | Hellbreak | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/b69fa37f-a831-4e54-9006-851b3e366446) |
