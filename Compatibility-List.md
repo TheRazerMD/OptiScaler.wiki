@@ -25,16 +25,16 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **682**  
+> :muscle: **Working** — **683**  
 > * :boom: **Working on a single OS** — **2**  
 >
-> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **186**  
+> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **189**  
 > 
 > :skull: **Not working** — **3**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 2 August 2026_
+> _Last updated – 3 August 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -745,6 +745,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Redeemer Enhanced Edition](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/95b29b79-3ac2-44be-836c-8a182c3d3993) |
 | [Redout Enhanced Edition](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | Requires `-dx11` launch argument | [1](https://github.com/user-attachments/assets/ecd51629-9b3f-40ca-ac4e-48e8f9f11efb) |
 | [Remnant: From the Ashes](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | **Requires extra Engine.ini commands**, check [Luma UE table](https://github.com/Filoppi/Luma-Framework/wiki#unreal-engine) | [1](https://github.com/user-attachments/assets/8175337c-792d-446b-9bac-ba915071d888) [2](https://github.com/user-attachments/assets/311db8a2-86ac-442f-858b-a2e91f3dc1e2) |
+| [Roboquest](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | Requires In-game: TAA, Quality "3" | [1](https://github.com/user-attachments/assets/a4108675-beec-4684-b410-e12971beda3b) |
 | [RUINER](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/2ffece28-4af4-47fb-a077-825a8e69ff70) |
 | [Spyro Reignited Trilogy](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | In-game: High TAA | [1](https://github.com/user-attachments/assets/6d570b8b-7b7f-4885-8251-a46915658479) |
 | [STAR WARS Jedi: Fallen Order](STAR-WARS-Jedi-Fallen-Order) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/cc3f5b42-453c-45c8-a3c6-828b756331ac) [2](https://github.com/user-attachments/assets/82915fd2-8b3d-4503-ad31-1ba4e777bdfb) |
