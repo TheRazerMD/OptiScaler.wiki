@@ -1,0 +1,37 @@
+[cols="1,1"]
+|===
+|**Last Tested Version**
+|0.9.4
+
+|**Filename**
+|`dxgi.dll`
+
+|**OS**
+|Win 11
+
+|**GPU**
+|9070XT
+
+|**Upscaler Inputs**
+|DLSS, +++<s>FSR3</s>+++
+
+|**FG Inputs**
+a|
+* OptiFG -> XeFG
+** _Requires Borderless Fullscreen and https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#enable-outputscaling-and-xefg[disabling Dilated MV] in Engine.ini - requires creating and making it read-only_
+
+|**Known Issues**
+a|
+* Game reverts to FSR1 on every boot, doesn't save the selected upscaler
+* FSR3 inputs are crashing and are not useable
+** Requires setting `EnableFsr3Inputs=false` in *OptiScaler.ini*
+*** Autoapplied with Opti 0.9.5+
+
+|**Notes**
+a|
+* DLSS inputs cause some flickering with FSR4 in cutscenes and skill menus
+** Might be best to use Non-Linear sRGB in Input Colour Space
+
+|**Reported By**
+|onehoon, Bayu, TheRazerMD
+|=== 
