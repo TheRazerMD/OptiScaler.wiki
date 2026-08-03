@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9.1
+|0.9.4
 
 |**Filename**
 |_Check below for methods_
@@ -27,13 +27,13 @@ a|
 
 |**Notes**
 a|
-* *HOW TO GET OPTISCALER WORKING WITH LUMA*  
-* Download **Luma UE** - https://github.com/Filoppi/Luma-Framework/wiki#unreal-engine[Luma Framework Unreal Engine]  
-* Extract *Luma UE* and *OptiScaler files* to the game exe folder
+* *Open Luma/Reshade overlay* with `Home` and set `Upscaler/Super Resolution` to *DLSS*
 
 ---
 
-* *Open Luma/Reshade overlay* with `Home` and set `Upscaler/Super Resolution` to *DLSS*
+* *HOW TO GET OPTISCALER WORKING WITH LUMA*  
+* Download **Luma UE** - https://github.com/Filoppi/Luma-Framework/wiki#unreal-engine[Luma Framework Unreal Engine]  
+* Extract *Luma UE* and *OptiScaler files* to the game exe folder
 
 ---
 
