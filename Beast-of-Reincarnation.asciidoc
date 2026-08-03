@@ -26,6 +26,9 @@ a|
 * FSR3 inputs are crashing and are not useable
 ** Requires setting `EnableFsr3Inputs=false` in *OptiScaler.ini*
 *** Autoapplied with Opti 0.9.5+
+* OptiFG -> FSR-FG freezes on boot in the background
+** Requires setting `AlwaysCaptureFSRFGSwapchain=true` in *OptiScaler.ini*
+*** Autoapplied with Opti 0.9.5+
 
 |**Notes**
 a|
