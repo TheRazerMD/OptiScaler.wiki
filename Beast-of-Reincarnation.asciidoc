@@ -17,6 +17,13 @@
 
 |**FG Inputs**
 a|
+* FSR3.1-FG
+** _Requires adding these commands to *Engine.ini*, works even with DLSS upscaler inputs_
+```ini
+[SystemSettings]
+r.FidelityFX.FI.OverrideSwapChainDX12=1
+r.FidelityFX.FI.Enabled=1
+```
 * OptiFG -> XeFG
 ** _Requires Borderless Fullscreen and https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#enable-outputscaling-and-xefg[disabling Dilated MV] in Engine.ini - requires creating and making it read-only_
 
@@ -34,6 +41,7 @@ a|
 a|
 * DLSS inputs cause some flickering with FSR4 in cutscenes and skill menus
 ** Might be best to use Non-Linear sRGB in Input Colour Space
+* OptiFG - HUDfix seems to work with Limit 2 and Immediate Capture
 
 |**Reported By**
 |onehoon, Bayu, TheRazerMD
