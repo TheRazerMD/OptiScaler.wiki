@@ -25,10 +25,10 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **683**  
+> :muscle: **Working** — **684**  
 > * :boom: **Working on a single OS** — **2**  
 >
-> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **189**  
+> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **190**  
 > 
 > :skull: **Not working** — **3**  
 > 
@@ -98,6 +98,7 @@ TEMPLATE FOR NEW ENTRIES
 | Batora: Lost Haven | ✅ | DLSS |  | Run in DX12 mode | [1](https://github.com/user-attachments/assets/e694e6a2-49ab-490b-aadc-e334010d0aab) |
 | Bears in Space | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/94ff3251-b5f6-401e-9cce-c215af92e3d9) |
 | BEAST: False Prophet | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/9b713ba1-c655-4a06-a1a5-b7a248624c2a) |
+| [Beast of Reincarnation](Beast-of-Reincarnation) | ✅ | DLSS | ✨ | Click the compatibility entry link to see more info. FSR3 inputs crash and are not supported, use DLSS inputs. | [1](https://github.com/user-attachments/assets/8583477a-0a4e-48a5-9ffc-ae9a16414d3e) [2](https://github.com/user-attachments/assets/ee03c4ec-f003-46cb-a39e-ebedbf415cf9) |
 | Bellwright | ✅ | DLSS, FSR3.1/4, XeSS | ✨ |  |  |
 | Beyond Hanwell | ✅ | DLSS, FSR3.1, XeSS |  |  | [1](https://github.com/user-attachments/assets/1fc55ad4-7ff7-4823-a6cf-67affd8d9a02) [2](https://github.com/user-attachments/assets/ff5568e9-6a76-4674-8969-c4959034dc94) |
 | [Black Myth: Wukong](Black-Myth-Wukong) | ✅ | DLSS, FSR3, FSR4, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/a58eb7d6-c8f1-4d15-9692-43678715476a) [2](https://github.com/user-attachments/assets/834b3d00-0e06-40be-bea0-df924ead47c9) |
