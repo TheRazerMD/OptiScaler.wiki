@@ -17,15 +17,20 @@
 
 |**FG Inputs**
 a|
-* FSR3.1-FG
+* FSR3.1-FG - *recommended*
 ** _Requires adding these commands to *Engine.ini*, works even with DLSS upscaler inputs_
+*** *Engine.ini* needs to be created and made read-only in `%localappdata%\BeastOfReincarnation\Saved\Config\Windows`
 ```ini
 [SystemSettings]
 r.FidelityFX.FI.OverrideSwapChainDX12=1
 r.FidelityFX.FI.Enabled=1
 ```
+
+---
+
 * OptiFG -> XeFG
-** _Requires Borderless Fullscreen and https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#enable-outputscaling-and-xefg[disabling Dilated MV] in Engine.ini - requires creating and making it read-only_
+** _Requires Borderless Fullscreen and https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#enable-outputscaling-and-xefg[disabling Dilated MV] in_ *Engine.ini*
+** OptiFG - HUDfix seems to work with Limit 2 and Immediate Capture
 
 |**Known Issues**
 a|
@@ -33,6 +38,9 @@ a|
 * FSR3 inputs are crashing and are not useable
 ** Requires setting `EnableFsr3Inputs=false` in *OptiScaler.ini*
 *** Autoapplied with Opti 0.9.5+
+
+---
+
 * OptiFG -> FSR-FG freezes on boot in the background
 ** Requires setting `AlwaysCaptureFSRFGSwapchain=true` in *OptiScaler.ini*
 *** Autoapplied with Opti 0.9.5+
@@ -41,7 +49,6 @@ a|
 a|
 * DLSS inputs cause some flickering with FSR4 in cutscenes and skill menus
 ** Might be best to use Non-Linear sRGB in Input Colour Space
-* OptiFG - HUDfix seems to work with Limit 2 and Immediate Capture
 
 |**Reported By**
 |onehoon, Bayu, TheRazerMD
