@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9
+|0.9.4
 
 |**Filename**
 |`dxgi.dll`, `OptiScaler.asi`
@@ -20,7 +20,9 @@
 
 |**Known Issues**
 a|
-* DLSSG via Streamline inputs don't provide a HUDless resource, resulting in HUD ghosting. Best to use XeFG/FSR 4 FG output to minimize it or use other inputs like FSR 3.1 FG (recommended for AMD) or OptiFG (recommended for Nvidia/Intel) to completely skip interpolating the HUD.
+* DLSSG via Streamline inputs don't provide a HUDless resource, resulting in HUD ghosting. +++<s>Best to use XeFG/FSR 4 FG output to minimize it or use other inputs like FSR 3.1 FG (recommended for AMD) or OptiFG (recommended for Nvidia/Intel) to completely skip interpolating the HUD.</s>+++
+** Since the game now has *native XeSS and XeFG*, it's recommended to use *XeSS inputs* _(which you can swap to FSR4/DLSS through Opti)_ and *native XeFG* with XeLL _(with no FG selected in Opti, aka default options)_
+
 
 ---
 
