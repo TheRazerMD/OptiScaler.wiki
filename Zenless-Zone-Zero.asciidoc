@@ -20,6 +20,11 @@
 
 |**Known Issues**
 a|
+* *After July update*, devs have added native FSR4 and seem to have broken the FSR4 Update method in the process. Changing any AMD FSR SDK file results in not being able to see FSR4 in OptiScaler.
+** *_Workaround_* - adding the FSR4 driver binary - `amdxcffx64.dll` - into the game folder will let Opti load it and correctly update to FSR4 _(e.g. 4.1.1 *, the asterisk indicates driver upgrade)_.
+
+---
+
 * *Launching in DX12 is required to use OptiScaler.* The launcher only exposes the option on Nvidia cards. To fix this on AMD/Intel:
 
 ** *Windows (official launcher)*:
