@@ -25,7 +25,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **684**  
+> :muscle: **Working** — **685**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **190**  
@@ -34,7 +34,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 3 August 2026_
+> _Last updated – 7 August 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -738,6 +738,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Breathedge](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/b7047753-61ac-4a82-a2d6-2b420d860bd0) |
 | [Crash Bandicoot 4: It’s About Time](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | In-game: at least Medium (2x) Antialiasing Quality | [1](https://github.com/user-attachments/assets/560c3b99-b168-473c-ab10-f4ddd53ad7b7) |
 | [Darksiders III](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | In-game: AA Epic | [1](https://github.com/user-attachments/assets/f74dfd85-8d27-44e6-a260-8c267c334abb) [2](https://github.com/user-attachments/assets/1b15141c-ac65-43f7-b6a8-fdee55504dca) |
+| [GUILTY GEAR -STRIVE-](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | AA does not work in character selection screen, In-game: AA "Temporal Anti Aliasing", **Requires extra Engine.ini commands**, check [Luma UE table](https://github.com/Filoppi/Luma-Framework/wiki#unreal-engine) | [1](https://github.com/user-attachments/assets/fdf10af1-4eb6-45f4-9b66-63ab61026e60) |
 | [Life is Strange 2](Life-is-Strange-2) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/1adb88b9-8e5f-4058-a77d-a4b3e9c93bce) |
 | [Little Nightmares](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/f9d31465-d0b6-4d48-89d0-d0166dcb6dba) |
 | [Little Nightmares II](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/089af40d-bae4-41d6-9894-8c8f6999b1cd) |
