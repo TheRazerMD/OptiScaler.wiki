@@ -32,8 +32,9 @@ a|
 |**Notes**
 a|
 * Game forces 1.0 scaling with DLSS, use **Upscale Ratio Override - Override All** and enable **both DRS overrides** (Dynamic Res Scaling) for custom scaling (requires re-enabling DLSS or restarting the game to apply). _Don't forget to press **Save INI!**_
+* Do not open Opti's menu before your character loads into the game as that may lock the ratio to 1.0.
 ** https://github.com/user-attachments/assets/812967da-5f35-4aa5-9ced-53aa34c62336[Screenshot]
 
 |**Reported By**
-|Maple
+|Maple, Kriss
 |===
