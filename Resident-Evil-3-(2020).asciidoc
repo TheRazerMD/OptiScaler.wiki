@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9
+|0.9.4
 
 |**Filename**
 |`dxgi.dll`, `version.dll`, `winmm.dll`, `OptiScaler.asi`
@@ -19,18 +19,21 @@
 |None
 
 |**Settings**
-|`Dxgi=false`, `OverlayMenu=false` (required for OptiScaler menu to function correctly)
+a|
+* `Dxgi=false`, `OverlayMenu=false` (required for OptiScaler menu to function correctly)
+** _Autoapplied since Opti 0.9_
 
 |**Known Issues**
 a|
-* UpscalerBasePlugin cannot isolate the HUD, so *it also gets upscaled*.
+* UpscalerBasePlugin cannot isolate the HUD, so *it also gets upscaled!*
+* **_Since OptiScaler is forced to use the Old Overlay menu, Opti overlay only shows up when the upscaling is running._** If you don't see the overlay, then TemporalUpscaler is not active, meaning bad install.
 
 |**Notes**
 a|
 * *To get OptiScaler to work with REFramework + UpscalerBasePlugin*:
-. Download **REFramework's** https://nightly.link/praydog/REFramework/workflows/dev-release/pd-upscaler[pd-upscaler branch].
+. Download **REFramework's** +++<s>https://nightly.link/praydog/REFramework/workflows/dev-release/pd-upscaler[pd-upscaler branch]</s>+++. Download the appropriate ZIP https://github.com/TheRazerMD/REFramework/releases[from here] - _since the official repo artifact links are currently expired, and PDPerfPlugin doesn't support the new unified monolithic REF_
 . Download PureDark's https://www.nexusmods.com/site/mods/502?tab=files&file_id=2293[UpscalerBasePlugin] **1.1.2** (as 1.2.0 doesn't load the back-end properly).
-. Extract *REFramework*, *UpscalerBasePlugin*, and *OptiScaler* (Nvidia cards also need `nvngx_dlss.dll`) to the game folder.  
+. Extract *REFramework*, *UpscalerBasePlugin*, and *OptiScaler* _(*Nvidia cards* also need `nvngx_dlss.dll`)_ to the game folder.  
 ** *PDPerfPlugin.dll* _from UpscalerBasePlugin also goes onto the root - REF's *`dinput8.dll`*, *`OptiScaler.dll`* and *`PDPerfPlugin.dll`* all need to be by the game exe_
 . Run the OptiScaler setup file and install as `dxgi.dll` or `version.dll`
 ** _https://github.com/user-attachments/assets/346d1289-c939-4be1-8ea0-c6b728f92692[Final folder screenshot]_
@@ -41,6 +44,8 @@ a|
 ** *REFramework*: `Configuration` -> `Menu Key`.
 ** *OptiScaler*: set `ShortcutKey=0x24` (changes to home key, follow instructions above that line for other keys) in `OptiScaler.ini`.
 
+---
+---
 ---
 
 * *Alternate Method 1 — using Ultimate ASI Loader*:
