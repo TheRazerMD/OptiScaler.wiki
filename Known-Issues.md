@@ -140,6 +140,9 @@ _Solution was to either set `DisableOverlays=true` in OptiScaler.ini or manually
 ### Black/garbled/white screen, crashes or degraded performance over time
 * Some users have reported that when using XeSS upscaler backend, the result is a black/garbled screen with UI or crashes (in Guardians of the Galaxy e.g.). 
 
+**For Unreal Engine games, only UE XeSS -> Opti XeSS/FSR4 work!**
+* _Regarding XeSS inputs, since Unreal Engine plugin does not provide depth, replacing in-game XeSS breaks other upscalers (e.g. Redout 2 as a XeSS-only game), but you can still apply RCAS sharpening to XeSS to reduce blurry visuals._
+
 > [!NOTE]
 > * Try **turning on Auto Exposure** if it's disabled as some games require AE enabled for XeSS to work properly.
 > * If the game crashes with XeSS, or performance degrades over time (e.g. **GTX 1600 series**, [example](https://github.com/optiscaler/OptiScaler/issues/468#issuecomment-2935149409)), please try setting these options in `OptiScaler.ini`
