@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9
+|0.9.4
 
 |**Filename**
 |`dxgi.dll`, `version.dll`, `winmm.dll`, `OptiScaler.asi`
@@ -19,11 +19,14 @@
 |None
 
 |**Settings**
-|`Dxgi=false`, `OverlayMenu=false` (required for OptiScaler menu to function correctly)
+a|
+* `Dxgi=false`, `OverlayMenu=false` (required for OptiScaler menu to function correctly)
+** _Autoapplied since Opti 0.9_
 
 |**Known Issues**
 a|
 * UpscalerBasePlugin cannot isolate the HUD, so *it also gets upscaled*.
+* **_Since OptiScaler is forced to use the Old Overlay menu, Opti overlay only shows up when the upscaling is running._** If you don't see the overlay, then TemporalUpscaler is not active, meaning bad install.
 
 |**Notes**
 a|
@@ -42,6 +45,8 @@ a|
 ** *REFramework*: `Configuration` -> `Menu Key`.
 ** *OptiScaler*: set `ShortcutKey=0x24` (changes to home key, follow instructions above that line for other keys) in `OptiScaler.ini`.
 
+---
+---
 ---
 
 * *Alternate Method 1 — using Ultimate ASI Loader*:
