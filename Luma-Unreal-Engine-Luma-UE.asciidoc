@@ -46,6 +46,8 @@ a|
 ** _https://github.com/user-attachments/assets/7a9e1173-b769-4b99-9a36-787f8024a4d2[Folder structure] example_
 
 ---
+---
+---
 
 * *METHOD 2 - using Ultimate ASI Loader*
 ** Rename *Luma UE's* `dxgi.dll` to `*ReShade.asi*`
