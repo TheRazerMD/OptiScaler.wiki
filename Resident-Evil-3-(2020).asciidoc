@@ -27,6 +27,8 @@ a|
 a|
 * UpscalerBasePlugin cannot isolate the HUD, so *it also gets upscaled!*
 * **_Since OptiScaler is forced to use the Old Overlay menu, Opti overlay only shows up when the upscaling is running._** If you don't see the overlay, then TemporalUpscaler is not active, meaning bad install.
+* If applying Output Scaling is crashing the game, then manually enable it in *OptiScaler.ini*
+** Find `[OutputScaling]` in the config, set `Enabled=true` and the desired multiplier (e.g. `Multiplier=2.0`)
 
 |**Notes**
 a|
@@ -37,6 +39,7 @@ a|
 ** *PDPerfPlugin.dll* _from UpscalerBasePlugin also goes onto the root - REF's *`dinput8.dll`*, *`OptiScaler.dll`* and *`PDPerfPlugin.dll`* all need to be by the game exe_
 . Run the OptiScaler setup file and install as `dxgi.dll` or `version.dll`
 ** _https://github.com/user-attachments/assets/346d1289-c939-4be1-8ea0-c6b728f92692[Final folder screenshot]_
+* _Due to *Opti v10* subfolder changes, TemporalUpscaler will fail to initialize due to missing upscaler files. Copy pasting the `libxess.dll` to the root (next to `PDPerfPlugin.dll`) is enough to make it work again (or Nvidia users with `nvngx_dlss.dll`)._
 
 ---
 
