@@ -13,7 +13,7 @@
 |9070XT
 
 |**Upscaler Inputs**
-|DLSS, +++<s>FSR3</s>+++
+|DLSS, FSR4, +++<s>FSR3</s>+++
 
 |**FG Inputs**
 a|
@@ -34,16 +34,17 @@ r.FidelityFX.FI.Enabled=1
 
 |**Known Issues**
 a|
-* Game reverts to FSR1 on every boot, doesn't save the selected upscaler
+* +++<s>Game reverts to FSR1 on every boot, doesn't save the selected upscaler</s>+++
+** _Fixed with **Update 1.0.7**_
 * FSR3 inputs are crashing and are not useable
 ** Requires setting `EnableFsr3Inputs=false` in *OptiScaler.ini*
-*** Autoapplied with Opti 0.9.5+
+*** _Autoapplied with Opti 0.9.5+_
 
 ---
 
 * OptiFG -> FSR-FG freezes on boot in the background
 ** Requires setting `AlwaysCaptureFSRFGSwapchain=true` in *OptiScaler.ini*
-*** Autoapplied with Opti 0.9.5+
+*** _Autoapplied with Opti 0.9.5+_
 
 |**Notes**
 a|
