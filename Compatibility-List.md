@@ -25,7 +25,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **685**  
+> :muscle: **Working** — **689**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **190**  
@@ -34,7 +34,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 7 August 2026_
+> _Last updated – 17 August 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -150,6 +150,7 @@ TEMPLATE FOR NEW ENTRIES
 | Creatures of Ava | ✅ | DLSS, FSR3.1 |  |  | [1](https://github.com/user-attachments/assets/38bab100-3496-460d-9bbc-49cfc7b6215f) [2](https://github.com/user-attachments/assets/3e11e934-4029-4ad3-a3e1-f610c84214d1) [3](https://github.com/user-attachments/assets/17c69984-941c-49fa-9166-84bff691b31f) |
 | Crime Boss: Rockay City | ✅ | DLSS, XeSS |  | Online co-op game, does not use anticheat | [1](https://github.com/user-attachments/assets/4594e508-21d5-469d-b86c-039d1914e7b9) [2](https://github.com/user-attachments/assets/e1b81a4a-6fe3-453b-bdf4-a14f90516d64) |
 | [Crimson Desert](Crimson-Desert) | ✅ | DLSS, FSR3.1/4 |  |  | [1](https://github.com/user-attachments/assets/d51f66fc-e3e0-48cd-89f5-f1000149c5c1) [2](https://github.com/user-attachments/assets/c947447f-9f1d-450a-84c9-6837f9393547) |
+| Crimson Oath | ✅ | DLSS, FSR3.1/4, XeSS |  | XeSS inputs require Non-Linear Colour Space for FSR4. FSR FG output doesn't work on DLSSG inputs. | [1](https://github.com/user-attachments/assets/aa1ef440-f2f9-4a8f-a3bf-2b089decae6d) |
 | Crisol: Theater of Idols | ✅ | DLSS, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/beab5c55-52ad-4d1b-8efd-d99b9aaae73f) |
 | [Cronos: The New Dawn](Cronos-The-New-Dawn) | ✅ | DLSS, FSR3.1, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/56b5af85-8db0-4ac1-86bb-54656aeced10) |
 | Crysis Remastered | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/4ac94e13-eb44-468a-8545-331ac3d709ca) [2](https://github.com/user-attachments/assets/af4b8d79-e8f3-4b47-b4f5-8869cdb223b2) <br>🐧[1](https://github.com/user-attachments/assets/a0196327-c582-438c-a927-e0f221b8a2cb) |
@@ -157,6 +158,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Crysis 3 Remastered](Crysis-3-Remastered) | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/3a411e35-874d-4ef5-92be-36238b04a087) |
 | Cthulhu: The Cosmic Abyss | ✅ | DLSS, FSR3.1 |  |  | [1](https://github.com/user-attachments/assets/b2c53cb1-2ba3-40ad-894e-0f57d35b4c95) |
 | Cursed Deal | ✅ | DLSS, FSR3.1 |  |  | [1](https://github.com/user-attachments/assets/7e57db94-448c-4ccb-bfcf-8bf4113cd534) |
+| Curse Of The Abandoned Floor Demo | ✅ | DLSS, FSR3.1/4, XeSS |  | Upscale presets may be bugged on restart. Use Upscale Ratio Override inside OptiScaler to force a specific upscale preset. HUDFix for FG is recommended if HUD ghosts. | [1](https://github.com/user-attachments/assets/7d397b6a-dc0f-42bb-a67a-2ee52db33a87) |
 | [Cyberpunk 2077](Cyberpunk-2077) | ✅ | DLSS, FSR3, FSR3.1/4, XeSS |  | FSR4 is a preset that's exposed in-game when using OptiScaler, regardless of the GPU hardware, and can be used as an upscaler input. | [1](https://github.com/user-attachments/assets/1fdb323e-7979-4338-a51b-53e8fa45347c) <br>🐧[1](https://github.com/user-attachments/assets/d1f01314-78aa-495a-8c40-2a5735e9e23a) |
 | Daemon x Machina Titanic Scion | ✅ | DLSS | ✨ | Use [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker with FSR4 if present. | [1](https://github.com/user-attachments/assets/9398300e-5059-4820-baa8-57f3c3139ffe) [2](https://github.com/user-attachments/assets/be17aa1f-47e7-4c2d-84f7-2ce4e28550c1) |
 | Dakar Desert Rally | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/bea14cc6-6766-4587-b8f3-8c442cf32517) |
@@ -357,6 +359,7 @@ TEMPLATE FOR NEW ENTRIES
 | Kunitsu-Gami: Path of the Goddess | ✅ | DLSS |  | Enable Restore Compute Root Signature to fix graphics corruption (Under Advanced Settings > Root Signatures), FSR3 input is not detected. | [1](https://github.com/user-attachments/assets/3f2a0f91-de63-4741-9689-9d8c59e50911) |
 | Land of the Vikings | ✅ | DLSS | ✨ | Create a shortcut with -dx12 launch parameter, use Model 5 to reduce shimmering trees. | [1](https://github.com/user-attachments/assets/f6a18948-5fe5-4912-83fd-5b6977167ac2) |
 | LANESPLIT Demo | ✅ | DLSS |  |  | 🐧[1](https://github.com/user-attachments/assets/6a640ef3-6efe-4406-8776-cd0cb0a7ee2b) |
+| Last Floor | ✅ | DLSS |  | DLSS is forced by default when spoofing is active (`dxgi=auto`), use Upscale Ratio Override to change the upscaler ratio. | [1](https://github.com/user-attachments/assets/de0c4551-d50d-45cd-ba8d-3ec1ae04e400) |
 | Last Train Home | ✅ | DLSS |  | Create a shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/d4cf79b0-6c58-435e-9ad2-2642c0838b66) |
 | Layers of Fear (2023) | ✅ | DLSS, FSR2, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/09784440-623a-415c-a20b-b26370e982bb) [2](https://github.com/user-attachments/assets/6631b63b-82d6-47a0-a908-162222293bae) [3](https://github.com/user-attachments/assets/3872ffa2-c664-483c-82cc-e6385152ea44) [4](https://github.com/user-attachments/assets/e5421668-fc0d-4f96-9db7-f262da0a899a) |
 | LEGO Batman : Legacy of the Dark Knight | ✅ | DLSS, FSR, XeSS |✨ | Game does not launch if XEFG is enabled in game settings | [1](https://github.com/user-attachments/assets/44e85d0b-2ab6-4963-8fea-cbf52402ffa2) [2](https://github.com/user-attachments/assets/c57d21a2-2508-496e-9cf6-c0d28d6b492f), [3](https://github.com/user-attachments/assets/e7fefeb2-447c-4bb4-abb3-26607020c503) |
@@ -377,9 +380,10 @@ TEMPLATE FOR NEW ENTRIES
 | Lost Skies | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/c534024d-03d8-4853-9cca-6192cdcc6973) |
 | Lost Soul Aside | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/0afff9ae-b1f9-4ddf-8397-66a42732bffe) |
 | Lords of the Fallen (2023) | ✅ | DLSS, FSR3.1, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/863ee484-3082-4a93-b558-160a912c711a) [2](https://github.com/user-attachments/assets/74adcbf8-ec38-43d4-ab0c-4db6f38dd18a) <br>🐧[1](https://github.com/user-attachments/assets/6ab84dc1-11a0-4022-9a37-191ad8da6fef) [2](https://github.com/user-attachments/assets/bb91b9d1-a72f-45a9-8cc8-fe6fb05e46c1) [3](https://github.com/user-attachments/assets/7d04a92f-d8eb-4947-b5af-f76d4cadf48e) |
-| Lumina Veil Demo | ✅ | DLSS, FSR3.1/4 |  | FSR FG output results in crash on launch, use XeFG. | [1](https://github.com/user-attachments/assets/5ba732fe-40dd-4c52-a659-23b455b8b292) |
+| Lumina Veil | ✅ | DLSS, FSR3.1/4 |  | FSR FG output results in crash on launch, use XeFG or add `r.FidelityFX.FI.Enabled=1` to your Engine.ini file. | [1](https://github.com/user-attachments/assets/129deed5-daa1-412b-9c94-b5d5078d3e5e) |
 | Luna Abyss | ✅ | DLSS | ✨ | Requires [these UE tweaks](Unreal-Engine-Tweaks#enable-outputscaling-and-xefg) and closing RTSS to use XeFG. Enable HUDFix with FSR FG output. | [1](https://github.com/user-attachments/assets/bb10064d-7f0f-4634-8805-e29debfdda37) |
 | Lunacy: Saint Rhodes | ✅ | DLSS |  | Create a shortcut with -dx12 launch parameter |[1](https://github.com/user-attachments/assets/456c9857-6e53-4938-bdd2-4752faa2d219) |
+| Lunar Eclipse | ✅ | DLSS, FSR3.1 |  | FSR FG output crashes. Non-Linear Colour Space is required for FSR4 through DLSS inputs. | [1](https://github.com/user-attachments/assets/651871a2-4812-4ca7-baed-ad21bd307302) |
 | Luto | ✅ | DLSS, FSR3.1 |  |  | [1](https://github.com/user-attachments/assets/4cb6d47a-163e-414b-b5bb-4c1ed971d28b) |
 | [Mafia: The Old Country](Mafia-The-Old-Country) | ✅ | DLSS, FSR3.1, XeSS | ✨ | FSR4 may require Non-Linear Color/sRGB option if flickering with DLSS inputs. | [1](https://github.com/user-attachments/assets/77a89b5f-8542-4acd-8277-491ad94ed3d9) [2](https://github.com/user-attachments/assets/b19a29fb-c8f6-4c37-aaa3-dda451ba63a2) [3](https://github.com/user-attachments/assets/ed153b90-74e9-4cbf-9717-053abdc78fbf) |
 | Mandragora: Whispers of the Witch Tree | ✅ | DLSS, XeSS | ✨ | Tested on DLSS input, but XeSS should also be working. | [1](https://github.com/user-attachments/assets/a917fb83-f8c4-47cd-8ca3-3eea792cbdfd) [2](https://github.com/user-attachments/assets/bc9e1bc5-b0cb-4fa6-915a-910c1ab7d566) |
@@ -488,7 +492,6 @@ TEMPLATE FOR NEW ENTRIES
 | Redfall | ✅ | DLSS, XeSS | ✨ | Might require using OptiScaler as `winmm.dll` | [1](https://github.com/user-attachments/assets/4f665fda-e172-4723-ba0c-926e61faec65) [2](https://github.com/user-attachments/assets/0ec95e63-a911-4565-9daf-770a34778cf4) <br>🐧[1](https://github.com/user-attachments/assets/3e8ae45f-b817-4189-b5a6-c558b4f86de8) |
 | Redout: Space Assault | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/2c390fe6-f8e3-416c-9e45-12b654c70ca8) |
 | [Redout 2](Redout-2) | ✅ | XeSS |  | Game has XeSS only. Black block artifacts on right side of screen in cutscenes and some levels | [1](https://github.com/user-attachments/assets/3c16a864-577c-4cfa-b485-8d7e8edfcb6c) |
-| Red Souls Demo | ✅ | DLSS, FSR3.1 |  |  | [1](https://github.com/user-attachments/assets/d038c6be-dc4a-4c46-b02b-adcbc2147db5) |
 | Remnant II | ✅ | DLSS, FSR3, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/76d067ce-0093-44f0-bdfa-17aa3dd4846f) | 
 | [Resident Evil 2 (2019)](Resident-Evil-2-(2019)) | ✅ | DLSS, XeSS |  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-2-(2019)) | [1](https://github.com/user-attachments/assets/981a794b-ce09-4319-be7c-803252ca451c) [2](https://github.com/user-attachments/assets/380668f2-32b4-4864-86f6-a7c09c8c8630) [3](https://github.com/user-attachments/assets/94e3a15b-0b7c-46cc-8b2a-fdb84bdcdfa2) [4](https://github.com/user-attachments/assets/96d96f8b-7e0d-44a3-aae2-7c412ac3df3c) | 
 | [Resident Evil 3 (2020)](Resident-Evil-3-(2020)) | ✅ | DLSS, XeSS |  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-3-(2020)) | [1](https://github.com/user-attachments/assets/ef737b59-b018-4eaf-a59d-970021b52cfe) |
@@ -688,6 +691,7 @@ TEMPLATE FOR NEW ENTRIES
 | We Were Here Tomorrow Demo | ✅ | DLSS |  | DX12 can be forced but is unstable. | [1](https://github.com/user-attachments/assets/f6548391-bf3c-4481-bef1-1be56ef98912) |
 | Where Winds Meet | ✅ | DLSS |  | **Online game, use at your own risk!**, Opti works as `dxgi.dll` | [1](https://github.com/user-attachments/assets/687d6e53-cb5c-40ba-a58b-3e3f2f24c6ef) |
 | Whiskerwood | ✅ | DLSS, FSR3.1, XeSS |  |  | [1](https://github.com/user-attachments/assets/864fa962-3bfe-46fc-a53a-03fb7e22e95c) [2](https://github.com/user-attachments/assets/99fae769-88f0-45c5-9e24-34880a0c761f) |
+| Wicked Island | ✅ | DLSS |  | DLSSG inputs don't work, use OptiFG inputs instead. | [1](https://github.com/user-attachments/assets/786022cc-aee5-4ae0-8d16-5ab671f6f485) |
 | [Wild Hearts](Wild-Hearts) | ✅ | DLSS |  | Works on Linux as `winmm.dll`| [1](https://github.com/user-attachments/assets/092dd1f1-68a4-4a73-afa5-60d479600e68) <br>🐧[1](https://github.com/user-attachments/assets/20e5cda4-d1f5-4919-89e3-4594f022704b) |
 | WILL: Follow the Light | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/9d4f5324-1ced-429b-81f7-95bc48990f2d) |
 | Windrose | ✅ | DLSS, FSR3.1/4 | ✨ |  | [1](https://github.com/user-attachments/assets/70832a6c-530a-48cf-9c5f-c16a22940a19) |
