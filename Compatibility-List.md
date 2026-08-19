@@ -417,7 +417,7 @@ TEMPLATE FOR NEW ENTRIES
 | Moroi | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/73ec4125-41be-4b7d-9bb1-246c9c499b9d) |
 | Mortal Kombat 1 | ✅ | DLSS, FSR2, FSR3.1, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/cec90bdd-a864-41a3-9855-c6c2de755fe1) [2](https://github.com/user-attachments/assets/4aaf78b5-4044-4e4f-b5b1-3e6a6fe32318) [3](https://github.com/user-attachments/assets/f3b0172d-e5b8-4030-ac4f-e6d4a26c6707) [4](https://github.com/user-attachments/assets/903eb6c7-7858-4558-95be-c964df67cb09) |
 | Mortal Shell | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/05f80568-4d9f-40d8-a527-ec56373b63d6) [2](https://github.com/user-attachments/assets/93d17df9-8892-4976-b0c2-da0604e12cc4) |
-| Mortal Shell II - Open Beta | ✅ | DLSS, FSR3.1/4 | ✨ |  | [1](https://github.com/user-attachments/assets/f7d00351-97de-4247-9ce0-2212073d41c3) [2](https://github.com/user-attachments/assets/6c21b6ab-f0dd-4b31-821b-d12d7f655592) |
+| Mortal Shell II | ✅ | DLSS, FSR3.1/4 | ✨ |  | [1](https://github.com/user-attachments/assets/e2d5a0cf-3ab4-4c61-b1f8-ba3907afc8ef) [2](https://github.com/user-attachments/assets/afb6fd9d-4d4f-4264-a4c6-ac04b77d705c) |
 | Mount & Blade II Bannerlord | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/aebbc2cf-a601-4aaa-b97b-60ecf5d4978d)  [2](https://github.com/user-attachments/assets/f8d6154b-f5dc-4971-8660-26cd481fcc39) | 
 | MOUSE: P.I. For Hire | ✅ | DLSS |  | DLSS shows up with Dxgi=false | [1](https://github.com/user-attachments/assets/5bb3856f-eef8-47be-b1e4-7ebb8197a2b1) |
 | Mr. Photographer - Into The Light | ✅ | DLSS |  | Force DX11 with -dx11 launch command to avoid crashes. XeSS inputs don't exist in DX11 mode. | [1](https://github.com/user-attachments/assets/dff4b03f-a1c3-492d-90b7-51b315b06a04) |
@@ -636,7 +636,7 @@ TEMPLATE FOR NEW ENTRIES
 | The Riftbreaker | ✅ | XeSS |  |  | [1](https://github.com/user-attachments/assets/71eb832a-7d0b-4741-a198-52bcd009485b) |
 | The RPG | ✅ | DLSS, FSR, XeSS |  | Unity **DX11**, DLSS/XESS/FSR is shown in one menu option but cannot choose between them so enabled input depends on gpu manufacturer | [1](https://github.com/user-attachments/assets/09b687db-e2de-452a-8b95-c4006c246f06) |
 | The Seven Deadly Sins: Origin | ✅ | DLSS |  | DX12 cannot be forced | [1](https://github.com/user-attachments/assets/af995351-4dad-4bb9-916a-e03af3d20e6e) |
-| The Sinking City 2 Demo | ✅ | DLSS, FSR3.1/4 | ✨ |  | [1](https://github.com/user-attachments/assets/d2d2d2e8-8298-4899-b618-6722aaf64eb9) [2](https://github.com/user-attachments/assets/950092c0-f603-4def-82fa-6bfd1a08af69) |
+| The Sinking City 2 | ✅ | DLSS, FSR3.1/4 | ✨ |  | [1](https://github.com/user-attachments/assets/a69f97d2-ee54-4c7e-813a-4c5420979446) |
 | The Sinking City Remastered | ✅ | DLSS, FSR3.1 | ✨ |  | [1](https://github.com/user-attachments/assets/26fbacb4-236d-422d-9b81-b383b432209b) [2](https://github.com/user-attachments/assets/11a84923-5bb0-4003-a1bc-1c4a33816784) [3](https://github.com/user-attachments/assets/a2fe9f50-39e2-4aed-ac5e-66729c7e7976) <br>🐧[1](https://github.com/user-attachments/assets/770d05ed-8e55-4cc2-8132-217336391a5e) |
 | The Talos Principle: Reawakened | ✅ | DLSS, FSR3, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/c54eba82-05c8-4570-b84d-7b14314be8fc) |
 | [The Talos Principle 2](The-Talos-Principle-2) | ✅ | FSR3, XeSS | ✨ | Use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) for unlocking DLSS inputs |
