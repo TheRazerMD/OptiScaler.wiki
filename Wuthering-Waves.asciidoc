@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9.3
+|0.9.4
 
 |**Filename**
 |`dxgi.dll`, `winmm.dll`, `version.dll` (read below)
@@ -27,7 +27,7 @@ a|
 a|
 * **After patch 3.4**, setting `UseNtdllHooks=false` in `OptiScaler.ini` is required to avoid startup errors and to hook upscalers properly.
 * Also requires `PreserveSwapchain=false` in order to fix XeFG framerate
-** **_Both quirks applied already in Opti 0.9.3-final!_**
+** **_Both quirks applied already with Opti 0.9.3+!_**
 
 ---
 
@@ -43,8 +43,8 @@ ___
 ---
 
 * To unlock DLSS and DLSS-FG inputs (locked by the game to specific cards), paste this at `Wuthering Waves\Wuthering Waves Game\Client\Content\Config\Windows\DeviceProfiles.ini`:
-** *_Might not be needed for the Steam version._*
-** RTX 30 series and below Nvidia cards might also require setting `Dxgi=true` in `OptiScaler.ini`.
+** *_Might not be needed for the Steam version!_*
+** *RTX 30 series and below Nvidia cards* might also require setting `Dxgi=true` in `OptiScaler.ini`!
 
 ```ini
 [Windows_RTX_30XX_Laptop DeviceProfile]
