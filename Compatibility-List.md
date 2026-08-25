@@ -98,7 +98,7 @@ TEMPLATE FOR NEW ENTRIES
 | Batora: Lost Haven | ✅ | DLSS |  | Run in DX12 mode | [1](https://github.com/user-attachments/assets/e694e6a2-49ab-490b-aadc-e334010d0aab) |
 | Bears in Space | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/94ff3251-b5f6-401e-9cce-c215af92e3d9) |
 | BEAST: False Prophet | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/9b713ba1-c655-4a06-a1a5-b7a248624c2a) |
-| [Beast of Reincarnation](Beast-of-Reincarnation) | ✅ | DLSS | ✨ | Click the compatibility entry link to see more info. FSR3 inputs crash and are not supported, use DLSS inputs. | [1](https://github.com/user-attachments/assets/8583477a-0a4e-48a5-9ffc-ae9a16414d3e) [2](https://github.com/user-attachments/assets/ee03c4ec-f003-46cb-a39e-ebedbf415cf9) |
+| [Beast of Reincarnation](Beast-of-Reincarnation) | ✅ | DLSS, FSR4 | ✨ | Click the compatibility entry link to see more info. FSR3 inputs are not supported. | [1](https://github.com/user-attachments/assets/b4b8331f-fde7-4fc2-9364-3128141db839) [2](https://github.com/user-attachments/assets/8583477a-0a4e-48a5-9ffc-ae9a16414d3e) |
 | Bellwright | ✅ | DLSS, FSR3.1/4, XeSS | ✨ |  |  |
 | Beyond Hanwell | ✅ | DLSS, FSR3.1, XeSS |  |  | [1](https://github.com/user-attachments/assets/1fc55ad4-7ff7-4823-a6cf-67affd8d9a02) [2](https://github.com/user-attachments/assets/ff5568e9-6a76-4674-8969-c4959034dc94) |
 | [Black Myth: Wukong](Black-Myth-Wukong) | ✅ | DLSS, FSR3, FSR4, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/a58eb7d6-c8f1-4d15-9692-43678715476a) [2](https://github.com/user-attachments/assets/834b3d00-0e06-40be-bea0-df924ead47c9) |
@@ -478,7 +478,7 @@ TEMPLATE FOR NEW ENTRIES
 | Psalm 2 | ✅ | DLSS |  | FSR inputs don't work. DX12 cannot be forced. | [1](https://github.com/user-attachments/assets/3b93ac47-92c0-4a0c-bea9-c803df77fb49) |
 | Psycho Fear | ✅ | DLSS |  | Use Non-Linear sRGB Input to fix screen flicker with FSR4. | [1](https://github.com/user-attachments/assets/a4c50666-d12c-4bd7-80f5-9f04f6bc3784) |
 | Pumpkin Jack | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/e5bd1376-feac-4bea-b9da-165794efeaad) |
-| [Quantum Break](Quantum-Break) | ✅ | DLSS |  | Requires Luma mod, click the game name to open the compatibility entry | [1](https://github.com/user-attachments/assets/f83a20d1-b7d1-4c8c-9407-0a862e2bd7d0) |
+| [Quantum Break](Quantum-Break) | ✅ | DLSS |  | Requires Luma mod, click the game name to open the compatibility entry | [1](https://github.com/user-attachments/assets/bcaf5957-0236-49b8-9f25-73e3b6ec8272) |
 | [Quarantine Zone: The Last Check](Quarantine-Zone-The-Last-Check) | ✅ | DLSS, FSR3.1, XeSS | ✨ | Use Non-Linear Color Space to fix sky effects like raining with FSR4. | [1](https://github.com/user-attachments/assets/cb597e81-c955-444c-8d86-3f58046fb097) [2](https://github.com/user-attachments/assets/04e844c6-ae0c-4d09-bcfe-08eeaf2eea69) [3](https://github.com/user-attachments/assets/0a765d9d-0756-4507-8844-25c06a2a4ae2) |
 | Q.U.B.E. 10th Anniversary | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/4e467b99-7e4e-4f1d-8958-dc48196ceb80) |
 | Raji: An Ancient Epic | ✅ | DLSS |  | Use DLSS, FSR input isn’t detected. | [1](https://github.com/user-attachments/assets/34f4278f-8a82-454d-9cfe-ee59d4bb72b6) |
