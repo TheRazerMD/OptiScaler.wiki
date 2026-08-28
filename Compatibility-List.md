@@ -25,16 +25,16 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **689**  
+> :muscle: **Working** — **690**  
 > * :boom: **Working on a single OS** — **2**  
 >
-> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **190**  
+> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **192**  
 > 
 > :skull: **Not working** — **3**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 17 August 2026_
+> _Last updated – 28 August 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -44,7 +44,7 @@ TEMPLATE FOR NEW ENTRIES
 | Game | Compatibility | Upscaler <br>Inputs | OptiPatcher <br>Support | Notes | Images | 
 | ---- | :-----------: | :-----------------: | :------------------------------------------------------------------: | ----- | :----: |
 | [007 First Light](007-First-Light) | ✅ | DLSS |  | FSR3.1 inputs not supported, check compat entry for more info | [1](https://github.com/user-attachments/assets/ba83a9cf-c23c-4bd4-a409-1c4c2a7c7ab8) |
-| 1666: Amsterdam (Prologue) | ✅ | DLSS, FSR3.1/4, XeSS |  | Using FSR4 through XeSS or DLSS inputs requires enabling `Non-Linear Color Space` to avoid black screens and flickering. Recommended to use XeFG output as FSR FG is unstable. | [1](https://github.com/user-attachments/assets/35e91bbd-a3ca-4afd-93db-9b5d45fcc41c) |
+| 1666: Amsterdam | ✅ | DLSS, FSR3.1/4, XeSS | ✨ | Using FSR4 through XeSS or DLSS inputs requires enabling `Non-Linear Color Space` to avoid black screens and flickering. | [1](https://github.com/user-attachments/assets/228077bc-e372-4642-bb06-5a61a19f2971) [2](https://github.com/user-attachments/assets/b420b796-7526-4e4c-986d-232285ae8d72) [3](https://github.com/user-attachments/assets/f4110d2c-814c-4ce1-ad4a-c20dd3e71cdb) |
 | [171](171) | ✅ | DLSS, FSR3 | ✨ |  |  |
 | [7 Days To Die](7-Days-to-Die) | ✅ | DLSS |  | Make sure **EAC** is disabled. | [1](https://github.com/user-attachments/assets/da4e6e92-cb3b-47cb-b6fd-ffd0748ee0f5), [2](https://github.com/user-attachments/assets/c3e6435d-2aa0-4295-abe6-e376618a467c), [3](https://github.com/user-attachments/assets/15136419-14f1-4b1f-8d14-09b55e63380f) <br>🐧[1](https://github.com/user-attachments/assets/40f725dc-81e2-472b-96ae-821fc7c32384) |
 | 63 Days | ✅ | XeSS |  |  | [1](https://github.com/user-attachments/assets/54fdc2bc-1839-4e72-9963-25b1f0ddf289) [2](https://github.com/user-attachments/assets/9f35beac-c5c4-4d8f-af8d-3ddd8a9c4cdf) |
@@ -59,6 +59,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Alan Wake 2](Alan-Wake-II) | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/a6072762-3068-4403-83f6-c8024f1324a4) [2](https://github.com/user-attachments/assets/bc844918-78a9-48f1-b6ad-fce85d61ca1c) <br>🐧[1](https://github.com/user-attachments/assets/13e609ff-6bbf-48c6-9039-c03b662880f6) |
 | [Alien: Rogue Incursion Evolved Edition](Alien-Rogue-Incursion-Evolved-Edition) | ✅ | DLSS, FSR3.1 | ✨ |  | [1](https://github.com/user-attachments/assets/fe4dcef1-33d5-4860-8358-37621aacc8c6) |
 | Alien Agent X | ✅ | DLSS |  | Requires [these UE tweaks](Unreal-Engine-Tweaks#enable-dlss--streamline--dlss-g) for DLSSG inputs. | [1](https://github.com/user-attachments/assets/c95aa8da-33a8-4ac0-8304-26eaffe1b38a) |
+| Aliens: Fireteam Elite 2 | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/4c54dc15-f3e2-4c7d-98b6-38339e45ee88) |
 | Alone in the Dark (2024) | ✅ | DLSS | ✨ | Launch executable with -dx12 [launch option](https://github.com/user-attachments/assets/ac0dd6de-4f34-4f4b-bdf8-7e2a12eb347b), OptiScaler needs DLSS mode to be changed and applied in game settings. | [1](https://github.com/user-attachments/assets/5466b801-9c87-4894-857d-514d31c349de) |
 | Ambulance Life: A Paramedic Simulator | ✅ | DLSS, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/6353b20e-6362-4c16-93cd-eb361522e749) |
 | Amid Evil | ✅ | DLSS |  | Linux: use `dxgi.dll`, hudfix=true. | 🐧[1](https://github.com/user-attachments/assets/e24dd648-a7bd-4449-b488-95b8bd8b891c) |
