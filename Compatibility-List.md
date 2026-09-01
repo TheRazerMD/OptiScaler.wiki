@@ -25,7 +25,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **690**  
+> :muscle: **Working** — **691**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **192**  
@@ -758,5 +758,6 @@ TEMPLATE FOR NEW ENTRIES
 | [STAR WARS Jedi: Fallen Order](STAR-WARS-Jedi-Fallen-Order) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/cc3f5b42-453c-45c8-a3c6-828b756331ac) [2](https://github.com/user-attachments/assets/82915fd2-8b3d-4503-ad31-1ba4e777bdfb) |
 | [Stray](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/f0e68ec3-22a7-474b-9bc1-8697a5abe380) |
 | [Styx: Shards of Darkness](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | **Requires extra Engine.ini commands**, check [Luma UE table](https://github.com/Filoppi/Luma-Framework/wiki#unreal-engine) | [1](https://github.com/user-attachments/assets/9987e8f4-5459-464f-aa96-1ea8c6cbe101) |
+| [Terminator: Resistance](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/688bf8f2-4be6-4b93-9f1a-1bc03012e198) |
 | [Trek to Yomi](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/b8d2f858-b5d5-47a1-b503-b3b1a7e047ff) |
 | [Vampyr](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | In-game: AA TXAA 6X, check [PCGW entry](https://www.pcgamingwiki.com/wiki/Vampyr) to remove 62fps cap | [1](https://github.com/user-attachments/assets/16756ddd-5a8d-4287-bcde-2dc0646b8c58) |
