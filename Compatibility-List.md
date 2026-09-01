@@ -34,7 +34,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 28 August 2026_
+> _Last updated – 1 September 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
