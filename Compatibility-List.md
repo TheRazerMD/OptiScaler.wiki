@@ -25,16 +25,16 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **691**  
+> :muscle: **Working** — **693**  
 > * :boom: **Working on a single OS** — **2**  
 >
-> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **192**  
+> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **194**  
 > 
 > :skull: **Not working** — **3**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 1 September 2026_
+> _Last updated – 3 September 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -116,6 +116,7 @@ TEMPLATE FOR NEW ENTRIES
 | Bottle Pilgrim Redux | ✅ | DLSS |  | Create a shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/833a8688-2be5-4643-aeb4-bff7151ba961) |
 | Brawlers of the West | ✅ | DLSS |  | Unity **DX11** game | [1](https://github.com/user-attachments/assets/bc20d8c7-507f-4a89-aa39-e91aeb757adc) |
 | Break Arts III | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/12a47bc0-2a2a-4185-8eb6-45cdd221c5d5) |
+| Breathedge 2 | ✅ | DLSS | ✨ | Only DLSS inputs work | [1](https://github.com/user-attachments/assets/8c7edee5-c2ff-4f6d-8465-eaa99c4f8c48) |
 | Bright Memory | ✅ | DLSS |  | Launch game with -dx12. DLSS inputs are only enabled if RT is also enabled. Requires Nvidia spoof to expose DLSS and „RTX“ options. | 🐧[1](https://github.com/user-attachments/assets/d73d5495-214d-4e81-8879-9efa574b588f) |
 | Bright Memory: Infinite | ✅ | DLSS, FSR2, XeSS | ✨ | Launch game with -dx12 | [1](https://github.com/user-attachments/assets/0854c111-4732-4305-99ce-91247b2c6c53) [2](https://github.com/user-attachments/assets/2455d4c1-e865-40c6-8b8c-e68a789f311d) [3](https://github.com/user-attachments/assets/e213da0a-4652-48d5-bc33-51bea008fe97) |
 | Broken Pieces | ✅ | DLSS |  | Create a shortcut and add a -dx12 launch parameter | [1](https://github.com/user-attachments/assets/8fe2f502-7041-4f20-8e1f-f3c3d2203d34) |
@@ -433,7 +434,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Nioh 2](Nioh-2-The-Complete-Edition) | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/6f840a68-6de5-4ee2-919d-22363e50985e) [2](https://github.com/user-attachments/assets/537e3920-3900-4363-b033-4e54d57842f9) |
 | [Nioh 3](Nioh-3) | ✅ | DLSS, XeSS |  | Recommended to use XeSS inputs since DLSS inputs keep reverting to FSR and causing a crash on boot | [1](https://github.com/user-attachments/assets/7c0f0a23-e6ff-4141-a196-567a6e6adcdc) [2](https://github.com/user-attachments/assets/b81bd0aa-b813-4a3f-9f38-44c2aab0eaa3) |
 | Nobody Wants To Die | ✅ | DLSS, FSR3, XeSS | ✨ | OptiFG works with both DLSS and FSR, HUDFix 1(?) is enough for UI. | [1](https://github.com/user-attachments/assets/c31e3cbf-dba8-4ed0-b4cc-3372f2793f43) [2](https://github.com/user-attachments/assets/73a2d6d4-f68d-445c-b175-29f5b6149d07) |
-| [No Man’s Sky](No-Man's-Sky) | ✅ | DLSS, XeSS |  |  | [1](https://github.com/user-attachments/assets/7336e644-c53d-4efb-8029-78efd4448dce) [2](https://github.com/user-attachments/assets/dfe5bbbd-da48-4777-8387-3a128d62d36e) |
+| [No Man’s Sky](No-Man's-Sky) | ✅ | DLSS, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/7336e644-c53d-4efb-8029-78efd4448dce) [2](https://github.com/user-attachments/assets/dfe5bbbd-da48-4777-8387-3a128d62d36e) |
 | No Rest For The Wicked | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/dd0b99ca-9b03-4625-aeaf-7704b119b8ae) <br>🐧[1](https://github.com/user-attachments/assets/5d9a821c-1337-440e-93b4-f21b32823f7c) |
 | NORSE: Oath of Blood Demo | ✅ | DLSS, FSR3.1, XeSS |  |  | [1](https://github.com/user-attachments/assets/25569cdb-6b36-416b-97d6-4be3b4c5fde3) [2](https://github.com/user-attachments/assets/1c3c0616-6eff-4ef1-97ab-b4e7b1ba5b67) |
 | Observer: System Redux | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/42a2eda1-47a5-46cd-8e97-90705ac6e340) |
@@ -555,6 +556,7 @@ TEMPLATE FOR NEW ENTRIES
 | Soulslinger: Envoy of Death | ✅ | DLSS |  | Enable Non-Linear sRGB Input to fix screen flicker issues with FSR4. | [1](https://github.com/user-attachments/assets/035402d9-c057-4171-9640-f90201f98ba6) |
 | Soulstice | ✅ | DLSS | ✨ | Run from shortcut with -dx12 launch parameter. Set ColorResourceBarrier=4 in OptiScaler.ini to fix the white screen. | [1](https://github.com/user-attachments/assets/094b0946-0ba5-41ab-beba-a7f392b159c0) [2](https://github.com/user-attachments/assets/dbf768c7-82ba-4983-806f-3304045a2cea) |
 | South of Midnight | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/1e755352-42e0-4cb6-9078-bcff0ae21541) [2](https://github.com/user-attachments/assets/d226f10e-f4f6-4e9a-9952-75b8403ebf2a) |
+| [Space Engineers 2](Space-Engineers-2) | ✅ | FSR3.1 |  | Use Opti as `dxgi.dll` | [1](https://github.com/user-attachments/assets/4055e329-af81-4d89-8dc7-8c167deb66d5) [2](https://github.com/user-attachments/assets/aa485b85-f094-4d29-8a89-f9044c315ca4) |
 | [Spirit of the North 2](Spirit-of-the-North-2) | ✅ | DLSS, FSR3.1 | ✨ |  | [1](https://github.com/user-attachments/assets/c7beb266-6654-4393-9d1e-5521e47ac9c9) [2](https://github.com/user-attachments/assets/44565865-50d3-4a14-b3f1-14d09b8ca841) [3](https://github.com/user-attachments/assets/8d03b785-ad6f-4dc5-843c-e5baa1d33e96) |
 | Spirit X Strike | ✅ | FSR3.1 |  |  | [1](https://github.com/user-attachments/assets/d0990699-e33d-4d1d-9fe9-32ea9a13239a) [2](https://github.com/user-attachments/assets/a3845681-ea10-4f97-ae2e-b41d34c29c40) |
 | Split Fiction | ✅ | FSR3 |  |  | [1](https://github.com/user-attachments/assets/17cecd7d-0c5a-4d9c-a96d-80e6dab1683a) |
