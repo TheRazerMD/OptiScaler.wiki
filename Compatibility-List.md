@@ -378,7 +378,7 @@ TEMPLATE FOR NEW ENTRIES
 | Little Nightmares III | ✅ | DLSS, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/45e87563-2af0-4262-b854-605dd2ef78d7) [2](https://github.com/user-attachments/assets/da4b018f-ff41-4649-b317-4eff106f0c96) |
 | Loopmancer | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/01626879-c542-4608-87f6-38199a7d23b4) |
 | Lost Judgment | ✅ | XeSS |  | DLSS inputs don't work. Select XeSS in-game. |  |
-| Lost Records: Bloom and Rage | ✅ | DLSS | ✨ | Requires disabling FSR3 inputs, otherwise it crashes – set Fsr3=false in OptiScaler.ini. | [1](https://github.com/user-attachments/assets/0afb7b92-c432-49f6-a58c-3c0295395197) |
+| Lost Records: Bloom and Rage | ✅ | DLSS | ✨ | FSR3 inputs are not useable | [1](https://github.com/user-attachments/assets/33f822dc-1107-4697-9258-491fed1acb22) |
 | Lost Skies | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/c534024d-03d8-4853-9cca-6192cdcc6973) |
 | Lost Soul Aside | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/0afff9ae-b1f9-4ddf-8397-66a42732bffe) |
 | Lords of the Fallen (2023) | ✅ | DLSS, FSR3.1, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/863ee484-3082-4a93-b558-160a912c711a) [2](https://github.com/user-attachments/assets/74adcbf8-ec38-43d4-ab0c-4db6f38dd18a) <br>🐧[1](https://github.com/user-attachments/assets/6ab84dc1-11a0-4022-9a37-191ad8da6fef) [2](https://github.com/user-attachments/assets/bb91b9d1-a72f-45a9-8cc8-fe6fb05e46c1) [3](https://github.com/user-attachments/assets/7d04a92f-d8eb-4947-b5af-f76d4cadf48e) |
