@@ -25,10 +25,10 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **693**  
+> :muscle: **Working** — **694**  
 > * :boom: **Working on a single OS** — **2**  
 >
-> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **194**  
+> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **195**  
 > 
 > :skull: **Not working** — **3**  
 > 
@@ -607,6 +607,7 @@ TEMPLATE FOR NEW ENTRIES
 | The Ascent | ✅ | DLSS | ✨ | Launch game with -dx12 | [1](https://github.com/user-attachments/assets/24a8a3df-ee60-4fb0-a1f9-7b845796da31) [2](https://github.com/user-attachments/assets/060f0657-5c45-4cc3-a379-386b39b464a9) |
 | The Axis Unseen | ✅ | DLSS, FSR3, XeSS |  |  | [1](https://github.com/user-attachments/assets/d2d848fc-9af0-4b5a-ae22-a268b02308a8) |
 | The Black Ice | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/77a42606-206d-461b-aad1-1ede1f9de859) [2](https://github.com/user-attachments/assets/74650555-ff39-4910-9665-1770ef346f42) |
+| [The Blood of Dawnwalker](The-Blood-of-Dawnwalker) | ✅ | DLSS, FSR3.1, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/14e38943-be30-45a6-b5e1-f90e6c5e948c) [2](https://github.com/user-attachments/assets/97fa679d-e13a-4593-8470-b94dd86fdfcc) [3](https://github.com/user-attachments/assets/920f3aeb-a8aa-4459-8da3-d36f5d0d7ba5) |
 | [The Callisto Protocol](The-Callisto-Protocol) | ✅ | FSR2 |  | Check [wiki page](The-Callisto-Protocol) for setup | [1](https://github.com/user-attachments/assets/479f7c3c-36fd-432f-a307-b4824f51c8de) [2](https://github.com/user-attachments/assets/6b08618e-ff60-4b1f-998a-13e311a7b33a) | 
 | The Casting of Frank Stone | ✅ | DLSS, FSR3, XeSS | ✨ | For Linux use OptiScaler as `winmm.dll` | [1](https://github.com/user-attachments/assets/e20481b6-0268-4714-8a85-5e2efe90cf52) [2](https://github.com/user-attachments/assets/f8790eac-5f0d-4b97-830d-0fbd020fd52f) [3](https://github.com/user-attachments/assets/598700eb-3fc2-4e6f-83a4-97821f4e6afb) [4](https://github.com/user-attachments/assets/8bcc5589-0785-4861-bfe4-87e039701b8e) <br>🐧[1](https://github.com/user-attachments/assets/ee8be311-c946-4277-a238-88bad866d1d4) |
 | The Chant | ✅ | DLSS |  | Use DLSS input, FSR2 has some shimmer. | [1](https://github.com/user-attachments/assets/b3b9a19b-47c6-4fe5-b8ee-4b6dc7e6bd99) |
