@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9.3
+|0.9.4
 
 |**Filename**
 |`dxgi.dll`
@@ -10,7 +10,7 @@
 |W11 25H2
 
 |**GPU**
-|RTX 5060 Ti
+|RTX 5060 Ti,9070XT
 
 |**Upscaler Inputs**
 |DLSS (read notes)
