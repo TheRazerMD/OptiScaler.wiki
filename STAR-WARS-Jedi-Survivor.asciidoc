@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9
+|0.9.4
 
 |**Filename**
 |`dxgi.dll`, `version.dll`, `dbghelp.dll`, `winmm.dll`
@@ -13,10 +13,7 @@
 |AMD Radeon 6950XT, 9070XT
 
 |**Upscaler Inputs**
-|DLSS, FSR2 (unsupported)
-
-|**Settings**
-|-
+|DLSS, +++<s>FSR2</s>+++
 
 |**FG-Settings**
 a|
@@ -31,6 +28,7 @@ a|
 
 |**Notes**
 a|
+* For *EA Launcher* version, try using Opti as `winmm.dll`
 * Spoofing causes ~15% performance overhead, recommended to use https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS inputs without spoofing
 * Linux requires `dxvk.conf` spoofing for whatever reason - https://github.com/optiscaler/OptiScaler/blob/master/Spoofing.md#linux[link]
 
