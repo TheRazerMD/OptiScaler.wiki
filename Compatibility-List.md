@@ -25,7 +25,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **696**  
+> :muscle: **Working** — **697**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **196**  
@@ -34,7 +34,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 8 September 2026_
+> _Last updated – 10 September 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -444,7 +444,7 @@ TEMPLATE FOR NEW ENTRIES
 | Oddsparks: An Automation Adventure | ✅ | DLSS |  | Enable Non-Linear sRGB Input to fix flicker with FSR4. | [1](https://github.com/user-attachments/assets/ed3e28a1-790a-48a3-bb36-91652588759b) |
 | Of Ash and Steel Demo | ✅ | DLSS, FSR2.1 | ✨ | Create a shortcut with -dx12 launch parameter to fix crashing when FSR is selected. | [1](https://github.com/user-attachments/assets/b99caabf-daf3-4285-846b-8fcc030bc9b1) [2](https://github.com/user-attachments/assets/bb3b7f81-565d-4bdf-860d-920ed3a1fe33) |
 | Once Alive | ✅ | DLSS, FSR3 |  |  | [1](https://github.com/user-attachments/assets/3cd14a63-1da6-49c3-ad0c-6e9f381df326) |
-| Onimusha: Way of the Sword DEMO | ✅ | DLSS, FSR3.1 |  | Requires `RestoreComputeSignature=true`, and `Dxgi=false` on AMD/Intel | [1](https://github.com/user-attachments/assets/f2dbc26e-be45-4f0e-80e7-a6d1ef26cd0c) [2](https://github.com/user-attachments/assets/6290f2ca-09de-43e9-861d-475bfd9a1a7c) |
+| [Onimusha: Way of the Sword](Onimusha-Way-of-the-Sword) | ✅ | DLSS, FSR3.1 |  | Requires [REFramework](https://github.com/praydog/REFramework-nightly/releases/latest) to work. Click on the game's name for the detailed entry. SL Spoof already unlocks everything DLSS/DLSSG related | [1](https://github.com/user-attachments/assets/c000ca41-a1b2-40da-bfbb-44e5974c10fd) [2](https://github.com/user-attachments/assets/55b25236-6471-434c-bed2-d6b11cfab4e9) |
 | Online: 404 Demo | ✅ | DLSS |  | Re-select TSR and DLSS in-game on each boot to hook upscaler. | [1](https://github.com/user-attachments/assets/201951ee-9294-4d08-907e-21a8d6d84b8f) |
 | Only Climb: Better Together | ✅ | FSR3 |  | FSR 3 FG inputs are broken. Game supports DX12 and DX11. | [1](https://github.com/user-attachments/assets/c0a8fcb3-d47a-4f96-8d61-9e76140da31a) |
 | Orbit.Industries | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/5bad06d7-7b2d-448a-be3e-4decb29fcd3a) |
@@ -573,6 +573,7 @@ TEMPLATE FOR NEW ENTRIES
 | Star Trek: Voyager - Across the Unknown | ✅ | DLSS, FSR3.1/4 | ✨ |  | [1](https://github.com/user-attachments/assets/86691d67-f9c8-42c6-84ab-e3157139c7dd) |
 | [STAR WARS Jedi: Survivor](STAR-WARS-Jedi-Survivor) | ✅ | DLSS | ✨ | Run in Fullscreen Windowed mode. May need to restart the game for DLSS toggle to function. | [1](https://github.com/user-attachments/assets/b5224b76-a86e-493f-8504-cf51a47fa3b3) <br>🐧[1](https://github.com/user-attachments/assets/ea7e8b65-be85-4323-b284-2a19adce66aa) |
 | [Star Wars Outlaws](Star-Wars-Outlaws) | ✅ | DLSS, FSR3.1, XeSS |  |  | [1](https://github.com/user-attachments/assets/2e7659a5-4521-4544-b7d4-9b8ae463ea93) [2](https://github.com/user-attachments/assets/7eb49135-616e-4989-a997-d36b70a1c270) [3](https://github.com/user-attachments/assets/4e31d7d6-a92b-4b0c-8293-5c0221d4c98e) <br>🐧[1](https://github.com/user-attachments/assets/f880beca-ea9a-40b7-8c62-c85636c6ce15) |
+| STAR WARS Zero Company | ✅ | DLSS, FSR3.1, XeSS |  | FG and LL options are locked to each vendor | [1](https://github.com/user-attachments/assets/7f62c96b-0326-442e-8ca7-9c26702d6225) [2](https://github.com/user-attachments/assets/2abe9f60-533a-43c1-80f4-79082e25396c) [3](https://github.com/user-attachments/assets/3bb750d4-48e7-47b8-a9eb-87dbf10da6b3) |
 | Stay in the Light | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/340d12d0-d5f9-40fc-a938-4b48486a7cb0) |
 | Steel Seed | ✅ | DLSS, FSR3, XeSS |  | Use DLSS input for best results. | [1](https://github.com/user-attachments/assets/700408f4-2c5b-432b-a4ee-23b6f5c09e90) |
 | Steelrising | ✅ | DLSS |  | Non-Linear sRGB Input required to avoid ghosting with FSR4. | [1](https://github.com/user-attachments/assets/fc1eb79e-dd09-487d-b0b6-d1374777f78c) <br>🐧[1](https://github.com/user-attachments/assets/58491a48-37e3-4c5a-bb80-1ec160ecb5aa) |
