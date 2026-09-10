@@ -28,6 +28,8 @@ a|
 
 |**Notes**
 a|
+* Requires `RestoreComputeSignature=true` generally, and `Dxgi=false` on AMD/Intel in *OptiScaler.ini*
+** **_Autoapplied with Opti 0.9.5+_**
 * If you have RTSS running and the game is crashing, close/shut down RTSS from the tray
 * DLSS and DLSS-FG are decoupled in this game, so you can combine FSR3.1 with DLSS-FG inputs.
 
