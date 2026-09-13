@@ -25,7 +25,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **697**  
+> :muscle: **Working** — **698**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **196**  
@@ -34,7 +34,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 10 September 2026_
+> _Last updated – 13 September 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -754,6 +754,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Little Nightmares](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/f9d31465-d0b6-4d48-89d0-d0166dcb6dba) |
 | [Little Nightmares II](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/089af40d-bae4-41d6-9894-8c8f6999b1cd) |
 | [MOTHERGUNSHIP](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | **Requires extra Engine.ini commands**, check [Luma UE table](https://github.com/Filoppi/Luma-Framework/wiki#unreal-engine) | [1](https://github.com/user-attachments/assets/471b35a1-0d4e-4590-b4e3-519a15394034) |
+| [OCTOPATH TRAVELER](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | **Requires extra Engine.ini commands**, check [Luma UE table](https://github.com/Filoppi/Luma-Framework/wiki#unreal-engine), Engine.ini located in `%USERPROFILE%\Documents\My Games\Octopath_Traveler\Config\WindowsNoEditor\` | [1](https://github.com/user-attachments/assets/4266e6df-c95b-4110-ae08-e705a3b2ed8c) |
 | [Psychonauts 2](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | Requires `-dx11` launch argument | [1](https://github.com/user-attachments/assets/f8a80f48-787d-47e4-8a35-801cb08342b7) |
 | [Redeemer Enhanced Edition](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/95b29b79-3ac2-44be-836c-8a182c3d3993) |
 | [Redout Enhanced Edition](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | Requires `-dx11` launch argument | [1](https://github.com/user-attachments/assets/ecd51629-9b3f-40ca-ac4e-48e8f9f11efb) |
