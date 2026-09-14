@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9
+|0.9.4
 
 |**Filename**
 |`dxgi.dll`
@@ -38,5 +38,5 @@ a|
 * Install OptiScaler in the folder `The Witcher 3\bin\x64_dx12`.
 
 |**Reported By**
-|san9
+|san9, TheRazerMD
 |=== 
