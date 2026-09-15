@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9.1
+|0.9.4
 
 |**Filename**
 |_Check below for methods_
@@ -31,7 +31,8 @@ a|
 |**Notes**
 a|
 * *HOW TO GET OPTISCALER WORKING WITH LUMA*  
-* Download **FF7 Remake Luma mod** - https://www.nexusmods.com/finalfantasy7remake/mods/1974[NexusMods link]  
+* Download **FF7 Remake Luma mod** - https://github.com/Filoppi/Luma-Framework/releases[Github link] - look for `Luma-Final_Fantasy_VII_Remake.zip` under Assets
+** or the old https://www.nexusmods.com/finalfantasy7remake/mods/1974[NexusMods link]  
 * Extract *FF7 Remake Luma mod* and *OptiScaler files* to the game exe folder
 
 ---
