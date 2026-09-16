@@ -8,11 +8,12 @@
 > _**`Click the blue game name to open its compatibility entry!`**_
 
 > [!NOTE]
-> For **Luma/Luma UE mods**, check [Luma Unreal Engine](#luma-unreal-engine) 
+> For games with **3rd party upscaler mod support**, please check [Upscaler mods support](#upscaler-mods-support)  
+> For **Luma UE mods**, please check [Luma Unreal Engine](#luma-unreal-engine)
 >   
-> For **compatibility with other mods** (Reshade, SpecialK), check [this entry](https://github.com/optiscaler/OptiScaler/wiki/Compatibility-with-other-mods-(Reshade,-SpecialK))
+> For **compatibility with other mods** (Reshade, SpecialK), please check [this entry](https://github.com/optiscaler/OptiScaler/wiki/Compatibility-with-other-mods-(Reshade,-SpecialK))
 >  
-> For **general FSR4 info**, check [FSR4 Compatibility List](FSR4-Compatibility-List)  
+> For **general FSR4 info**, please check [FSR4 Compatibility List](FSR4-Compatibility-List)  
 
 ## Editing the Compatibility list 
 When adding a game – please add _**game name**_, working or not working _**checkmark**_, _**inputs used**_, any _**note**_ regarding what you used, and a _**game screenshot**_ with the open Opti overlay (convert to jpeg to save bandwidth)  
@@ -196,13 +197,11 @@ TEMPLATE FOR NEW ENTRIES
 | Desordre | ✅ | DLSS |  | FSR is not detected | [1](https://github.com/user-attachments/assets/454fbfec-17f5-4b16-88c4-4e025bd7e789) |
 | Descenders Next | ✅ | DLSS |  | FSR3 inputs don't work. DX12 can't be forced. | [1](https://github.com/user-attachments/assets/796097e1-ad8e-4b32-bf74-40e76f29dbbe) |
 | Destroy All Humans! 2 – Reprobed | ✅ | DLSS, FSR2 | ✨ | Use DX12 | [1](https://github.com/user-attachments/assets/39dfb564-d239-4397-b0b8-cb892906227f) [2](https://github.com/user-attachments/assets/b80a5c33-7e62-40a3-a38e-79f7f9ee20cb) |
-| [Devil May Cry 5](Devil-May-Cry-5) | ✅ | DLSS |  | Requires REFramework PDUpscaler branch + PDPerfPlugin mod and carefully reading the [compatibility entry](https://github.com/optiscaler/OptiScaler/wiki/Devil-May-Cry-5) | [1](https://github.com/user-attachments/assets/c34be097-db8b-4dc8-bf3f-bc4e9fd57359) |
 | [Diablo II: Resurrected](Diablo-II-Resurrected) | ✅ | DLSS |  | Signed Opti builds seem to work fine as `winmm.dll` | [1](https://github.com/user-attachments/assets/01efa428-8f2f-45cc-8062-bf4211a8b94a) [2](https://github.com/user-attachments/assets/5c9f43a9-4bf3-4022-ac01-52af8854fd2e) |
 | [Diablo IV](Diablo-4) | ✅ | DLSS |  | Use DX12 |  |
 | Dinoblade | ✅ | FSR3.1, XeSS |  | DLSS inputs don't work. Requires [these UE tweaks](Unreal-Engine-Tweaks#enable-dlss--streamline--dlss-g) for DLSSG inputs. | [1](https://github.com/user-attachments/assets/68ff90c5-5695-4840-8495-760020ababe7) |
 | Directive 8020 | ✅ | DLSS, FSR3.1, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/cfd49f4b-9041-425b-a28e-df84dc77023c) [2](https://github.com/user-attachments/assets/b3c9b1ae-c59c-43d0-bf93-d087fcdd0954) [3](https://github.com/user-attachments/assets/62875458-4702-41ef-bef9-2e6f0d0fbbc8) |
 | [Directorate Novitiate Demo](Directorate-Novitiate) | ✅ | DLSS, FSR3.1, XeSS |  |  | [1](https://github.com/user-attachments/assets/246d68e8-cef7-42f7-aeef-27d10b69a403)
-| [Dishonored 2](Dishonored-2) | ✅ | DLSS |  | Requires Luma Framework mod and carefully reading the [compatibility entry](https://github.com/optiscaler/OptiScaler/wiki/Dishonored-2) | [1](https://github.com/user-attachments/assets/5e362326-8b54-4bfb-b430-f10843a49778) |
 | Dolmen | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/4df9f4af-fbac-4d2f-b366-26314ac25945) |
 | [Doom Eternal](DOOM-Eternal) | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/294e57e8-e0ee-4ee9-b624-400d539bff8f) [2](https://github.com/user-attachments/assets/13ab7236-8bb4-4569-a38f-ee79fd908ad0) |
 | [Doom: The Dark Ages](Doom-The-Dark-Ages) | ✅ | FSR3.1, XeSS |  |  | [1](https://github.com/user-attachments/assets/8bceb495-1187-465b-aad3-f81e8a390354) |
@@ -224,7 +223,6 @@ TEMPLATE FOR NEW ENTRIES
 | Echoes of Yi: Samsara | ✅ | DLSS |  | Create a shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/92331d66-75bb-44cb-80ef-352f81a90f64) |
 | [Echo Point Nova](Echo-Point-Nova) | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/2ba7e57b-e2d3-4321-a6bb-10b9a5877f4c) [2](https://github.com/user-attachments/assets/4ff9edfb-6c1b-449e-b3dd-72d1bcd6629d) |
 | Edge of Eternity | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/c0059e05-f134-46af-8b85-aa00234ca702) |
-| [Elden Ring](Elden-Ring-(ERSS‐FG)) | ✅ | FSR3.1, XeSS |  | Use ERSS-FG mod as basis for Upscaling and FG. | [1](https://github.com/user-attachments/assets/a8147540-e90a-4a32-97fb-40e31c8e6b55) [2](https://github.com/user-attachments/assets/d717906a-36a4-4155-8aa5-411267c7586a) |
 | Emissary Zero | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/81fce4e9-9248-4833-9bb0-4e4a7cd86d9b) |
 | Empire of the Ants| ✅ |  DLSS |  | Copy files into `Empire of the Ants\` `Empire\` `Binaries\` `Win64\` | [1](https://github.com/user-attachments/assets/9204d23d-c9a1-4b1a-a9f7-53d4350f08e9) |
 | Empyreal | ✅ | FSR3, XeSS |  |  | [1](https://github.com/user-attachments/assets/2ded9213-b865-484b-b7f2-7df797f2991f) |
@@ -257,7 +255,6 @@ TEMPLATE FOR NEW ENTRIES
 | Ferocious | ✅ | DLSS |  | Unity DX11 game | [1](https://github.com/user-attachments/assets/5e59c941-bf61-4dfa-840f-849ad12f02d0) [2](https://github.com/user-attachments/assets/d43b681b-5512-453b-ad09-ff4c3b23b519) |
 | Fight or Flight | ✅ | DLSS, FSR2, XeSS |  | APIs can be switched between DX11 and DX12 in the game settings. Set HUDFix limit to 2 for OptiFG. | [1](https://github.com/user-attachments/assets/f6715c2b-af2e-4bf0-92c1-c51190a046e5) |
 | [FINAL FANTASY VII REBIRTH](FINAL-FANTASY-VII-REBIRTH) | ✅ | DLSS, FSR3.1 | ✨ | Use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) for AMD/Intel to avoid any extra spoofing performance overhead or stutters | [1](https://github.com/user-attachments/assets/d4e0a57a-4f7d-48ba-ab07-5183006d8fea) [2](https://github.com/user-attachments/assets/c83476c9-cf54-4f8e-a2d5-fd01b48e6fd4) |
-| [FINAL FANTASY VII REMAKE INTERGRADE](FINAL-FANTASY-VII-REMAKE-INTERGRADE) | ✅ | DLSS |  | Requires FF7 Remake Luma mod, requires running the game in DX11 mode - add `-dx11` launch command | [1](https://github.com/user-attachments/assets/3daaff9d-a3d5-4edb-ae65-dd215c0c459f) |
 | [FINAL FANTASY XIV: Dawntrail](Final-Fantasy-XIV-Dawntrail) | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/86f03747-3a4c-4660-a464-1b9d408034f8) [2](https://github.com/user-attachments/assets/cfb4f0cd-03aa-4bf1-b09c-4b4fd857b188) |
 | [FINAL FANTASY XVI](FINAL-FANTASY-XVI) | ✅ | DLSS, FSR3.1, XeSS |  | Might require enabling [Non-Linear PQ Input](#Image-Quality) for better image quality with FSR4. | [1](https://github.com/user-attachments/assets/63cac11e-8732-4266-a61f-882ce58cb0e0) [2](https://github.com/user-attachments/assets/49242536-5ac1-4fba-9496-99993d382e5b) [3](https://github.com/user-attachments/assets/7accee22-4603-4429-b2ed-3e2ce4395ce4) [4](https://github.com/user-attachments/assets/4530911f-7c29-4f10-9e0a-e4b79fe69325) |
 | Finnish Cottage Simulator | ✅ | DLSS, FSR3.1, XeSS |  | FSR3.1 crashes without [Unreal Engine Tweaks](Unreal-Engine-Tweaks). Engine.ini must be created and also made read-only. use Non-Linear sRGB to fix flashing gfx with FSR4. | [1](https://github.com/user-attachments/assets/536337a6-847e-45c3-ae7c-b742b6b5d120) |
@@ -304,7 +301,7 @@ TEMPLATE FOR NEW ENTRIES
 | Grid Legends | ✅ | XeSS |  | May need to force disable TAA if image looks blurry. Refer to the [PCGW entry](https://www.pcgamingwiki.com/wiki/GRID_Legends#Anti-aliasing_.28AA.29) | [1](https://github.com/user-attachments/assets/cc2fe998-4b22-478e-892d-09cda8c26c62) [2](https://github.com/user-attachments/assets/150e00ba-0968-41af-926f-61f1585d06d2) | 
 | Gripper | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/1e39b1c6-25ca-4759-a3f5-938709ab0069) |
 | Grounded 2 | ✅ | DLSS, FSR3.1 | ✨ |  | [1](https://github.com/user-attachments/assets/bf573bc4-d5e6-40e6-bdf1-c785c3e732fb) [2](https://github.com/user-attachments/assets/2c368bf5-2ff0-4e12-b93b-84e8d4dca03c) |
-| [Guardians of the Galaxy](Guardians-of-the-Galaxy) | ✅ | DLSS |  | **Yes** to DLSS inputs and set Dxgi=false under [Spoofing] – critical for proper performance | [1](https://github.com/user-attachments/assets/2b5620bc-7a85-442c-ac68-7c6075fdbdec) |
+| [Guardians of the Galaxy](Guardians-of-the-Galaxy) | ✅ | DLSS |  | Set Dxgi=false under [Spoofing] – critical for proper performance | [1](https://github.com/user-attachments/assets/2b5620bc-7a85-442c-ac68-7c6075fdbdec) |
 | Gungrave G.O.R.E | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/19341cb7-2155-467b-82c7-f83f5f630c73) |
 | Gun Jam | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/abc80f9e-16bb-44ee-9309-6bd9b33410bd) |
 | GYLT | ✅ | FSR2 |  |  | [1](https://github.com/user-attachments/assets/55f3d192-d8a1-4e13-b8fc-57dc2f7849c4) |
@@ -406,7 +403,6 @@ TEMPLATE FOR NEW ENTRIES
 | Menace | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/f560e5a0-70c3-456f-90d0-20bc3ba29c86) | 
 | METAL EDEN | ✅ | DLSS, FSR3.1, XeSS | ✨ | FSR3.1 inputs require Engine.ini commands from [Wiki link](Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) | [1](https://github.com/user-attachments/assets/9fb00197-1aba-4b7f-825e-2cbac4c38b1e) [2](https://github.com/user-attachments/assets/8739fd12-fb82-47d9-87f7-adc9b825a2b6) [3](https://github.com/user-attachments/assets/c5e46ea3-77b0-4c5c-b879-8e5d58ec5951) | 
 | [METAL GEAR SOLID DELTA: SNAKE EATER](Metal-Gear-Solid-%CE%94-Snake-Eater) | ✅ | DLSS | ✨ | Be aware that the DLSS presets Quality (75%) and Balanced (67%) use higher internal resolutions than expected. Check OptiPatcher to see how to force FG, albeit it might not be implemented yet with reason, as it crashes at certain scenes. | [1](https://github.com/user-attachments/assets/f4c218e6-74f9-448e-8db8-2f9040e538ec) |
-| [Metaphor: ReFantazio](Metaphor-ReFantazio) | ✅ | DLSS |  | Check the compatibility entry for info. | [1](https://github.com/user-attachments/assets/9d727263-6705-4428-b4a4-12b5ae40b3e1) | 
 [Metro Exodus: Enhanced Edition](Metro-Exodus-Enhanced-Edition) | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/39b319ea-ed5a-440d-baf9-b01f549cb3f1) [2](https://github.com/user-attachments/assets/893c0d1c-329d-4733-aca8-15abc02475fe) [3](https://github.com/user-attachments/assets/caaf69a3-8cc7-439d-afc5-13e8b2fe23f6) |
 | [Microsoft Flight Simulator 2020](Microsoft-Flight-Simulator-2020) | ✅ | DLSS |  |  |
 | Microsoft Flight Simulator 2024 | ✅ | DLSS |  | If crashing on certain screen openings/pop-outs, try setting `OverlayMenu=false` in **OptiScaler.ini**  | [1](https://github.com/user-attachments/assets/0b87c97a-a21a-4b3f-b5ed-c6d618d6b02c) |
@@ -465,7 +461,6 @@ TEMPLATE FOR NEW ENTRIES
 | [PAYDAY 3](PAYDAY-3) | ✅ | DLSS, FSR3, XeSS |  | FSR3 inputs crash by default, click on the game's name for the solution and other details. | [1](https://github.com/user-attachments/assets/82238864-43c9-4c89-8cc7-0e4d3690d210) |
 | PC Building Simulator 2 | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/840f998b-ddfd-4508-979c-4fd5d13f8876) [2](https://github.com/user-attachments/assets/eee30251-87fa-4c2d-8c1c-9501f0d914b2) |
 | Perceptum Playtest | ✅ | DLSS, FSR3.1/4 |  |  | [1](https://github.com/user-attachments/assets/810de291-e79e-4bac-9c5f-4c2a7ca73d3b) |
-| [Persona 5 Royal](Persona-5-Royal) | ✅ | DLSS |  | Click on the game's name for the detailed entry. | [1](https://github.com/user-attachments/assets/f047bf84-7eb1-4cdf-a660-9234e5f0d847) [2](https://github.com/user-attachments/assets/37c3a52e-52dd-4412-91b6-6c2d642a9b21)
 | Pizzapocalypse | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/ac592156-cf50-416b-b3ca-ce8cda344ccb) |
 | Planet Coaster 2 | ✅ | DLSS |  | FSR3 inputs don't work, use DLSS. | [1](https://github.com/user-attachments/assets/35faca8b-d833-4204-a876-b72dea8c6a40) |
 | POLYARIS Demo | ✅ | FSR3.1/4 |  | DLSS and DLSSG inputs don't work. FSR 3.1 FG input crashes on 0.9.1, use a different version. | [1](https://github.com/user-attachments/assets/5693f2ea-48a9-45d8-a8cd-bf711f377da5) |
@@ -473,7 +468,6 @@ TEMPLATE FOR NEW ENTRIES
 | [Portal: Prelude RTX](Portal-Prelude-RTX) | ✅ | DLSS, XeSS |  |  |  |
 | [POSTAL 4: No Regerts](POSTAL-4-No-Regerts) | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/0ed21fca-fca3-4402-a8c8-7530c8e598b0) |
 | [PRAGMATA](PRAGMATA) | ✅ | DLSS, FSR3.1 |  | Requires [REFramework](https://github.com/praydog/REFramework-nightly/releases/latest) to work. Click on the game's name for the detailed entry. SL Spoof already unlocks everything DLSS/DLSSG related | [1](https://github.com/user-attachments/assets/5ae1b530-5efb-4c1a-bdb6-05dce0d5d02b) |
-| [Prey (2017)](Prey-Luma-Remastered-mod) | ✅ | DLSS |  | Requires Prey Luma Remastered mod and carefully reading the [compatibility entry](Prey-Luma-Remastered-mod) | [1](https://github.com/user-attachments/assets/fdcff634-eca6-4152-80e9-0d80b1d0d48a) [2](https://github.com/user-attachments/assets/b23c6598-44bd-4810-862d-424c73694e5b) |
 | Project Borealis: Prologue | ✅ | DLSS, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/56f0f846-8b06-4ef3-874a-ce85f7ecc4d6) |
 | Project Songbird Teaser: Faceless | ✅ | DLSS |  | Enable dynamic resolution scaling in-game for DLSS inputs. FSR inputs don't work. | [1](https://github.com/user-attachments/assets/d188576a-d224-4927-bf90-fd1bfd349290) |
 | Project: Station Demo | ✅ | DLSS |  | Use `-force-d3d12` launch option. FSR3 inputs don't work. Enabling `Allow Async` using FSR FG output crashes the game, and XeFG output doesn't work. | [1](https://github.com/user-attachments/assets/92910c8a-43df-4207-afc6-1849ef763c4a) |
@@ -482,7 +476,6 @@ TEMPLATE FOR NEW ENTRIES
 | Psalm 2 | ✅ | DLSS |  | FSR inputs don't work. DX12 cannot be forced. | [1](https://github.com/user-attachments/assets/3b93ac47-92c0-4a0c-bea9-c803df77fb49) |
 | Psycho Fear | ✅ | DLSS |  | Use Non-Linear sRGB Input to fix screen flicker with FSR4. | [1](https://github.com/user-attachments/assets/a4c50666-d12c-4bd7-80f5-9f04f6bc3784) |
 | Pumpkin Jack | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/e5bd1376-feac-4bea-b9da-165794efeaad) |
-| [Quantum Break](Quantum-Break) | ✅ | DLSS |  | Requires Luma mod, click the game name to open the compatibility entry | [1](https://github.com/user-attachments/assets/bcaf5957-0236-49b8-9f25-73e3b6ec8272) |
 | [Quarantine Zone: The Last Check](Quarantine-Zone-The-Last-Check) | ✅ | DLSS, FSR3.1, XeSS | ✨ | Use Non-Linear Color Space to fix sky effects like raining with FSR4. | [1](https://github.com/user-attachments/assets/cb597e81-c955-444c-8d86-3f58046fb097) [2](https://github.com/user-attachments/assets/04e844c6-ae0c-4d09-bcfe-08eeaf2eea69) [3](https://github.com/user-attachments/assets/0a765d9d-0756-4507-8844-25c06a2a4ae2) |
 | Q.U.B.E. 10th Anniversary | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/4e467b99-7e4e-4f1d-8958-dc48196ceb80) |
 | Raji: An Ancient Epic | ✅ | DLSS |  | Use DLSS, FSR input isn’t detected. | [1](https://github.com/user-attachments/assets/34f4278f-8a82-454d-9cfe-ee59d4bb72b6) |
@@ -497,11 +490,6 @@ TEMPLATE FOR NEW ENTRIES
 | Redout: Space Assault | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/2c390fe6-f8e3-416c-9e45-12b654c70ca8) |
 | [Redout 2](Redout-2) | ✅ | XeSS |  | Game has XeSS only. Black block artifacts on right side of screen in cutscenes and some levels | [1](https://github.com/user-attachments/assets/3c16a864-577c-4cfa-b485-8d7e8edfcb6c) |
 | Remnant II | ✅ | DLSS, FSR3, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/76d067ce-0093-44f0-bdfa-17aa3dd4846f) | 
-| [Resident Evil 2 (2019)](Resident-Evil-2-(2019)) | ✅ | DLSS, XeSS |  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-2-(2019)) | [1](https://github.com/user-attachments/assets/981a794b-ce09-4319-be7c-803252ca451c) [2](https://github.com/user-attachments/assets/380668f2-32b4-4864-86f6-a7c09c8c8630) [3](https://github.com/user-attachments/assets/94e3a15b-0b7c-46cc-8b2a-fdb84bdcdfa2) [4](https://github.com/user-attachments/assets/96d96f8b-7e0d-44a3-aae2-7c412ac3df3c) | 
-| [Resident Evil 3 (2020)](Resident-Evil-3-(2020)) | ✅ | DLSS, XeSS |  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-3-(2020)) | [1](https://github.com/user-attachments/assets/ef737b59-b018-4eaf-a59d-970021b52cfe) |
-| [Resident Evil 4 (2023)](Resident-Evil-4-(2023)) | ✅ | DLSS, XeSS |  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-4-(2023)) | [1](https://github.com/user-attachments/assets/4dcdb34e-d85d-4eed-90c1-434a4e4a06e1) [2](https://github.com/user-attachments/assets/bc2f0109-7f5a-4b0e-8a15-7845c3ace7d5) |
-| [Resident Evil 7 Biohazard](Resident-Evil-7-Biohazard) | ✅ | DLSS, XeSS |  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-7-Biohazard) | [1](https://github.com/user-attachments/assets/534e9f9f-209d-4e60-bc10-9298df0c8757) |
-| [Resident Evil 8 Village](Resident-Evil-8-Village) | ✅ | DLSS, XeSS |  | FSR4 💀 is unusable on Windows (black screen), but other upscalers work. Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-8-Village). |
 | [Resident Evil 9 Requiem](Resident-Evil-9-Requiem) | ✅ | DLSS, FSR3.1/4 |  | Requires REFramework, check [Wiki](Resident-Evil-9-Requiem) | [1](https://github.com/user-attachments/assets/93e38e3b-a83b-4dbb-8919-f2c8d432a9c8) [2](https://github.com/user-attachments/assets/ae93bfb7-635f-4e09-8ae4-817390530a40) |
 | [Returnal](Returnal) | ✅ | DLSS, XeSS |  | Non-Linear sRGB Input seems to work best for FSR4. | [1](https://github.com/user-attachments/assets/1e98d7f9-f181-4e26-b4ba-5dab62591533) |
 | [Revenge of the Savage Planet](Revenge-of-the-Savage-Planet) | ✅ | DLSS, FSR3.1, XeSS | ✨ | FSR Inputs require [FSR3.1 inputs crash fix](Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) | [1](https://github.com/user-attachments/assets/fc816f64-856d-463f-8316-ee31cfd38790) [2](https://github.com/user-attachments/assets/34bda421-0cc6-455a-92da-c6807a45d33a) [3](https://github.com/user-attachments/assets/21793c66-0479-472f-8e6a-aa26c87c9823) [4](https://github.com/user-attachments/assets/ffe8ba67-4f0a-42cc-b82e-020ec9e2f84c) |
@@ -531,7 +519,6 @@ TEMPLATE FOR NEW ENTRIES
 | [Scorn](Scorn) | ✅ | FSR2 |  | Linux: RDNA3 with FSR4 + FG |[1](https://github.com/user-attachments/assets/2549e4f1-afec-4ff5-be99-1ab90e389727) <br>🐧[1](https://github.com/user-attachments/assets/19fd883a-1ba1-4ef6-a550-39437a0463d2) |
 | SCP: Secret Files | ✅ | DLSS |  | Create shortcut with -dx12 launch parameter, FSR2 input crashes when selected, DX11 mode has low performance and severe shimmer. | [1](https://github.com/user-attachments/assets/0d34f123-744c-4b37-8fad-8a663dabbb2c) |
 | Season: A Letter to the Future | ✅ | DLSS |  | Launch with -dx12 parameter | [1](https://github.com/user-attachments/assets/be754126-b90d-4a19-bd71-4df6519ea672) |
-| [Sekiro: Shadows Die Twice](SekiroTSR) | ✅ | DLSS |  | Requires using SekiroTSR mod as basis for DLSS inputs | [1](https://github.com/user-attachments/assets/a3b668d9-d33f-4c77-acbe-6211d18d85ab) [2](https://github.com/user-attachments/assets/b825b6ff-f54c-4d50-b0a7-901d5bbba20e) |
 | Sengoku Dynasty | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/6d055151-a0c4-4eb3-93e3-b337e8127895) | 
 | [Senua’s Saga: Hellblade II](Senua's-Saga-Hellblade-II) | ✅ | DLSS, FSR3, XeSS | ✨ | Use [Nukem’s](Nukem's-dlssg‐to‐fsr3) for less crashing. Spoofing to Nvidia causes some minor shadow errors that would not occur otherwise - use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) to unlock DLSS(FG) without spoofing. | [1](https://github.com/user-attachments/assets/033aeb83-4602-4a52-855a-2cc3d8a7f544) [2](https://github.com/user-attachments/assets/36ed1ab1-d916-44f3-af52-d3b03fb9f6af) <br>🐧[1](https://github.com/user-attachments/assets/0881d387-5e70-4aa2-80b5-1ac6866858c1) |
 | Severed Steel | ✅ | DLSS, FSR2 | ✨ | Run DX12 (With RTX) version | [1](https://github.com/user-attachments/assets/deec1a85-d98d-4f6a-8982-efc89cf51cea) [2](https://github.com/user-attachments/assets/b7552c3f-25b9-47ef-8aef-975115cf03df) | 
@@ -649,8 +636,8 @@ TEMPLATE FOR NEW ENTRIES
 | [The Talos Principle 2](The-Talos-Principle-2) | ✅ | DLSS, FSR3, XeSS | ✨ | Use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) for unlocking DLSS inputs, to avoid the spoofing artifacts | [1](https://github.com/user-attachments/assets/f7a47496-175b-4390-bcae-ddccaaf2f1f1) |
 | [The Thaumaturge](The-Thaumaturge) | ✅ | DLSS, FSR3, XeSS | ✨ | FSR3 inputs require [FSR3 UE Tweaks](Unreal-Engine-Tweaks#when-using-fsr3-inputs-and-the-game-is-crashing) to stop crashing. Requires Non-Linear sRGB Input to fix flickering screen during dialogue with FSR4. | [1](https://github.com/user-attachments/assets/19cdd10a-25d0-436d-8bfd-58420591fd33) [2](https://github.com/user-attachments/assets/2da3fdf6-e1b7-445a-8c1c-670d8b526b3f) [3](https://github.com/user-attachments/assets/c003923c-6f20-4f4a-a5d9-9221e2528934) [4](https://github.com/user-attachments/assets/63755dcf-3ffc-46b4-9542-2e11808bf132) |
 | [The Witcher 3: Wild Hunt](The-Witcher-3-Wild-Hunt) | ✅ | DLSS, XeSS |  |  | [1](https://github.com/user-attachments/assets/8170ef86-3875-491d-99f2-6f5db80cda2b) [2](https://github.com/user-attachments/assets/2a1c8500-44ef-4c6e-bdcc-b9f2664224fa) <br>🐧[1](https://github.com/user-attachments/assets/743500cd-3b92-4d3d-be8d-79415d53cf78) |
-| Thief's Shelter | ✅ | DLSS |  | Unity  ** DX11** game | [1](https://github.com/user-attachments/assets/6e1bb9c0-605c-4b9b-a4f0-5bfb8d78327c) |
-| [Thymesia](Thymesia) | ✅ | FSR |  |  | [1](https://github.com/user-attachments/assets/0e8ded5b-a3ea-450e-8140-d5abfb0351fe) |
+| Thief's Shelter | ✅ | DLSS |  | Unity  **DX11** game | [1](https://github.com/user-attachments/assets/6e1bb9c0-605c-4b9b-a4f0-5bfb8d78327c) |
+| [Thymesia](Thymesia) | ✅ | FSR2 |  |  | [1](https://github.com/user-attachments/assets/0e8ded5b-a3ea-450e-8140-d5abfb0351fe) |
 | Time Breaker | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/802739e0-a700-4c9f-9eef-5e9555c151bc) |
 | [Tiny Tina’s Wonderlands](Tiny-Tinas-Wonderlands) | ✅ | FSR2 |  |  | 🐧[1](https://github.com/user-attachments/assets/b4d40542-00b7-4542-a0ec-a5bfc5c65104) |
 | Titan Station | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/c25a8c87-ad7b-4c46-b9b9-13d921b8844e) |
@@ -721,6 +708,46 @@ TEMPLATE FOR NEW ENTRIES
 | Zoochosis | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/6d1c9ade-c178-4879-979f-28c10cbffd60) |
 | Zouhri: The Cursed Blood Demo | ✅ | DLSS, FSR3.1/4 |  | Game has streamline files but no DLSS FG. | [1](https://github.com/user-attachments/assets/0947e65c-2bb2-436d-987c-067d6f9e2f66) | 
 
+---
+---
+---
+
+## Upscaler mods support
+
+Separate compatibility table for tested games that received **3rd party upscaler mods** which added support for **DLSS/FSR/XeSS**.
+* _In short, these games don't natively support upscalers and rely on mods._
+
+>[!NOTE]
+> _**It's important to check the compatibility entries as it mentions additional requirements per every tested game** as well as the **RECOMMENDED install method**_ 
+
+
+<!--
+TEMPLATE FOR NEW ENTRIES
+| GAME NAME | ✔️/❌ | ✅/⛔ | DLSS/FSR2/XeSS |  | Notes go here | [#](url) |
+-->
+
+| Game | Compatibility | Upscaler <br>Inputs | Notes  | Images | 
+| ---- | :-----------: | :-----------------: | ------ | :----: |
+| [Devil May Cry 5](Devil-May-Cry-5) | ✅ | DLSS |  | Requires REFramework PDUpscaler branch mod + PDPerfPlugin mod and carefully reading the [compatibility entry](https://github.com/optiscaler/OptiScaler/wiki/Devil-May-Cry-5) | [1](https://github.com/user-attachments/assets/c34be097-db8b-4dc8-bf3f-bc4e9fd57359) |
+| [Dishonored 2](Dishonored-2) | ✅ | DLSS |  | Requires Luma Framework mod and carefully reading the [compatibility entry](https://github.com/optiscaler/OptiScaler/wiki/Dishonored-2) | [1](https://github.com/user-attachments/assets/5e362326-8b54-4bfb-b430-f10843a49778) |
+| [Elden Ring](Elden-Ring-(ERSS‐FG)) | ✅ | FSR3.1, XeSS |  | Use ERSS-FG mod as basis for Upscaling and FG. | [1](https://github.com/user-attachments/assets/a8147540-e90a-4a32-97fb-40e31c8e6b55) [2](https://github.com/user-attachments/assets/d717906a-36a4-4155-8aa5-411267c7586a) |
+| [FINAL FANTASY VII REMAKE INTERGRADE](FINAL-FANTASY-VII-REMAKE-INTERGRADE) | ✅ | DLSS |  | Requires FF7 Remake Luma mod, requires running the game in DX11 mode - add `-dx11` launch command | [1](https://github.com/user-attachments/assets/3daaff9d-a3d5-4edb-ae65-dd215c0c459f) |
+| [Metaphor: ReFantazio](Metaphor-ReFantazio) | ✅ | DLSS |  | Requires Luma mod, check the compatibility entry for info | [1](https://github.com/user-attachments/assets/9d727263-6705-4428-b4a4-12b5ae40b3e1) |
+| [Persona 5 Royal](Persona-5-Royal) | ✅ | DLSS |  | Requires Luma mod, check the compatibility entry for info | [1](https://github.com/user-attachments/assets/f047bf84-7eb1-4cdf-a660-9234e5f0d847) [2](https://github.com/user-attachments/assets/37c3a52e-52dd-4412-91b6-6c2d642a9b21) |
+| [Prey (2017)](Prey-Luma-Remastered-mod) | ✅ | DLSS |  | Requires Prey Luma Remastered mod and carefully reading the [compatibility entry](Prey-Luma-Remastered-mod) | [1](https://github.com/user-attachments/assets/fdcff634-eca6-4152-80e9-0d80b1d0d48a) [2](https://github.com/user-attachments/assets/b23c6598-44bd-4810-862d-424c73694e5b) |
+| [Quantum Break](Quantum-Break) | ✅ | DLSS |  | Requires Luma mod, click the game name to open the compatibility entry | [1](https://github.com/user-attachments/assets/bcaf5957-0236-49b8-9f25-73e3b6ec8272) |
+| [Resident Evil 2 (2019)](Resident-Evil-2-(2019)) | ✅ | DLSS, XeSS |  | Requires REFramework mod (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-2-(2019)) | [1](https://github.com/user-attachments/assets/981a794b-ce09-4319-be7c-803252ca451c) [2](https://github.com/user-attachments/assets/380668f2-32b4-4864-86f6-a7c09c8c8630) [3](https://github.com/user-attachments/assets/94e3a15b-0b7c-46cc-8b2a-fdb84bdcdfa2) [4](https://github.com/user-attachments/assets/96d96f8b-7e0d-44a3-aae2-7c412ac3df3c) | 
+| [Resident Evil 3 (2020)](Resident-Evil-3-(2020)) | ✅ | DLSS, XeSS |  | Requires REFramework mod (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-3-(2020)) | [1](https://github.com/user-attachments/assets/ef737b59-b018-4eaf-a59d-970021b52cfe) |
+| [Resident Evil 4 (2023)](Resident-Evil-4-(2023)) | ✅ | DLSS, XeSS |  | Requires REFramework mod (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-4-(2023)) | [1](https://github.com/user-attachments/assets/4dcdb34e-d85d-4eed-90c1-434a4e4a06e1) [2](https://github.com/user-attachments/assets/bc2f0109-7f5a-4b0e-8a15-7845c3ace7d5) |
+| [Resident Evil 7 Biohazard](Resident-Evil-7-Biohazard) | ✅ | DLSS, XeSS |  | Requires REFramework mod (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-7-Biohazard) | [1](https://github.com/user-attachments/assets/534e9f9f-209d-4e60-bc10-9298df0c8757) |
+| [Resident Evil 8 Village](Resident-Evil-8-Village) | ✅ | DLSS, XeSS |  | FSR4 💀 is unusable on Windows (black screen), but other upscalers work. Requires REFramework mod (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-8-Village). |
+| [Sekiro: Shadows Die Twice](SekiroTSR) | ✅ | DLSS |  | Requires using SekiroTSR mod as basis for DLSS inputs | [1](https://github.com/user-attachments/assets/a3b668d9-d33f-4c77-acbe-6211d18d85ab) [2](https://github.com/user-attachments/assets/b825b6ff-f54c-4d50-b0a7-901d5bbba20e) |
+
+
+
+
+---
+---
 ---
 
 ## Luma Unreal Engine
