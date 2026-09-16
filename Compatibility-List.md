@@ -43,7 +43,7 @@ TEMPLATE FOR NEW ENTRIES
 
 | Game | Compatibility | Upscaler <br>Inputs | OptiPatcher <br>Support | Notes | Images | 
 | ---- | :-----------: | :-----------------: | :------------------------------------------------------------------: | ----- | :----: |
-| [007 First Light](007-First-Light) | ✅ | DLSS |  | FSR3.1 inputs not supported, check compat entry for more info | [1](https://github.com/user-attachments/assets/ba83a9cf-c23c-4bd4-a409-1c4c2a7c7ab8) |
+| [007 First Light](007-First-Light) | ✅ | DLSS, FSR3.1/4 |  | FSR3.1 inputs are now supported with PT update, check compat entry for more info | [1](https://github.com/user-attachments/assets/ba83a9cf-c23c-4bd4-a409-1c4c2a7c7ab8) [2](https://github.com/user-attachments/assets/c81207df-8647-482a-a917-3a2928355cad) |
 | 1666: Amsterdam | ✅ | DLSS, FSR3.1/4, XeSS | ✨ | Using FSR4 through XeSS or DLSS inputs requires enabling `Non-Linear Color Space` to avoid black screens and flickering. | [1](https://github.com/user-attachments/assets/228077bc-e372-4642-bb06-5a61a19f2971) [2](https://github.com/user-attachments/assets/b420b796-7526-4e4c-986d-232285ae8d72) [3](https://github.com/user-attachments/assets/f4110d2c-814c-4ce1-ad4a-c20dd3e71cdb) |
 | [171](171) | ✅ | DLSS, FSR3 | ✨ |  |  |
 | [7 Days To Die](7-Days-to-Die) | ✅ | DLSS |  | Make sure **EAC** is disabled. | [1](https://github.com/user-attachments/assets/da4e6e92-cb3b-47cb-b6fd-ffd0748ee0f5), [2](https://github.com/user-attachments/assets/c3e6435d-2aa0-4295-abe6-e376618a467c), [3](https://github.com/user-attachments/assets/15136419-14f1-4b1f-8d14-09b55e63380f) <br>🐧[1](https://github.com/user-attachments/assets/40f725dc-81e2-472b-96ae-821fc7c32384) |
