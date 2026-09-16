@@ -23,6 +23,7 @@ a|
 * Game feeds low health effects to the HUDless which stops FG from working. Go to `Options` -> `Accessibility` -> `Motion Sickness` and disable `Fullscreen Effects`.
 
 ---
+*Due to spaghetti codebase, below sl.common trick may be required for every scenario if the game is crashing on boot*
 
 *To use XeFG on Nvidia:*
 
