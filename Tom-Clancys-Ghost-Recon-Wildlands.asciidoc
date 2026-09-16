@@ -31,7 +31,7 @@ a|
 ---
 
 * *HOW TO GET OPTISCALER WORKING WITH THE MOD*  
-* Download **DLSS mod** - https://www.nexusmods.com/assassinscreedorigins/mods/339[NexusMods link]  
+* Download **DLSS mod** - https://www.nexusmods.com/ghostreconwildlands/mods/119[NexusMods link]  
 * Extract *DLSS mod* and *OptiScaler files* to the game exe folder
 
 ---
