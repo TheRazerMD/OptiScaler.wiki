@@ -26,7 +26,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **698**  
+> :muscle: **Working** — **701**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **196**  
@@ -35,7 +35,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 13 September 2026_
+> _Last updated – 16 September 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -728,9 +728,11 @@ TEMPLATE FOR NEW ENTRIES
 
 | Game | Compatibility | Upscaler <br>Inputs | Notes  | Images | 
 | ---- | :-----------: | :-----------------: | ------ | :----: |
+| [Assassin's Creed Origins](Assassins-Creed-Origins) | ✅ | DLSS |  | Requires using a 3rd party mod and carefully reading the compatibility entry | [1](https://github.com/user-attachments/assets/86e27236-082f-41fc-aa9d-40070034a4b4) [2](https://github.com/user-attachments/assets/74ae2be2-da7e-4d43-ba3f-a6e5963ec1ca) |
 | [Devil May Cry 5](Devil-May-Cry-5) | ✅ | DLSS |  | Requires REFramework PDUpscaler branch mod + PDPerfPlugin mod and carefully reading the [compatibility entry](https://github.com/optiscaler/OptiScaler/wiki/Devil-May-Cry-5) | [1](https://github.com/user-attachments/assets/c34be097-db8b-4dc8-bf3f-bc4e9fd57359) |
 | [Dishonored 2](Dishonored-2) | ✅ | DLSS |  | Requires Luma Framework mod and carefully reading the [compatibility entry](https://github.com/optiscaler/OptiScaler/wiki/Dishonored-2) | [1](https://github.com/user-attachments/assets/5e362326-8b54-4bfb-b430-f10843a49778) |
 | [Elden Ring](Elden-Ring-(ERSS‐FG)) | ✅ | FSR3.1, XeSS |  | Use ERSS-FG mod as basis for Upscaling and FG. | [1](https://github.com/user-attachments/assets/a8147540-e90a-4a32-97fb-40e31c8e6b55) [2](https://github.com/user-attachments/assets/d717906a-36a4-4155-8aa5-411267c7586a) |
+| [Far Cry 5](Far-Cry-5) | ✅ | DLSS |  | Requires Luma Framework mod and carefully reading the compatibility entry | [1](https://github.com/user-attachments/assets/57ec637b-cc54-422e-bff0-7c343b830d3c) [2](https://github.com/user-attachments/assets/c3b2d4f6-2b5a-45de-b894-a7e52e339a05) |
 | [FINAL FANTASY VII REMAKE INTERGRADE](FINAL-FANTASY-VII-REMAKE-INTERGRADE) | ✅ | DLSS |  | Requires FF7 Remake Luma mod, requires running the game in DX11 mode - add `-dx11` launch command | [1](https://github.com/user-attachments/assets/3daaff9d-a3d5-4edb-ae65-dd215c0c459f) |
 | [Metaphor: ReFantazio](Metaphor-ReFantazio) | ✅ | DLSS |  | Requires Luma mod, check the compatibility entry for info | [1](https://github.com/user-attachments/assets/9d727263-6705-4428-b4a4-12b5ae40b3e1) |
 | [Persona 5 Royal](Persona-5-Royal) | ✅ | DLSS |  | Requires Luma mod, check the compatibility entry for info | [1](https://github.com/user-attachments/assets/f047bf84-7eb1-4cdf-a660-9234e5f0d847) [2](https://github.com/user-attachments/assets/37c3a52e-52dd-4412-91b6-6c2d642a9b21) |
@@ -742,9 +744,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Resident Evil 7 Biohazard](Resident-Evil-7-Biohazard) | ✅ | DLSS, XeSS |  | Requires REFramework mod (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-7-Biohazard) | [1](https://github.com/user-attachments/assets/534e9f9f-209d-4e60-bc10-9298df0c8757) |
 | [Resident Evil 8 Village](Resident-Evil-8-Village) | ✅ | DLSS, XeSS |  | FSR4 💀 is unusable on Windows (black screen), but other upscalers work. Requires REFramework mod (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-8-Village). |
 | [Sekiro: Shadows Die Twice](SekiroTSR) | ✅ | DLSS |  | Requires using SekiroTSR mod as basis for DLSS inputs | [1](https://github.com/user-attachments/assets/a3b668d9-d33f-4c77-acbe-6211d18d85ab) [2](https://github.com/user-attachments/assets/b825b6ff-f54c-4d50-b0a7-901d5bbba20e) |
-
-
-
+| [Tom Clancy's Ghost Recon Wildlands](Tom-Clancys-Ghost-Recon-Wildlands) | ✅ | DLSS |  | Requires using a 3rd party mod and carefully reading the compatibility entry | [1](https://github.com/user-attachments/assets/46e8cfb0-6fbb-4130-927f-510c1af5b922) [2](https://github.com/user-attachments/assets/f2f8e293-a4fe-48fa-80c2-0a0f619ed6b7) |
 
 ---
 ---
