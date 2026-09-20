@@ -38,8 +38,9 @@ a|
 
 |**Notes**
 a|
-* Unlike other Capcom games, REFramework *isn't required* to load OptiScaler.
-** Also unlike them, spoofing *is required* to expose *DLSS inputs* on AMD/Intel (set `Dxgi=auto` in `OptiScaler.ini`, fakenvapi also required).
+* Unlike other Capcom games, REFramework *isn't required* to load OptiScaler
+** REF may be required if the game crashes in the splash screen, right after "Loading the game" message, i.e. before the "Checking add-ons".
+* Spoofing *is required* to expose *DLSS inputs* on AMD/Intel (leave `Dxgi=auto` in `OptiScaler.ini`)
 
 |**Reported By**
 |vlbastos, LeonardoWL037, TheRazerMD
