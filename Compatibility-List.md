@@ -26,16 +26,16 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **701**  
+> :muscle: **Working** — **703**  
 > * :boom: **Working on a single OS** — **2**  
 >
-> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **196**  
+> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **197**  
 > 
 > :skull: **Not working** — **3**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 16 September 2026_
+> _Last updated – 23 September 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -533,6 +533,7 @@ TEMPLATE FOR NEW ENTRIES
 | Sifu | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/18562049-e166-42ae-9eba-49ab57c59613) |
 | [SILENT HILL 2 (2024)](Silent-Hill-2-Remake) | ✅ | DLSS, FSR3.1, XeSS | ✨ | DLSS -> FSR4 on balanced flickers. Either change upscaling preset or inputs.  May require UE5 [engine tweak](Unreal-Engine-Tweaks). | [1](https://github.com/user-attachments/assets/045643c6-0cff-4d48-8fd9-3709bb2db3bb) [2](https://github.com/user-attachments/assets/a6b46be4-d9b1-497f-993e-0b8a3648fae5) <br>🐧[1](https://github.com/user-attachments/assets/d9e9229a-ece3-42fe-806a-4e21c1e376c4) |
 | [SILENT HILL f](Silent-Hill-f) | ✅ | DLSS, FSR3.1 | ✨ | DLSS input flickers on some presets (e.g. Balanced), stick to FSR inputs. | [1](https://github.com/user-attachments/assets/90add325-9704-4a87-a6d4-f2c12f4e2cc8) [2](https://github.com/user-attachments/assets/c232c8ac-2242-433e-993e-b5589e670140) |
+| SILENT HILL: Townfall | ✅ | DLSS, FSR3.1/4 | ✨ | Recommended to disable Letterboxing and Mouse Smoothing | [1](https://github.com/user-attachments/assets/152a8921-a7e5-431c-9c4d-d724aaa1cb71) [2](https://github.com/user-attachments/assets/32991baa-a44c-4085-8c84-42bea4bbb743) |
 | Simulakros | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/b5bcfbd2-a43a-4c21-986f-a1404228d9d4) |
 | SlavicPunk: Oldtimer | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/8539759e-311e-41bb-9c90-52b271f52718) |
 | Slender: The Arrival | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/1a7c8195-bb1d-427c-85b8-57967ba441c8) |
@@ -647,7 +648,8 @@ TEMPLATE FOR NEW ENTRIES
 | [Tony Hawk's Pro Skater 3 + 4](Tony-Hawk's-Pro-Skater-3-4) | ✅ | DLSS | ✨ | DX11 game - check [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11) | [1](https://github.com/user-attachments/assets/bf564780-a5d7-4983-af71-107aae6cb8fc) |
 | Tormented Souls 2 | ✅ | DLSS | ✨ | DX11 game - check [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11). Forcing DX12 using -dx12 crashes on startup. | [1](https://github.com/user-attachments/assets/3c4fc234-e288-4eae-bda4-2ece56200b13) |
 | Trail Out | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/98dcea97-626e-427a-8038-f6aba37fcf46) |
-| Trails in the Sky 1st Chapter | ✅ | FSR2 |  | Set UseFsr2DX11Inputs=true in OptiScaler.ini (requires 0.9 or higher). Resolution scale below 100% required for FSR2 to be hooked. | [1](https://github.com/user-attachments/assets/4c306264-e8e4-47e3-a117-fd583e363e98) |
+| [Trails in the Sky 1st Chapter](Trails-in-the-Sky-1st-Chapter) | ✅ | DLSS, FSR2 |  | Check compatibility entry | [1](https://github.com/user-attachments/assets/66df55a2-0737-41a6-a4e6-7c0d251b8a94) [2](https://github.com/user-attachments/assets/ea7bd25a-22ba-4c8e-a85e-351a6036131b) |
+| [Trails in the Sky 2nd Chapter](Trails-in-the-Sky-2nd-Chapter) | ✅ | DLSS, FSR2 |  | Check compatibility entry | [1](https://github.com/user-attachments/assets/4e26a687-5d4b-4835-9f8b-73b89cac2ed8) [2](https://github.com/user-attachments/assets/15da4235-90eb-4e85-9d46-adfe84bfa1ff) |
 | [Trepang2](Trepang2) | ✅ | DLSS | ✨ | Recommended to use -dx12 as launch command to force DX12. Game tends to reset the preset to „Performance“ every time it is launched, despite of the preset specified in video settings (can be checked in Opti overlay). In this case, it is sufficient to switch the preset back and forth. | [1](https://github.com/user-attachments/assets/40c5cec5-3726-4030-b9e4-f5add2e4276e) [2](https://github.com/user-attachments/assets/ea913ae0-91c7-4b74-bad2-880924791c5c) |
 | Trine 5 | ✅ | DLSS |  | NO IN-GAME OPTION FOR DLSS, just from INI. **NEEDS SETTING FIRST**: Open `%APPDATA%\` `Trine5\` -> options.txt -> "setOption(rendererModule, "DlssMode", x)" -> where X to be set from: 0 to 4 = Performance, Balanced, Quality, Ultra Performance, Ultra Quality | [1](https://github.com/user-attachments/assets/27cb8786-000c-464e-8a08-ca2c98e60751) |
 | Troublemaker 2 - Beyond Dream | ✅ | FSR2 |  |  | [1](https://github.com/user-attachments/assets/6b2751ac-7257-4df7-8967-3703133fe3e1) |
