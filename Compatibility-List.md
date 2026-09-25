@@ -26,7 +26,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **703**  
+> :muscle: **Working** — **704**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **197**  
@@ -35,7 +35,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 23 September 2026_
+> _Last updated – 25 September 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -747,6 +747,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Resident Evil 8 Village](Resident-Evil-8-Village) | ✅ | DLSS, XeSS | FSR4 💀 is unusable on Windows (black screen), but other upscalers work. Requires REFramework mod (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-8-Village). |
 | [Sekiro: Shadows Die Twice](SekiroTSR) | ✅ | DLSS | Requires using SekiroTSR mod as basis for DLSS inputs | [1](https://github.com/user-attachments/assets/a3b668d9-d33f-4c77-acbe-6211d18d85ab) [2](https://github.com/user-attachments/assets/b825b6ff-f54c-4d50-b0a7-901d5bbba20e) |
 | [Tom Clancy's Ghost Recon Wildlands](Tom-Clancys-Ghost-Recon-Wildlands) | ✅ | DLSS | Requires using a DLSS mod and carefully reading the compatibility entry | [1](https://github.com/user-attachments/assets/46e8cfb0-6fbb-4130-927f-510c1af5b922) [2](https://github.com/user-attachments/assets/f2f8e293-a4fe-48fa-80c2-0a0f619ed6b7) |
+| [Total War: WARHAMMER III](Total-War-WARHAMMER-III) | ✅ | DLSS | Requires using Warhammer3DLSS mod and carefully reading the compatibility entry | [1](https://github.com/user-attachments/assets/a543a4d0-199c-465d-b8f7-e6ee74c27104) |
 
 ---
 ---
