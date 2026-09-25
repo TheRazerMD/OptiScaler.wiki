@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|v0.9
+|v0.9.4
 
 |**Filename**
 |`dxgi.dll`
@@ -22,7 +22,8 @@ a|
 
 |**Known Issues**
 a|
-* DLSS preset scaling seems to be completely random - DD2 Ultra Performance in-game is Performance, Performance is Ultra Quality, Balanced is Quality, Quality is Balanced (e.g. _if you want Quality as 1.5 scaling, you need to select Balanced in-game - verifiable through Opti overlay in the bottom left_)
+* +++<s>DLSS preset scaling seems to be completely random - DD2 UP in-game is P, P is UQ, B is Q, Q is B (e.g. _if you want Quality as 1.5 scaling, you need to select Balanced in-game - verifiable through Opti overlay in the bottom left_)</s>+++
+** With the Arise Again updates, presets are now only shifted up by one, but with Opti 0.9.5+ quirk presets are now fixed
 ** FSR 3.0 presets are completely fine
 
 |**Notes**
