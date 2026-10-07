@@ -26,7 +26,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **705**  
+> :muscle: **Working** — **708**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **197**  
@@ -35,7 +35,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 7 October 2026_
+> _Last updated – 8 October 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -50,6 +50,7 @@ TEMPLATE FOR NEW ENTRIES
 | [7 Days To Die](7-Days-to-Die) | ✅ | DLSS |  | Make sure **EAC** is disabled. | [1](https://github.com/user-attachments/assets/da4e6e92-cb3b-47cb-b6fd-ffd0748ee0f5), [2](https://github.com/user-attachments/assets/c3e6435d-2aa0-4295-abe6-e376618a467c), [3](https://github.com/user-attachments/assets/15136419-14f1-4b1f-8d14-09b55e63380f) <br>🐧[1](https://github.com/user-attachments/assets/40f725dc-81e2-472b-96ae-821fc7c32384) |
 | 63 Days | ✅ | XeSS |  |  | [1](https://github.com/user-attachments/assets/54fdc2bc-1839-4e72-9963-25b1f0ddf289) [2](https://github.com/user-attachments/assets/9f35beac-c5c4-4d8f-af8d-3ddd8a9c4cdf) |
 | 687 Days on Mars Demo | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/5ec601d7-18bf-4435-b61b-8ff40a9e1125) |
+| 771 | ✅ | DLSS |  | DLSSG inputs don't work. Use OptiFG instead. | [1](https://github.com/user-attachments/assets/b332a247-fd0a-47b4-b6bb-abd918b7d680) |
 | Achilles: Legends Untold | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/f2c4a63e-b662-4216-9ed9-c33a2d321338) |
 | Ad Infinitum | ✅ | DLSS | ✨ | Use -dx12 launch option. FSR4 on DX11 requires [UE DX11 note](FSR4-Compatibility-List#fsr4-shimmering-on-ue-dx11). | [1](https://github.com/user-attachments/assets/6ecb1c94-fbdb-40da-be48-5e9e7717930a) |
 | [AI Limit](AI-Limit) | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/e726d30e-8143-4edc-96f2-a7361dee78cf) |
@@ -142,6 +143,7 @@ TEMPLATE FOR NEW ENTRIES
 | City of Springs | ✅ | DLSS, XeSS |  |  | [1](https://github.com/user-attachments/assets/ea81801f-7824-425c-acc4-5a4b7e2d0ca7) |
 | [Clair Obscur: Expedition 33](Clair-Obscur-Expedition-33) | ✅ | DLSS, XeSS | ✨ | Avoid using Ultra Quality preset, broken rendering. Running in full-screen instead of borderless windowed mode may also help prevent crashes. If cutscenes flicker with FSR4, try using Non-Linear or sRGB option. | [1](https://github.com/user-attachments/assets/28f9f8cf-562c-4e84-8031-df6b0eccfdcc) [2](https://github.com/user-attachments/assets/73f9bde0-45b2-47ac-9617-10142f2bafbe) [3](https://github.com/user-attachments/assets/22f36bc4-e77a-4cf4-97c6-79fac3a7e1c9) <br>🐧[1](https://github.com/user-attachments/assets/0ab7d0a4-b389-4196-a9a1-269ff0290f37) |
 | Clash: Artifacts of Chaos | ✅ | FSR2 |  | Create shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/0d4f87ad-e28f-46e5-9977-3e6e089b2fe4) |
+| Clive Barker's Hellraiser: Revival Demo | ✅ | DLSS, FSR3.1/4, XeSS |  |  | [1](https://github.com/user-attachments/assets/8a999f06-6bd8-447a-a329-b8bd71974271) |
 | CODE EXIT Demo | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/ae37e772-75f8-4f58-bc35-6c5c449efd98) |
 | CODE VEIN II | ✅ | DLSS, FSR3.1 | ✨ |  | <br>🐧[1](https://github.com/user-attachments/assets/815540a4-2e5f-42cc-89ff-804e580135cd) [2](https://github.com/user-attachments/assets/52c6bee9-deca-46fe-9a78-b60af7bb0985) |
 | Commandos: Origins | ✅ | DLSS, FSR3.1 | ✨ |  | [1](https://github.com/user-attachments/assets/1a1de561-5b97-4de8-9a27-958e96484661) [2](https://github.com/user-attachments/assets/ac2e13f9-ec7d-4ae0-9787-0576aa59e8dd) |
@@ -636,6 +638,7 @@ TEMPLATE FOR NEW ENTRIES
 | The Talos Principle: Reawakened | ✅ | DLSS, FSR3, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/c54eba82-05c8-4570-b84d-7b14314be8fc) |
 | [The Talos Principle 2](The-Talos-Principle-2) | ✅ | DLSS, FSR3, XeSS | ✨ | Use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) for unlocking DLSS inputs, to avoid the spoofing artifacts | [1](https://github.com/user-attachments/assets/f7a47496-175b-4390-bcae-ddccaaf2f1f1) |
 | [The Thaumaturge](The-Thaumaturge) | ✅ | DLSS, FSR3, XeSS | ✨ | FSR3 inputs require [FSR3 UE Tweaks](Unreal-Engine-Tweaks#when-using-fsr3-inputs-and-the-game-is-crashing) to stop crashing. Requires Non-Linear sRGB Input to fix flickering screen during dialogue with FSR4. | [1](https://github.com/user-attachments/assets/19cdd10a-25d0-436d-8bfd-58420591fd33) [2](https://github.com/user-attachments/assets/2da3fdf6-e1b7-445a-8c1c-670d8b526b3f) [3](https://github.com/user-attachments/assets/c003923c-6f20-4f4a-a5d9-9221e2528934) [4](https://github.com/user-attachments/assets/63755dcf-3ffc-46b4-9542-2e11808bf132) |
+| The Unworthy Demo | ✅ | DLSS, FSR3.1/4 |  | Game locks upscaler preset to DLAA, use Upscale Ratio Override to select your own preset. FSR FG output doesn't work. | [1](https://github.com/user-attachments/assets/9b429b30-3715-45c4-b1cd-e13ab70edfb0) |
 | [The Witcher 3: Wild Hunt](The-Witcher-3-Wild-Hunt) | ✅ | DLSS, XeSS |  |  | [1](https://github.com/user-attachments/assets/8170ef86-3875-491d-99f2-6f5db80cda2b) [2](https://github.com/user-attachments/assets/2a1c8500-44ef-4c6e-bdcc-b9f2664224fa) <br>🐧[1](https://github.com/user-attachments/assets/743500cd-3b92-4d3d-be8d-79415d53cf78) |
 | Thief's Shelter | ✅ | DLSS |  | Unity  **DX11** game | [1](https://github.com/user-attachments/assets/6e1bb9c0-605c-4b9b-a4f0-5bfb8d78327c) |
 | [Thymesia](Thymesia) | ✅ | FSR2 |  |  | [1](https://github.com/user-attachments/assets/0e8ded5b-a3ea-450e-8140-d5abfb0351fe) |
