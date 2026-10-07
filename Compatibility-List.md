@@ -26,7 +26,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **704**  
+> :muscle: **Working** — **705**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **197**  
@@ -35,7 +35,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 25 September 2026_
+> _Last updated – 7 October 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -748,6 +748,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Sekiro: Shadows Die Twice](SekiroTSR) | ✅ | DLSS | Requires using SekiroTSR mod as basis for DLSS inputs | [1](https://github.com/user-attachments/assets/a3b668d9-d33f-4c77-acbe-6211d18d85ab) [2](https://github.com/user-attachments/assets/b825b6ff-f54c-4d50-b0a7-901d5bbba20e) |
 | [Tom Clancy's Ghost Recon Wildlands](Tom-Clancys-Ghost-Recon-Wildlands) | ✅ | DLSS | Requires using a DLSS mod and carefully reading the compatibility entry | [1](https://github.com/user-attachments/assets/46e8cfb0-6fbb-4130-927f-510c1af5b922) [2](https://github.com/user-attachments/assets/f2f8e293-a4fe-48fa-80c2-0a0f619ed6b7) |
 | [Total War: WARHAMMER III](Total-War-WARHAMMER-III) | ✅ | DLSS | Requires using Warhammer3DLSS mod and carefully reading the compatibility entry | [1](https://github.com/user-attachments/assets/a543a4d0-199c-465d-b8f7-e6ee74c27104) |
+| [Watch Dogs 2](Watch-Dogs-2) | ✅ | DLSS | Requires Luma Framework mod and carefully reading the compatibility entry | [1](https://github.com/user-attachments/assets/206fbab1-c4ef-4e2f-8517-28e43f8e3436) [2](https://github.com/user-attachments/assets/7067b4cc-7e2e-43ee-89b6-b45b747cd8ff) |
 
 ---
 ---
