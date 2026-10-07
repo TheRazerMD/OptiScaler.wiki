@@ -25,11 +25,11 @@ a|
 ---
 *Due to spaghetti codebase, below sl.common trick may be required for every scenario if the game is crashing on boot*
 
-*To use XeFG on Nvidia:*
+*To use any FG Output in Opti on Nvidia:*
 
 . Rename the `sl.common.dll` file in the game folder to `sl.common.dll.bak` (DLSS won't be selectable in-game).
 . Select FSR 3.1 in-game, which OptiScaler will convert automatically to DLSS.
-. Set *FG Input* to `FSR 3.1 FG` and *FG Output* to `XeFG` in the OptiScaler Overlay, then press *Save INI*.
+. Set *FG Input* to `FSR 3.1 FG` and *FG Output* to `XeFG` (or whatever you want) in the OptiScaler Menu, then press *Save INI*.
 . Enable Frame Generation in-game and restart the game.
 
 ---
@@ -42,5 +42,5 @@ a|
 * FSR3.1 and FSR 3.1 FG are coupled, so you must select FSR3.1 for FSR 3.1 FG inputs.
 
 |**Reported By**
-|Bayu, Keu, TheRazerMD
+|Bayu, Keu, TheRazerMD, Vladzor
 |=== 
