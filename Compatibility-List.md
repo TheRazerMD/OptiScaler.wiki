@@ -50,7 +50,7 @@ TEMPLATE FOR NEW ENTRIES
 | [7 Days To Die](7-Days-to-Die) | ✅ | DLSS |  | Make sure **EAC** is disabled. | [1](https://github.com/user-attachments/assets/da4e6e92-cb3b-47cb-b6fd-ffd0748ee0f5), [2](https://github.com/user-attachments/assets/c3e6435d-2aa0-4295-abe6-e376618a467c), [3](https://github.com/user-attachments/assets/15136419-14f1-4b1f-8d14-09b55e63380f) <br>🐧[1](https://github.com/user-attachments/assets/40f725dc-81e2-472b-96ae-821fc7c32384) |
 | 63 Days | ✅ | XeSS |  |  | [1](https://github.com/user-attachments/assets/54fdc2bc-1839-4e72-9963-25b1f0ddf289) [2](https://github.com/user-attachments/assets/9f35beac-c5c4-4d8f-af8d-3ddd8a9c4cdf) |
 | 687 Days on Mars Demo | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/5ec601d7-18bf-4435-b61b-8ff40a9e1125) |
-| 771 | ✅ | DLSS |  | DLSSG inputs don't work. Use OptiFG instead. | [1](https://github.com/user-attachments/assets/b332a247-fd0a-47b4-b6bb-abd918b7d680) |
+| 771 | ✅ | DLSS |  | Forced balanced Upscaler preset, use Upscale Ratio Override to set a custom internal resolution. DX12 cannot be forced. | [1](https://github.com/user-attachments/assets/70bab2ab-d164-41f1-9744-27ea1feec0e2) |
 | Achilles: Legends Untold | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/f2c4a63e-b662-4216-9ed9-c33a2d321338) |
 | Ad Infinitum | ✅ | DLSS | ✨ | Use -dx12 launch option. FSR4 on DX11 requires [UE DX11 note](FSR4-Compatibility-List#fsr4-shimmering-on-ue-dx11). | [1](https://github.com/user-attachments/assets/6ecb1c94-fbdb-40da-be48-5e9e7717930a) |
 | [AI Limit](AI-Limit) | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/e726d30e-8143-4edc-96f2-a7361dee78cf) |
