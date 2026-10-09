@@ -26,7 +26,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **708**  
+> :muscle: **Working** — **709**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **198**  
@@ -149,7 +149,8 @@ TEMPLATE FOR NEW ENTRIES
 | Commandos: Origins | ✅ | DLSS, FSR3.1 | ✨ |  | [1](https://github.com/user-attachments/assets/1a1de561-5b97-4de8-9a27-958e96484661) [2](https://github.com/user-attachments/assets/ac2e13f9-ec7d-4ae0-9787-0576aa59e8dd) |
 | Company of Heroes 3 | ✅ | FSR2 |  |  | [1](https://github.com/user-attachments/assets/a98b1dd0-1792-47d1-949a-f53c593771cf) |
 | Conan Exiles Enhanced | ✅ | DLSS, FSR3.1, XeSS | ✨ | Requires **disabling BattlEye** under Game - More in Funcom Launcher, or launching the game directly through `ConanSandbox-Win64-Shipping.exe` | [1](https://github.com/user-attachments/assets/78ba341d-63b5-406c-a9db-7f35ffa390c8) [2](https://github.com/user-attachments/assets/4ecdfacc-098c-4f25-9a58-dc337678b15a) [3](https://github.com/user-attachments/assets/9c8111cf-a9d8-45ae-a326-88a01f3b4496) |
-| [Control Ultimate Edition](Control-Ultimate-Edition) | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/949e99eb-974b-4ee2-b2d8-f38381667bdb) [2](https://github.com/user-attachments/assets/6b5f0c32-e6a8-47f6-b47f-3c945cfed73e) <br>🐧[1](https://github.com/user-attachments/assets/88703be5-6f25-4527-9fb1-7804cd88d846) |
+| [CONTROL Resonant](CONTROL-Resonant) | ✅ | DLSS, FSR3.1/4 |  | Still has issues - requires manual editing, check compatibility entry for more info | [1](https://github.com/user-attachments/assets/862e6a8c-ce26-413e-a077-31569f90e783) |
+| [CONTROL Ultimate Edition](Control-Ultimate-Edition) | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/949e99eb-974b-4ee2-b2d8-f38381667bdb) [2](https://github.com/user-attachments/assets/6b5f0c32-e6a8-47f6-b47f-3c945cfed73e) <br>🐧[1](https://github.com/user-attachments/assets/88703be5-6f25-4527-9fb1-7804cd88d846) |
 | CoopRooms Demo | ✅ | FSR3.1/4 |  | DLSS inputs don't work. DLSS-FG inputs require selecting DLSS in-game. | [1](https://github.com/user-attachments/assets/8c3c1a2a-caf2-453a-9f59-dc92f919188a) |
 | Corsair Cove | ✅ | DLSS, FSR3.1/4 |  | Use `winmm.dll` for Xbox Gamepass version. | [1](https://github.com/user-attachments/assets/8140cacf-714c-45e4-9f01-82a44d30c54d) | 
 | Creatures of Ava | ✅ | DLSS, FSR3.1 |  |  | [1](https://github.com/user-attachments/assets/38bab100-3496-460d-9bbc-49cfc7b6215f) [2](https://github.com/user-attachments/assets/3e11e934-4029-4ad3-a3e1-f610c84214d1) [3](https://github.com/user-attachments/assets/17c69984-941c-49fa-9166-84bff691b31f) |
