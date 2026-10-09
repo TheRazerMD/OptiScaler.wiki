@@ -29,13 +29,13 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > :muscle: **Working** — **708**  
 > * :boom: **Working on a single OS** — **2**  
 >
-> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **197**  
+> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **198**  
 > 
 > :skull: **Not working** — **3**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 8 October 2026_
+> _Last updated – 9 October 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -143,7 +143,7 @@ TEMPLATE FOR NEW ENTRIES
 | City of Springs | ✅ | DLSS, XeSS |  |  | [1](https://github.com/user-attachments/assets/ea81801f-7824-425c-acc4-5a4b7e2d0ca7) |
 | [Clair Obscur: Expedition 33](Clair-Obscur-Expedition-33) | ✅ | DLSS, XeSS | ✨ | Avoid using Ultra Quality preset, broken rendering. Running in full-screen instead of borderless windowed mode may also help prevent crashes. If cutscenes flicker with FSR4, try using Non-Linear or sRGB option. | [1](https://github.com/user-attachments/assets/28f9f8cf-562c-4e84-8031-df6b0eccfdcc) [2](https://github.com/user-attachments/assets/73f9bde0-45b2-47ac-9617-10142f2bafbe) [3](https://github.com/user-attachments/assets/22f36bc4-e77a-4cf4-97c6-79fac3a7e1c9) <br>🐧[1](https://github.com/user-attachments/assets/0ab7d0a4-b389-4196-a9a1-269ff0290f37) |
 | Clash: Artifacts of Chaos | ✅ | FSR2 |  | Create shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/0d4f87ad-e28f-46e5-9977-3e6e089b2fe4) |
-| Clive Barker's Hellraiser: Revival Demo | ✅ | DLSS, FSR3.1/4, XeSS |  |  | [1](https://github.com/user-attachments/assets/8a999f06-6bd8-447a-a329-b8bd71974271) |
+| Clive Barker's Hellraiser: Revival | ✅ | DLSS, FSR3.1/4, XeSS | ✨ | Opti 0.9 needs `AlwaysCaptureFSRFGSwapchain=true` in OptiScaler.ini if stuck on boot | [1](https://github.com/user-attachments/assets/d713cbfd-6fe8-49ef-adc9-96c19fc93ac7) [2](https://github.com/user-attachments/assets/f51d29bd-e817-4519-bbe2-70b6524fefdd) [3](https://github.com/user-attachments/assets/cad36db3-fb7c-40b7-ab47-e4916493d44f) |
 | CODE EXIT Demo | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/ae37e772-75f8-4f58-bc35-6c5c449efd98) |
 | CODE VEIN II | ✅ | DLSS, FSR3.1 | ✨ |  | <br>🐧[1](https://github.com/user-attachments/assets/815540a4-2e5f-42cc-89ff-804e580135cd) [2](https://github.com/user-attachments/assets/52c6bee9-deca-46fe-9a78-b60af7bb0985) |
 | Commandos: Origins | ✅ | DLSS, FSR3.1 | ✨ |  | [1](https://github.com/user-attachments/assets/1a1de561-5b97-4de8-9a27-958e96484661) [2](https://github.com/user-attachments/assets/ac2e13f9-ec7d-4ae0-9787-0576aa59e8dd) |
