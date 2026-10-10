@@ -26,7 +26,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **709**  
+> :muscle: **Working** — **710**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **198**  
@@ -35,7 +35,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 9 October 2026_
+> _Last updated – 10 October 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -307,6 +307,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Guardians of the Galaxy](Guardians-of-the-Galaxy) | ✅ | DLSS |  | Set Dxgi=false under [Spoofing] – critical for proper performance | [1](https://github.com/user-attachments/assets/2b5620bc-7a85-442c-ac68-7c6075fdbdec) |
 | Gungrave G.O.R.E | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/19341cb7-2155-467b-82c7-f83f5f630c73) |
 | Gun Jam | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/abc80f9e-16bb-44ee-9309-6bd9b33410bd) |
+| Guns of Eschaton Demo | ✅ | DLSS | ✨ |  | [1](https://github.com/user-attachments/assets/fda6adf9-7539-460e-b583-37ba97ce3a7c) |
 | GYLT | ✅ | FSR2 |  |  | [1](https://github.com/user-attachments/assets/55f3d192-d8a1-4e13-b8fc-57dc2f7849c4) |
 | Half Sword | ✅ | DLSS | ✨ |  |  |
 | [Halo: Campaign Evolved](Halo-Campaign-Evolved) | ✅ | DLSS, FSR3, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/1eec279f-2164-4c55-8f30-25061dc21a58) [2](https://github.com/user-attachments/assets/948c5471-acf1-4335-88fa-ee1f87220772) |
