@@ -2,16 +2,16 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9
+|0.10
 
 |**Filename**
-|winmm.dll
+|winmm.dll, version.dll
 
 |**OS**
 |Windows 11 24H2
 
 |**GPU**
-|Radeon RX 9070 XT
+|Radeon RX 9070 XT, RTX 5070 Ti
 
 |**Upscaler Inputs**
 |DLSS, XeSS (Update RTX Remix)
@@ -30,5 +30,5 @@
 FSR 4 VK w/DX12 seems to run fine with little overhead.
 
 |**Reported By**
-|Mine18
+|Mine18, san9
 |=== 
