@@ -1,10 +1,10 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9
+|0.9.4
 
 |**Filename**
-|`winmm.dll`
+|`winmm.dll`, `dbghelp.dll`
 
 |**OS**
 |W11 24H2, Linux
@@ -27,6 +27,7 @@ a|
 |**Notes**
 a|
 * Game runs on Vulkan.
+* If winmm.dll isn't working, try with `dbghelp.dll`
 
 |**Reported By**
 | Velo, Willow, Lucen
