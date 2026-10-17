@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9.3
+|0.9.4
 
 |**Filename**
 |`d3d12.dll`, `winmm.dll`, `winhttp.dll`
@@ -25,7 +25,8 @@ a|
 * On Linux, the ACE anti-cheat triggers using Proton-CachyOS and Proton-GE. Use https://dawn.wine/dawn-winery/dwproton[dwproton] instead.
 
 |**Notes**
-|-
+a|
+* **Unsigned versions (such as v10 Nightlies) may only work as `d3d12.dll`**
 
 |**Reported By**
 |Evergaol Bird, wujq, andychencn, biri, Putih, nuke
