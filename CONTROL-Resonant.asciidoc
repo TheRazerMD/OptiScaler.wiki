@@ -20,20 +20,10 @@
 
 |**Known Issues**
 a|
-* Game currently has issues with *Opti's DLSSG inputs* - freezes on Remedy logo
-** _**Requires manual editing until the issue gets resolved**_
-
----
-
-### After installing Opti, if you want to use e.g. XeFG, it's recommended to:
-
-1. Set `Dxgi=false`, `FGInput=DLSSG`, `FGOutput=XeFG` in *OptiScaler.ini*
-2. Then boot the game, it will freeze on Remedy logo - force shut it down
-3. Go to `%LOCALAPPDATA%\Remedy\CONTROLResonant` and open `*renderer.ini*`
-4. Check that these options are set - `"m_eWindowMode": 1`, `"m_eSSAAMethod": 2`, `"m_eFSRFGMode": 0`, `"m_eDLSSFGMode": 1`
-** _Most important are the *SSAA Method* for swapping to DLSS, and *DLSSFG Mode* to enable DLSS-FG which is the problematic one for DLSSG inputs_
-5. Now boot the game and it should be working fine _as long as you don't change the in-game upscaler or disable DLSS-FG_
+* Game currently has issues with *Opti's DLSSG inputs* with freezing on Remedy logo
+** *Requires setting `SimulateWaitableObject=true` in OptiScaler.ini*
 ** _Above method confirmed working on 9070XT_
+
 
 |**Notes**
 a|
