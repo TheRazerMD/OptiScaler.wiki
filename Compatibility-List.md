@@ -26,16 +26,16 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **710**  
+> :muscle: **Working** — **711**  
 > * :boom: **Working on a single OS** — **2**  
 >
-> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **198**  
+> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **200**  
 > 
 > :skull: **Not working** — **3**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 10 October 2026_
+> _Last updated – 20 October 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -281,6 +281,7 @@ TEMPLATE FOR NEW ENTRIES
 | Funko Fusion | ✅ | DLSS, FSR3, XeSS |  | Use FSR input for best result. Enable [Non-Linear sRGB Input](#Image-Quality) if screen flickers with FSR4 on balanced preset. | [1](https://github.com/user-attachments/assets/35a6dbe8-0d8a-4de6-ad02-106393aa1a2c) |
 | Gaming Cafe Simulator | ✅ | FSR3.1 |  |  | [1](https://github.com/user-attachments/assets/75b59e2f-eeca-4a33-9a01-771738b01d11) [2](https://github.com/user-attachments/assets/ea3ce703-8208-4ed3-b2f7-19b42e2b7258) |
 | Gangs of Sherwood | ✅ | DLSS |  | Create shortcut with -dx12 launch parameter, online co-op, no anticheat | [1](https://github.com/user-attachments/assets/8190667d-6f4a-47fe-9407-58b625b50dc9) [2](https://github.com/user-attachments/assets/64b72ed5-8bbc-418b-b13d-09fb72ab6080) |
+| [Gears of War: E-Day](Gears-of-War-E‐Day) | ✅ | DLSS, FSR4, XeSS | ✨ | Requires using **Offline mode**, check compatibility entry for more info | [1](https://github.com/user-attachments/assets/ba7e0135-e6ea-4497-b504-8a9abdcd8391), [2](https://github.com/user-attachments/assets/bff1b528-4a7c-4aa6-a54c-311c9fe7c5c1), [3](https://github.com/user-attachments/assets/782c190a-dd43-4849-84ce-c346ce40b1cf) |
 | Gears of War: Reloaded | ❌ |  |  | EAC. Game has FSR3.1, but no FSR dll. |  |
 | Ghostbusters: Spirits Unleashed | ✅ | DLSS, XeSS |  | online co-op, no anticheat | [1](https://github.com/user-attachments/assets/4e71db7f-4c91-4785-a27a-507e8697a20e) [2](https://github.com/user-attachments/assets/d67c0eeb-e96e-4acb-817d-d485e94216bc) |
 | [Ghost of Tsushima DIRECTOR'S CUT](Ghost-of-Tsushima-DIRECTORS-CUT) | ✅ | DLSS, FSR3, XeSS |  |  | [1](https://github.com/user-attachments/assets/a7575128-2bc3-4016-933d-3946bace222e) [2](https://github.com/user-attachments/assets/1f646192-4a56-4390-91ae-a0f032271294) [3](https://github.com/user-attachments/assets/539b63ba-b566-408b-9d01-057155d742f5) | 
