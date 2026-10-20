@@ -668,7 +668,7 @@ TEMPLATE FOR NEW ENTRIES
 | Unknown 9: Awakening | ✅ | FSR2 |  |  | [1](https://github.com/user-attachments/assets/01bc0198-9c3f-410b-9f07-b8db0722a6c7) |
 | Until Dawn | ✅ | DLSS | ✨ | Enable Non-Linear sRGB Input to fix flickering in some scenes with FSR4. | [1](https://github.com/user-attachments/assets/371976fb-a235-4920-a89c-138348144cdc) |
 | Valkyrie Elysium | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/0bedfb79-15a1-4705-9311-6182f93b4d6f) |
-| Valor Mortis Playtest | ✅ | DLSS, FSR3.1, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/e8d71995-2f28-45b4-9901-46b7ee77d187) [2](https://github.com/user-attachments/assets/e9f5cb16-9ee4-43fd-8f0d-dd607d83cc66) |
+| Valor Mortis | ✅ | DLSS, FSR3.1, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/a095c7f7-e7e6-4e49-96f5-7cc9b687ff80) [2](https://github.com/user-attachments/assets/118549bb-c0ff-420e-9df3-e9c827958fd6) [3](https://github.com/user-attachments/assets/b5612bb2-49cf-4566-b8e2-48a3c47a8113) |
 | Vampire: The Masquerade - Bloodlines 2 | ✅ | DLSS, FSR3.1 | ✨ |  | [1](https://github.com/user-attachments/assets/b2210118-80d3-4453-8e01-4aeed9dadf3d) [2](https://github.com/user-attachments/assets/6444d5d8-5821-423b-9d66-cd5ba30c7f45) |
 | VEIN | ✅ | DLSS, FSR3.1/4 |  | DLSS inputs require pasting the DLSS DLL file (nvngx_dlss.dll) into the game folder. Change the OptiScaler key to Home by setting ShortcutKey=0x24 as game uses Insert for its console. | [1](https://github.com/user-attachments/assets/354decdc-e3d0-447b-b9c3-e5fbedeb57b1) |
 | Venus Vacation PRISM - DEAD OR ALIVE Xtreme | ✅ | DLSS, FSR2 |  |  | [1](https://github.com/user-attachments/assets/6484ee6a-a052-4049-8073-9509513dee80) |
