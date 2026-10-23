@@ -26,7 +26,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **711**  
+> :muscle: **Working** — **713**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **200**  
@@ -35,7 +35,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 20 October 2026_
+> _Last updated – 23 October 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -408,7 +408,9 @@ TEMPLATE FOR NEW ENTRIES
 | Menace | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/f560e5a0-70c3-456f-90d0-20bc3ba29c86) | 
 | METAL EDEN | ✅ | DLSS, FSR3.1, XeSS | ✨ | FSR3.1 inputs require Engine.ini commands from [Wiki link](Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) | [1](https://github.com/user-attachments/assets/9fb00197-1aba-4b7f-825e-2cbac4c38b1e) [2](https://github.com/user-attachments/assets/8739fd12-fb82-47d9-87f7-adc9b825a2b6) [3](https://github.com/user-attachments/assets/c5e46ea3-77b0-4c5c-b879-8e5d58ec5951) | 
 | [METAL GEAR SOLID DELTA: SNAKE EATER](Metal-Gear-Solid-%CE%94-Snake-Eater) | ✅ | DLSS | ✨ | Be aware that the DLSS presets Quality (75%) and Balanced (67%) use higher internal resolutions than expected. Check OptiPatcher to see how to force FG, albeit it might not be implemented yet with reason, as it crashes at certain scenes. | [1](https://github.com/user-attachments/assets/f4c218e6-74f9-448e-8db8-2f9040e538ec) |
+[METRO 2033 Redux](METRO-Redux) | ✅ | DLSS, FSR3.1 |  | Requires Opti as `d3d12.dll` | [1](https://github.com/user-attachments/assets/f4ca04e5-c508-48ff-8705-24024ef1c59a) [2](https://github.com/user-attachments/assets/732d4b11-c49c-46a8-9829-9bf16fe2b613) |
 [Metro Exodus: Enhanced Edition](Metro-Exodus-Enhanced-Edition) | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/39b319ea-ed5a-440d-baf9-b01f549cb3f1) [2](https://github.com/user-attachments/assets/893c0d1c-329d-4733-aca8-15abc02475fe) [3](https://github.com/user-attachments/assets/caaf69a3-8cc7-439d-afc5-13e8b2fe23f6) |
+[METRO Last Light Redux](METRO-Redux) | ✅ | DLSS, FSR3.1 |  | Requires Opti as `d3d12.dll` | [1](https://github.com/user-attachments/assets/d28f2e5a-bdda-47b4-9fcf-c41618d17096) [2](https://github.com/user-attachments/assets/0ce01818-7279-42e3-8d11-13bd7ced3ebe) |
 | [Microsoft Flight Simulator 2020](Microsoft-Flight-Simulator-2020) | ✅ | DLSS |  |  |
 | Microsoft Flight Simulator 2024 | ✅ | DLSS |  | If crashing on certain screen openings/pop-outs, try setting `OverlayMenu=false` in **OptiScaler.ini**  | [1](https://github.com/user-attachments/assets/0b87c97a-a21a-4b3f-b5ed-c6d618d6b02c) |
 | MindsEye | ✅ | DLSS, FSR3.1, XeSS | ✨ | ATM ships an unsigned ffx.dll which breaks FSR4 driver toggle – replace with Prebuilt Signed one. | [1](https://github.com/user-attachments/assets/c2704807-c540-4321-a83f-59c99e9d282b) [2](https://github.com/user-attachments/assets/d41edbb9-6807-48ce-9937-a81a0ddcc36f) |
