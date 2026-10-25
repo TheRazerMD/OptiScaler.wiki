@@ -22,6 +22,7 @@
 a|
 * Requires using OptiScaler as `d3d12.dll`, otherwise crash on boot
 * Upscaler time is broken due to the game using an internal DX12 interop
+** Also affects OptiFG
 * Opti 0.9 requires `ManualInputPolling=true` in OptiScaler.ini to show Opti overlay
 ** _Autoapplied in **Opti 0.9.5+**_
 
