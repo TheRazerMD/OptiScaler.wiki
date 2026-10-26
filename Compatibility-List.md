@@ -26,16 +26,16 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **713**  
+> :muscle: **Working** — **714**  
 > * :boom: **Working on a single OS** — **2**  
 >
-> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **200**  
+> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **201**  
 > 
 > :skull: **Not working** — **3**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 23 October 2026_
+> _Last updated – 26 October 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -503,6 +503,7 @@ TEMPLATE FOR NEW ENTRIES
 | Ripout | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/f9170478-767c-4067-98d6-ab2c5bd11f48) |
 | [Rise of the Ronin](Rise-of-the-Ronin) | ✅ | DLSS |  | Had to enable [Nukem’s](Nukem's-dlssg‐to‐fsr3) to enable OptiScaler menu | [1](https://github.com/user-attachments/assets/697c63c3-532c-4f12-870d-4a92421dacbe) [2](https://github.com/user-attachments/assets/73bfbb9b-74ef-4180-9fd9-5eebd3dfbb5b) [3](https://github.com/user-attachments/assets/4ea5e889-f409-4a8e-abfe-70627053cf9c) <br>🐧[1](https://github.com/user-attachments/assets/c17c1478-4b5d-4f91-bdea-8e0b34dc9433) |
 | [Rise of the Tomb Raider](Rise-of-the-Tomb-Raider) | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/81038153-0b77-4515-9401-a7501c6faaac) <br>🐧[1](https://github.com/user-attachments/assets/4d7b2b0d-6205-451a-b511-d0621f13d7a3) |
+| Rivage | ✅ | DLSS, FSR3.1, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/69d0b6b5-0093-4b27-be6c-6fea9f11dbe6) [2](https://github.com/user-attachments/assets/546eac3c-306e-4101-91a6-1aaa377863dc) [3](https://github.com/user-attachments/assets/8494898a-0273-4ae8-8060-512b6c307802) |
 | Riven (2024) | ✅ | DLSS | ✨ | Might require Non-Linear sRGB Input for FSR4, but FSR 4.0.2 does seem fine without it. | [1](https://github.com/user-attachments/assets/a074623c-9634-403b-95e4-954cc1689426) [2](https://github.com/user-attachments/assets/609e4c40-297b-4455-a11f-19ceba08ec3a) |
 | Roadcraft | ✅ | DLSS, FSR3 |  |  | [1](https://github.com/user-attachments/assets/a012c78c-faed-4ff0-8fab-d01f7c40a4c2) <br>🐧[1](https://github.com/user-attachments/assets/ed099602-3c75-46d0-8ab9-7b5fb52a5072) | 
 | [RoboCop: Rogue City](Robocop-Rogue-City) | ✅ | DLSS, FSR3 | ✨ | Read [this](https://github.com/optiscaler/OptiPatcher/blob/main/GameSupport.md#special-notes) for OptiPatcher. | [1](https://github.com/user-attachments/assets/0f4f5399-7162-48ee-a86f-eb3582fd76dc) | 
