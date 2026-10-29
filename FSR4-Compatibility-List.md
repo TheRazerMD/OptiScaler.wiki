@@ -2,23 +2,17 @@
 > _**The FSR4 compatibility list has now been merged into the [General Compatibility List](Compatibility-List)**_
 
 ## GPUs
-* **FSR4** is currently <ins>**officially**</ins> supported only on AMD Radeon RX 7000 GPUs and higher _**(RDNA3 and RDNA4)**_.
-  * _**RDNA3 desktop GPUs (dGPUs)**_ are officially supported, while RDNA3/3.5 mobile iGPUs/APUs are not yet
-    * _AMD has confirmed they're working on lighter models for iGPUs/APUs_
-  * According to a recent announcement by AMD, FSR4.1 will be supported on RDNA2 in early 2027.
+* **FSR4** is currently <ins>**officially**</ins> supported only on AMD Radeon RX 6000 GPUs and higher _**(RDNA 2+, including APUs)**_.
 
 ## APIs
-* FSR4 doesn’t <ins>**officially**</ins> support Vulkan or DX11 yet.
-  * Starting from **OptiScaler 0.9**, both can be used through a **DX12 interop** (select `FSR3.X/4 w/Dx12` in Opti's upscaler dropdown menu).
-    * _As per Radeon Software, official Vulkan support should be coming in the future, at some point._
-  * ~~**Linux currently doesn't support FSR4 VK w/Dx12** as Linux is missing some needed extensions~~ 
-    * Fixed, requires **Proton 11+** which adds the missing required Wine extensions, VK w/Dx12 **should** be working now, but needs more testing and might require extra bugfixes down the line
+* FSR4 doesn’t <ins>**officially**</ins> support DX11 yet.
+  * Starting from **OptiScaler 0.9**, FSR4 can be used in DX11 games through a **DX12 interop** (select `FSR3.X/4 w/Dx12` in Opti's upscaler dropdown menu).
     * _RADV may have a massive performance drop compared to AMDVLK (unrelated to OptiScaler) - [Mesa issue link](https://gitlab.freedesktop.org/mesa/mesa/-/work_items/15298)_
 
 ## Games
-* Since AMD's 25.9.1 drivers, FSR4 can be globally injected through the `AMD FSR4 Upscaling` toggle in Adrenalin, adding theoretical support for all FSR3.1 DX12 games that use signed DLLs.
+* Since AMD's 25.9.1 drivers, FSR4 can be globally injected through the `AMD FSR4 Upscaling` toggle in Adrenalin, adding theoretical support for all FSR3.1 games that use signed DLLs.
   * To browse AMD's list of 200+ games with FSR4 support, click [here](https://www.amd.com/en/products/graphics/technologies/fidelityfx/supported-games.html).
-  * To browse OptiScaler's list of 600+ games with FSR4 support, click [here](Compatibility-List).
+  * To browse OptiScaler's list of 700+ games with FSR4 support, click [here](Compatibility-List).
 
 ## Issues
 * For **already documented fixes and workarounds**, check the [general compatibility list](Compatibility-List) first (game titles are hyperlinked if existing).  
