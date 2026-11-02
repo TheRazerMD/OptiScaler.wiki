@@ -26,7 +26,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **714**  
+> :muscle: **Working** — **717**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **212**  
@@ -35,7 +35,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 26 October 2026_
+> _Last updated – 2 November 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -497,6 +497,7 @@ TEMPLATE FOR NEW ENTRIES
 | Redout: Space Assault | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/2c390fe6-f8e3-416c-9e45-12b654c70ca8) |
 | [Redout 2](Redout-2) | ✅ | XeSS |  | Game has XeSS only. Black block artifacts on right side of screen in cutscenes and some levels | [1](https://github.com/user-attachments/assets/3c16a864-577c-4cfa-b485-8d7e8edfcb6c) |
 | Remnant II | ✅ | DLSS, FSR3, XeSS | ✨ |  | [1](https://github.com/user-attachments/assets/76d067ce-0093-44f0-bdfa-17aa3dd4846f) | 
+| Remothered: Red Nun's Legacy | ✅ | DLSS, FSR3.1/4 |  | Reflex is unlocked without spoofing. FSR FG can be forced with these [tweaks](Unreal-Engine-Tweaks#force-fsr-fg). | [1](https://github.com/user-attachments/assets/2d9a8d8b-4ed7-4656-a563-4179029f5886) [2](https://github.com/user-attachments/assets/b330cbc2-09e1-4a35-9e94-2dddde3558ec) [3](https://github.com/user-attachments/assets/9fd4ec3c-f193-4c13-9220-9aac67c0a20e) |
 | [Resident Evil 9 Requiem](Resident-Evil-9-Requiem) | ✅ | DLSS, FSR3.1/4 |  | Requires REFramework, check [Wiki](Resident-Evil-9-Requiem) | [1](https://github.com/user-attachments/assets/93e38e3b-a83b-4dbb-8919-f2c8d432a9c8) [2](https://github.com/user-attachments/assets/ae93bfb7-635f-4e09-8ae4-817390530a40) |
 | [Returnal](Returnal) | ✅ | DLSS, XeSS |  | Non-Linear sRGB Input seems to work best for FSR4. | [1](https://github.com/user-attachments/assets/1e98d7f9-f181-4e26-b4ba-5dab62591533) |
 | [Revenge of the Savage Planet](Revenge-of-the-Savage-Planet) | ✅ | DLSS, FSR3.1, XeSS | ✨ | FSR Inputs require [FSR3.1 inputs crash fix](Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) | [1](https://github.com/user-attachments/assets/fc816f64-856d-463f-8316-ee31cfd38790) [2](https://github.com/user-attachments/assets/34bda421-0cc6-455a-92da-c6807a45d33a) [3](https://github.com/user-attachments/assets/21793c66-0479-472f-8e6a-aa26c87c9823) [4](https://github.com/user-attachments/assets/ffe8ba67-4f0a-42cc-b82e-020ec9e2f84c) |
@@ -525,6 +526,7 @@ TEMPLATE FOR NEW ENTRIES
 | Satisfactory | ✅ | DLSS, FSR3, XeSS |  | Use DX12 and install to `Satisfactory/` `Engine/` `Binaries/` `Win64/` rather than `Satisfactory/` `FactoryGame/` `Binaries/Win64/`. | [1](https://github.com/user-attachments/assets/1052fc10-54fa-4106-a897-4eafb94070ad) [2](https://github.com/user-attachments/assets/658e63cf-85ab-4274-94fb-d94426324f40) <br>🐧[1](https://github.com/user-attachments/assets/93cffe3c-61b6-4937-83b6-acce739d50bd) [2](https://github.com/user-attachments/assets/d2c576a2-c76a-4515-9042-4d8f2c65454c) [3](https://github.com/user-attachments/assets/ac7335d5-e903-43c5-ab1f-b79e755e7c60) |
 | Scathe | ✅ | DLSS |  | Create shortcut with -dx12 launch parameter. FSR input causes crash. | [1](https://github.com/user-attachments/assets/d9d57bae-6802-4107-822e-16efd3e02733) |
 | [Scorn](Scorn) | ✅ | FSR2 |  | Linux: RDNA3 with FSR4 + FG |[1](https://github.com/user-attachments/assets/2549e4f1-afec-4ff5-be99-1ab90e389727) <br>🐧[1](https://github.com/user-attachments/assets/19fd883a-1ba1-4ef6-a550-39437a0463d2) |
+| SCP: Project Pneuma Demo | ✅ | DLSS, FSR3.1/4 |  | Reflex is unlocked without spoofing. XeFG output crashes using DLSS via Streamline inputs. | [1](https://github.com/user-attachments/assets/26181677-1d04-4ad6-95f5-da24a974c513) [2](https://github.com/user-attachments/assets/7c552ec0-1808-4c18-ac3b-0a3de295f61e) [3](https://github.com/user-attachments/assets/0c5f63e5-d6b0-451a-a676-91206a984f34) |
 | SCP: Secret Files | ✅ | DLSS |  | Create shortcut with -dx12 launch parameter, FSR2 input crashes when selected, DX11 mode has low performance and severe shimmer. | [1](https://github.com/user-attachments/assets/0d34f123-744c-4b37-8fad-8a663dabbb2c) |
 | Season: A Letter to the Future | ✅ | DLSS |  | Launch with -dx12 parameter | [1](https://github.com/user-attachments/assets/be754126-b90d-4a19-bd71-4df6519ea672) |
 | Sengoku Dynasty | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/6d055151-a0c4-4eb3-93e3-b337e8127895) | 
@@ -746,6 +748,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Far Cry 5](Far-Cry-5) | ✅ | DLSS | Requires Luma Framework mod and carefully reading the compatibility entry | [1](https://github.com/user-attachments/assets/57ec637b-cc54-422e-bff0-7c343b830d3c) [2](https://github.com/user-attachments/assets/c3b2d4f6-2b5a-45de-b894-a7e52e339a05) |
 | [FINAL FANTASY VII REMAKE INTERGRADE](FINAL-FANTASY-VII-REMAKE-INTERGRADE) | ✅ | DLSS | Requires FF7 Remake Luma mod, requires running the game in DX11 mode - add `-dx11` launch command | [1](https://github.com/user-attachments/assets/84ef81eb-7d89-45eb-b694-7abe239d40de) [2](https://github.com/user-attachments/assets/0042c503-4bf3-4300-b8e1-c9e73e858543) |
 | [Metaphor: ReFantazio](Metaphor-ReFantazio) | ✅ | DLSS | Requires Luma mod, check the compatibility entry for info | [1](https://github.com/user-attachments/assets/9d727263-6705-4428-b4a4-12b5ae40b3e1) |
+| [Persona 3 Reload](Persona-3-Reload) | ✅ | DLSS, XeSS | Requires huutaiii's P3R Enhanced mod, check compatibility entry for info | [1](https://github.com/user-attachments/assets/ca3fbee2-8440-41e8-b141-4791e55a89a7) [2](https://github.com/user-attachments/assets/410d51a0-b1f8-412b-9952-0706c981cc66) |
 | [Persona 5 Royal](Persona-5-Royal) | ✅ | DLSS | Requires Luma mod, check the compatibility entry for info | [1](https://github.com/user-attachments/assets/f047bf84-7eb1-4cdf-a660-9234e5f0d847) [2](https://github.com/user-attachments/assets/37c3a52e-52dd-4412-91b6-6c2d642a9b21) |
 | [Prey (2017)](Prey-Luma-Remastered-mod) | ✅ | DLSS | Requires Prey Luma Remastered mod and carefully reading the [compatibility entry](Prey-Luma-Remastered-mod) | [1](https://github.com/user-attachments/assets/fdcff634-eca6-4152-80e9-0d80b1d0d48a) [2](https://github.com/user-attachments/assets/b23c6598-44bd-4810-862d-424c73694e5b) |
 | [Quantum Break](Quantum-Break) | ✅ | DLSS | Requires Luma mod, click the game name to open the compatibility entry | [1](https://github.com/user-attachments/assets/bcaf5957-0236-49b8-9f25-73e3b6ec8272) |
