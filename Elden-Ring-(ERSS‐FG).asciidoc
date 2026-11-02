@@ -1,16 +1,16 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9.4
+|0.9.4, 0.10
 
 |**Filename**
-|`dxgi.dll`, `version.dll`
+|`dxgi.dll`, `version.dll`, `winmm.dll`
 
 |**OS**
-|W11 24H2
+|W11 26H2
 
 |**GPU**
-|RX 9070 XT, Arc 140V
+|RX 9070 XT, Arc 140V, RTX 5070 Ti
 
 |**Upscaler Inputs**
 |DLSS, FSR3.1, XeSS
