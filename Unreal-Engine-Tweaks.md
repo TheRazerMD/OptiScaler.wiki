@@ -41,6 +41,14 @@ r.FidelityFX.FSR3.UseRHI=0
 ```
 ---
 
+### Force FSR-FG
+Edit `Engine.ini` and add
+```ini
+[SystemSettings]
+r.FidelityFX.FI.Enabled=1
+```
+---
+
 ### Force FSR-FG Swapchain instead of RHI one
 Edit `Engine.ini` and add
 ```ini
