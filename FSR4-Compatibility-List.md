@@ -86,7 +86,7 @@ Setup guide is for Linux Proton with FSR4
   * Steam Proton Experimental Bleeding Edge
 * Extract the Proton into `~/.local/share/Steam/compatibilitytools.d/`, then either set this Proton globally in Steam as default or manually set game to use it.
 * Env Vars/Settings (e.g Steam Launch Options) <br>
-    RDNA4 / RDNA3: `PROTON_FSR4_UPGRADE=1` <br>
+    `PROTON_FSR4_UPGRADE=1` <br>
     ~~RDNA3: `PROTON_FSR4_UPGRADE=1` + `DXIL_SPIRV_CONFIG=wmma_rdna3_workaround`, and in OptiScaler.ini set`Fsr4Update=true`~~
 * Make sure to be on Mesa 25.2.0 or newer.
 * Setup OptiScaler as usual and all should work. :)
