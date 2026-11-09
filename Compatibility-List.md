@@ -26,7 +26,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **717**  
+> :muscle: **Working** — **718**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **212**  
@@ -35,7 +35,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 2 November 2026_
+> _Last updated – 10 November 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -789,6 +789,7 @@ TEMPLATE FOR NEW ENTRIES
 | ---- | :-----------: | :-----------------: | ------ | :----: |
 | [Aliens: Fireteam Elite](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/f40f5b22-2bfc-4812-b8d1-eb10768a4ef1) |
 | [Bloodstained: Ritual of the Night](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | Disable `Frame Smoothing` in game settings to unlock FPS | [1](https://github.com/user-attachments/assets/978f8501-cbea-4a71-985a-816bb88702b5) |
+| [Borderlands 3](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | Luma compatibility list mentions flickering issues, but image seems fine | [1](https://github.com/user-attachments/assets/c5cd4523-e72b-4944-832d-fb8a8fc897ef) |
 | [Breathedge](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/b7047753-61ac-4a82-a2d6-2b420d860bd0) |
 | [Crash Bandicoot 4: It’s About Time](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | In-game: at least Medium (2x) Antialiasing Quality | [1](https://github.com/user-attachments/assets/560c3b99-b168-473c-ab10-f4ddd53ad7b7) |
 | [Darksiders III](Luma-Unreal-Engine-Luma-UE) | ✅ | DLSS | In-game: AA Epic | [1](https://github.com/user-attachments/assets/f74dfd85-8d27-44e6-a260-8c267c334abb) [2](https://github.com/user-attachments/assets/1b15141c-ac65-43f7-b6a8-fdee55504dca) |
