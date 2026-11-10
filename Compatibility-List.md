@@ -696,7 +696,7 @@ TEMPLATE FOR NEW ENTRIES
 | Welcome to the Game III | ✅ | DLSS |  | DX11 only. Enable both TAA and DLSS in-game. | [1](https://github.com/user-attachments/assets/4a37935f-5f15-4b45-bf45-77d590639eb8) |
 | Werewolf: The Inner Beast | ✅ | DLSS, FSR3.1 |  | Requires [these UE tweaks](Unreal-Engine-Tweaks#enable-dlss--streamline--dlss-g) for DLSSG inputs. | [1](https://github.com/user-attachments/assets/c8408021-7aec-4005-8c80-a03f48ed93b8) |
 | We Were Here Tomorrow Demo | ✅ | DLSS |  | DX12 can be forced but is unstable. | [1](https://github.com/user-attachments/assets/f6548391-bf3c-4481-bef1-1be56ef98912) |
-| Where Winds Meet | ✅ | DLSS |  | **Online game, use at your own risk!**, Opti works as `dxgi.dll` | [1](https://github.com/user-attachments/assets/687d6e53-cb5c-40ba-a58b-3e3f2f24c6ef) |
+| Where Winds Meet | ✅ | DLSS |  | **Online game, use at your own risk!**, Opti works as `dxgi.dll`. Devs have broken spoofing, so no access to DLSS and DLSS-FG. Best you can do is XeSS inputs and OptiFG | [1](https://github.com/user-attachments/assets/687d6e53-cb5c-40ba-a58b-3e3f2f24c6ef) |
 | Whiskerwood | ✅ | DLSS, FSR3.1, XeSS |  |  | [1](https://github.com/user-attachments/assets/864fa962-3bfe-46fc-a53a-03fb7e22e95c) [2](https://github.com/user-attachments/assets/99fae769-88f0-45c5-9e24-34880a0c761f) |
 | Wicked Island | ✅ | DLSS |  | DLSSG inputs don't work, use OptiFG inputs instead. | [1](https://github.com/user-attachments/assets/786022cc-aee5-4ae0-8d16-5ab671f6f485) |
 | [Wild Hearts](Wild-Hearts) | ✅ | DLSS |  | Works on Linux as `winmm.dll`| [1](https://github.com/user-attachments/assets/092dd1f1-68a4-4a73-afa5-60d479600e68) <br>🐧[1](https://github.com/user-attachments/assets/20e5cda4-d1f5-4919-89e3-4594f022704b) |
