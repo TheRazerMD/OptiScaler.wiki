@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9.4, 0.10
+|0.9.4
 
 |**Filename**
 |`dxgi.dll`, `version.dll`, `winmm.dll`
@@ -20,7 +20,8 @@
 
 |**Known Issues**
 a|
-* DLSS-FG inputs *are locked* on Intel. Select FSR and FSR-FG in ERSS-FG, then in OptiScaler, select FSR 3.1 FG as FG input and enable "Draw UI over".
+* DLSS-FG inputs *are locked* for Intel GPUs on Windows. Select FSR and FSR-FG in ERSS-FG, then in OptiScaler, select FSR 3.1 FG as FG input and enable "Draw UI over".
+** Linux users should use the `DXVK_CONFIG="dxgi.customVendorId=10de;dxgi.customDeviceId=2684" %command%` environmental variable.
 * DLSS inputs are locked out on AMD/Intel due to disabled spoofing. Just use FSR/XeSS instead.
 
 |**Notes**
@@ -39,5 +40,5 @@ a|
 ** In addition to the above, XeFG also requires setting `OverrideVsync=true` in *OptiScaler.ini*
 
 |**Reported By**
-|san9, onehoon, TheRazerMD
+|san9, onehoon, TheRazerMD, Um
 |=== 
