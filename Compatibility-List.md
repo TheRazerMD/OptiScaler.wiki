@@ -29,13 +29,13 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > :muscle: **Working** — **718**  
 > * :boom: **Working on a single OS** — **2**  
 >
-> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **212**  
+> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **214**  
 > 
 > :skull: **Not working** — **3**  
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 10 November 2026_
+> _Last updated – 12 November 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -114,7 +114,7 @@ TEMPLATE FOR NEW ENTRIES
 | Bloodhound | ✅ | DLSS, FSR3 |  | Create a shortcut with -dx12 launch parameter |[1](https://github.com/user-attachments/assets/93a83d27-5fb3-4563-a6f6-10c9a149bda1) |
 | Blue Protocol: Star Resonance | ✅ | DLSS |  | Shader compilation crashes if FSR4 is selected. Compile shaders first, then change upscaler. | [1](https://github.com/user-attachments/assets/89e75bb2-5416-4ff3-92cb-d5f9a867ed86) [2](https://github.com/user-attachments/assets/b9ca8e77-74c0-4333-baf3-d3b0564e4470) |
 | Boba Cafe Simulator | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/f7d9ac79-7d9a-48d8-a817-61e21ff76d57) |
-| [Borderlands 4](Borderlands-4) | ✅ | DLSS, FSR3.1, XeSS |  | Spoofing causes a big performance overhead, so recommended to use FSR or XeSS inputs. Reflex works without spoof. | [1](https://github.com/user-attachments/assets/923526e7-bc57-4369-8b27-c7e759c02550) |
+| [Borderlands 4](Borderlands-4) | ✅ | DLSS, FSR3.1, XeSS | ✨ | Spoofing causes a big performance overhead, so recommended to use FSR or XeSS inputs. Reflex works without spoof. | [1](https://github.com/user-attachments/assets/923526e7-bc57-4369-8b27-c7e759c02550) |
 | Bottle Pilgrim Redux | ✅ | DLSS |  | Create a shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/833a8688-2be5-4643-aeb4-bff7151ba961) |
 | Brawlers of the West | ✅ | DLSS |  | Unity **DX11** game | [1](https://github.com/user-attachments/assets/bc20d8c7-507f-4a89-aa39-e91aeb757adc) |
 | Break Arts III | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/12a47bc0-2a2a-4185-8eb6-45cdd221c5d5) |
@@ -229,7 +229,7 @@ TEMPLATE FOR NEW ENTRIES
 | Emissary Zero | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/81fce4e9-9248-4833-9bb0-4e4a7cd86d9b) |
 | Empire of the Ants| ✅ |  DLSS |  | Copy files into `Empire of the Ants\` `Empire\` `Binaries\` `Win64\` | [1](https://github.com/user-attachments/assets/9204d23d-c9a1-4b1a-a9f7-53d4350f08e9) |
 | Empyreal | ✅ | FSR3, XeSS |  |  | [1](https://github.com/user-attachments/assets/2ded9213-b865-484b-b7f2-7df797f2991f) |
-| [Enshrouded](Enshrouded) | ✅ | DLSS |  | Shimmering grass and fog with FSR2/3. | [1](https://github.com/user-attachments/assets/bf955c34-7afd-4157-aea9-ff63bd279b73) |
+| [Enshrouded](Enshrouded) | ✅ | DLSS | ✨ | FSR3 inputs don't work. | [1](https://github.com/user-attachments/assets/8fd44b34-6b21-4a98-b77f-a3d51daa75f6) |
 | Enotria: The Last Song | ✅ | DLSS, FSR3, XeSS | ✨ | Run game with -dx12 launch parameter. | [1](https://github.com/user-attachments/assets/33c35c11-a64e-4a01-8208-f87ea9ee5e0a) |
 | Entity: The Black Day | ✅ | DLSS, XeSS |  | FSR3 inputs don't work. | [1](https://github.com/user-attachments/assets/409d9dd0-a8df-4da6-b731-d2fbfcbe0d97) |
 | [Epic Mickey: Rebrushed](Epic-Mickey-Rebrushed) | ✅ | XeSS |  |  | [1](https://github.com/user-attachments/assets/7520e435-0dcc-416b-90f6-a4ea99e7c8d6) [2](https://github.com/user-attachments/assets/2af55237-bfb4-4f62-a07a-7dfa9fc7d41b) [3](https://github.com/user-attachments/assets/b042bbbf-9b8b-45ae-8a55-9c08659a816d) |
