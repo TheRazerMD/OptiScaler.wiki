@@ -26,10 +26,10 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **718**  
+> :muscle: **Working** — **719**  
 > * :boom: **Working on a single OS** — **2**  
 >
-> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **214**  
+> :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **215**  
 > 
 > :skull: **Not working** — **3**  
 > 
@@ -468,6 +468,7 @@ TEMPLATE FOR NEW ENTRIES
 | [PAYDAY 3](PAYDAY-3) | ✅ | DLSS, FSR3, XeSS |  | FSR3 inputs crash by default, click on the game's name for the solution and other details. | [1](https://github.com/user-attachments/assets/82238864-43c9-4c89-8cc7-0e4d3690d210) |
 | PC Building Simulator 2 | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/840f998b-ddfd-4508-979c-4fd5d13f8876) [2](https://github.com/user-attachments/assets/eee30251-87fa-4c2d-8c1c-9501f0d914b2) |
 | Perceptum Playtest | ✅ | DLSS, FSR3.1/4 |  |  | [1](https://github.com/user-attachments/assets/810de291-e79e-4bac-9c5f-4c2a7ca73d3b) |
+| [Phantom Blade Zero](Phantom-Blade-Zero) | ✅ | DLSS, FSR3.1/4, XeSS | ✨ | Click the compatibility entry link to see more info. | [1](https://github.com/user-attachments/assets/4a47cab8-a452-4409-bf87-4a2550408e57) [2](https://github.com/user-attachments/assets/03d83a4e-f1a6-45b6-ac65-8b134c04eb7a) [3](https://github.com/user-attachments/assets/6fdaed45-3ac1-4a46-9690-19f88d8f702d) |
 | Pizzapocalypse | ✅ | DLSS |  |  | [1](https://github.com/user-attachments/assets/ac592156-cf50-416b-b3ca-ce8cda344ccb) |
 | Planet Coaster 2 | ✅ | DLSS |  | FSR3 inputs don't work, use DLSS. | [1](https://github.com/user-attachments/assets/35faca8b-d833-4204-a876-b72dea8c6a40) |
 | POLYARIS Demo | ✅ | FSR3.1/4 |  | DLSS and DLSSG inputs don't work. FSR 3.1 FG input crashes on 0.9.1, use a different version. | [1](https://github.com/user-attachments/assets/5693f2ea-48a9-45d8-a8cd-bf711f377da5) |
