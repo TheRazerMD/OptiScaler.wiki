@@ -26,7 +26,7 @@ a|
 +
 or
 ** Clicking on your profile in the Ubisoft Connect app -> Settings -> Interface -> uncheck "Enable in-game overlay for supported games".
-* CapFrameX's "CapFrameX in-game" overlay renderer may cause crashes on startup, advised to rename OptiScaler to `dbghelp.dll` to mitigate this issue.
+* CapFrameX's "CapFrameX in-game" overlay renderer may cause crashes on startup, advised to use the RTSS overlay renderer or rename OptiScaler to `dbghelp.dll` to mitigate this issue.
 
 |**Notes**  
 a| 
