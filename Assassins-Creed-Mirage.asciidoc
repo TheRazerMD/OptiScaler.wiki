@@ -4,7 +4,7 @@
 |0.9
 
 |**Filename**
-|`dxgi.dll`
+|`dbghelp.dll`
 
 |**OS**
 |W11 24H2
@@ -35,5 +35,5 @@ a|
 
 
 |**Reported By**
-|TheRazerMD
+|TheRazerMD, HigorHigorHigor
 |=== 
