@@ -33,6 +33,16 @@ a|
 
 ---
 
+* **FSR3.1 inputs crash by default. Fix it by removing all text from `%LOCALAPPDATA%\HT\Saved_Global\Config\Windows\Engine.ini`, pasting the following lines and making it read-only:**
+```ini
+[SystemSettings]
+r.FidelityFX.FSR3.UseNativeDX12=1
+r.FidelityFX.FSR3.UseRHI=0
+```
+
+---
+
+
 * Intel ARC Mobile GPUs cannot spoof in DX12, so they must either use DX12 with FSR3.1 inputs (set `Dxgi=false` in `OptiScaler.ini`) or use DX11 with DLSS inputs (set `Dxgi=auto`).
 
 ---
