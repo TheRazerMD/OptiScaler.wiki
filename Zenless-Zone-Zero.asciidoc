@@ -53,7 +53,9 @@ dxgi.customDeviceId = 2786
 dxgi.customDeviceDesc = "NVIDIA GeForce RTX 4070"
 ```
 4. Use the following environmental variables:
-`DXVK_CONFIG_FILE=dxvk.conf WINEDLLOVERRIDES="d3d12=n,b" bash -c 'exec "${@/HYP.exe/games\/ZenlessZoneZero Game\/ZenlessZoneZero.exe}"' -- %command% -use-d3d12`
+```
+DXVK_CONFIG_FILE=dxvk.conf WINEDLLOVERRIDES="d3d12=n,b" bash -c 'exec "${@/HYP.exe/games\/ZenlessZoneZero Game\/ZenlessZoneZero.exe}"' -- %command% -use-d3d12
+```
 
 ___
 
