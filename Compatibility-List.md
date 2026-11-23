@@ -26,7 +26,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 * _Create a new page and hyperlink it to the game name in the table below_
 
 > [!TIP]  
-> :muscle: **Working** — **719**  
+> :muscle: **Working** — **720**  
 > * :boom: **Working on a single OS** — **2**  
 >
 > :key: **[OptiPatcher](https://github.com/optiscaler/OptiPatcher) Supported** — **215**  
@@ -35,7 +35,7 @@ ${{\color{orangered}\{\textsf{Before saving the page, please add a message for t
 > 
 > _**ATM the only games not working are Anti-Cheat enabled, with some exceptions.**_  
 > 
-> _Last updated – 12 November 2026_
+> _Last updated – 23 November 2026_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -749,6 +749,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Far Cry 5](Far-Cry-5) | ✅ | DLSS | Requires Luma Framework mod and carefully reading the compatibility entry | [1](https://github.com/user-attachments/assets/57ec637b-cc54-422e-bff0-7c343b830d3c) [2](https://github.com/user-attachments/assets/c3b2d4f6-2b5a-45de-b894-a7e52e339a05) |
 | [FINAL FANTASY VII REMAKE INTERGRADE](FINAL-FANTASY-VII-REMAKE-INTERGRADE) | ✅ | DLSS | Requires FF7 Remake Luma mod, requires running the game in DX11 mode - add `-dx11` launch command | [1](https://github.com/user-attachments/assets/84ef81eb-7d89-45eb-b694-7abe239d40de) [2](https://github.com/user-attachments/assets/0042c503-4bf3-4300-b8e1-c9e73e858543) |
 | [Metaphor: ReFantazio](Metaphor-ReFantazio) | ✅ | DLSS | Requires Luma mod, check the compatibility entry for info | [1](https://github.com/user-attachments/assets/9d727263-6705-4428-b4a4-12b5ae40b3e1) |
+| [NieR Automata](NieR-Automata) | ✅ | DLSS | Requires DLSS mod, check the compatibility entry for info | [1](https://github.com/user-attachments/assets/5ae2fe0d-379f-4ae4-a784-dcafbd75fd3b) |
 | [Persona 3 Reload](Persona-3-Reload) | ✅ | DLSS, XeSS | Requires huutaiii's P3R Enhanced mod, check compatibility entry for info | [1](https://github.com/user-attachments/assets/ca3fbee2-8440-41e8-b141-4791e55a89a7) [2](https://github.com/user-attachments/assets/410d51a0-b1f8-412b-9952-0706c981cc66) |
 | [Persona 5 Royal](Persona-5-Royal) | ✅ | DLSS | Requires Luma mod, check the compatibility entry for info | [1](https://github.com/user-attachments/assets/f047bf84-7eb1-4cdf-a660-9234e5f0d847) [2](https://github.com/user-attachments/assets/37c3a52e-52dd-4412-91b6-6c2d642a9b21) |
 | [Prey (2017)](Prey-Luma-Remastered-mod) | ✅ | DLSS | Requires Prey Luma Remastered mod and carefully reading the [compatibility entry](Prey-Luma-Remastered-mod) | [1](https://github.com/user-attachments/assets/fdcff634-eca6-4152-80e9-0d80b1d0d48a) [2](https://github.com/user-attachments/assets/b23c6598-44bd-4810-862d-424c73694e5b) |
