@@ -40,5 +40,5 @@ a|
 
 
 |**Reported By**
-|TheRazerMD, ddxdb
+|TheRazerMD, DDXDB
 |=== 
