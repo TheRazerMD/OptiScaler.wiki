@@ -43,6 +43,12 @@ a|
 ** Either install *OptiScaler* as `*dxgi.dll*` or manually rename `OptiScaler.dll` to `*dxgi.dll*`
 
 ---
+
+* To fix the abhorrent Field of View in FPS camera _(without the light bleeding in cutscenes)_ - use https://www.nexusmods.com/residentevilrequiem/mods/93[Better FOV] mod - REF plugin
+* For removing Film Grain - https://www.nexusmods.com/residentevilrequiem/mods/18[No Film Grain]
+* For tweaking RT/PT - https://www.nexusmods.com/residentevilrequiem/mods/1995[RE9 Graphics Enhancement]
+
+---
 ---
 ---
 
@@ -59,10 +65,6 @@ _**OLD**_
 *** _Tested working on 9070XT_
 ** Opti as `d3d12.dll` + SK as `dxgi.dll` + REF as `ReShade64.dll`
 ** Opti as `dxgi.dll` + SK as `dxgi.dll` in `plugins` + REF as `ReShade64.dll`
-
----
-
-* To fix the abhorrent Field of View in FPS camera _(without the light bleeding in cutscenes)_ - use https://www.nexusmods.com/residentevilrequiem/mods/93[Better FOV] mod - REF plugin
 
 |**Reported By**
 |TheRazerMD, onehoon
