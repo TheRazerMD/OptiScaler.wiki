@@ -1,10 +1,10 @@
 [cols="1,1"]
 |===
 |**Last Tested Version**
-|0.9.4
+|0.9.5
 
 |**Filename**
-|`winmm.dll`, `dbghelp.dll`
+|`winmm.dll`, `dbghelp.dll`, `version.dll`
 
 |**OS**
 |W11 24H2, Linux
@@ -13,7 +13,7 @@
 |RX 9070 XT
 
 |**Upscaler Inputs**
-|DLSS, XeSS (Intel only)
+|DLSS, XeSS (Intel only), +++<s>FSR3</s>+++
 
 |**FG Inputs**
 |None
@@ -26,8 +26,8 @@ a|
 
 |**Notes**
 a|
-* Game runs on Vulkan.
-* If winmm.dll isn't working, try with `dbghelp.dll`
+* Vulkan only game
+* If winmm.dll isn't working, try with `dbghelp.dll` or `version.dll`
 
 |**Reported By**
 | Velo, Willow, Lucen
