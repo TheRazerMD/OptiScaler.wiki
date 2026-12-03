@@ -33,11 +33,15 @@ a|
 ---
 
 #### If using YP (YoRHa Protocol) Launcher
+* https://www.nexusmods.com/nierautomata/mods/772[YP (YoRHa Protocol)]
 * DLSS mod and OptiScaler files go together inside a folder under `\NieRAutomata\nams\thirdparty\graphic`
 ** For example - `\NieRAutomata\nams\thirdparty\graphic\OptiScaler`, https://github.com/user-attachments/assets/61769883-eb3f-47ea-821c-6a727a4e32a4[Folder layout]
 * The DLLs will be visible in the Launcher under *Third Party/Graphic Proxies*
 ** https://github.com/user-attachments/assets/a5c57a80-72b7-4832-9b73-736f16a31e55[Launcher screenshot]
 
+---
+
+* Useful mod - https://www.nexusmods.com/nierautomata/mods/5[HD Texture Pack]
 
 |**Reported By**
 |TheRazerMD, DDXDB
